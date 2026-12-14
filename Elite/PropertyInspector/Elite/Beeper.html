@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,minimal-ui,viewport-fit=cover">
+    <meta name=apple-mobile-web-app-capable content=yes>
+    <meta name=apple-mobile-web-app-status-bar-style content=black>
+    <title>ED-DECKLINK</title>
+    <link rel="stylesheet" href="../sdpi.css">
+    <script src="../sdtools.common.js"></script>
+</head>
+<body>
+    <div class="sdpi-wrapper">
+
+        <div class="sdpi-item">
+            <div class="sdpi-item-label">Press</div>
+            <select class="sdpi-item-value select sdProperty" id="mode" oninput="setSettings()">
+                <option value="toggle">BEEPER ON / OFF</option>
+                <option value="open">Open the Elite Beeper scene</option>
+            </select>
+        </div>
+
+        <div type="checkbox" class="sdpi-item">
+            <div class="sdpi-item-label">Game friends</div>
+            <div class="sdpi-item-value">
+                <input id="useGameFriends" type="checkbox" class="sdProperty sdCheckbox" onchange="setSettings()">
+                <label for="useGameFriends"><span></span>Use my in-game friends list</label>
+            </div>
+        </div>
+
+        <div class="sdpi-item">
+            <div class="sdpi-item-label">Detected</div>
+            <textarea class="sdpi-item-value sdProperty" id="gameFriendsInfo" rows="8" readonly></textarea>
+        </div>
+
+        <details class="message info">
+            <summary>Help</summary>
+            <p>Press: BEEPER ON / OFF (ON by default), or open the Elite Beeper scene (same display).<br />
+               Orange OFF, green CLEAR (nobody), red x CMDR (unknown players), cyan friend name or x FRIENDS (friends only).<br />
+               Game friends are read from the journal (a friend shows up once seen online). The game never gives their CommanderID: the plugin learns it the first time you lock your target on them, read them in local chat or fly in a wing with them (✓ = linked).<br />
+               Sounds and volumes: SOUND and VOLUME keys. Any .wav / .mp3 copied into the plugin's Sounds\Beeper folder is added to the list.</p>
+        </details>
+    </div>
+</body>
+</html>

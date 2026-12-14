@@ -1,0 +1,31 @@
+ED-DECKLINK - Third-party notices / Mentions des composants tiers
+====================================================================
+
+ED-DECKLINK (c) 2026 Conan Meriadec is distributed under the MIT licence (see LICENSE).
+It includes or uses the following components, each under its own licence:
+ED-DECKLINK (c) 2026 Conan Meriadec est distribue sous licence MIT (voir LICENSE).
+Il contient ou utilise les composants suivants, chacun sous sa propre licence :
+
+- streamdeck-elite, (c) 2019 mhwlng - MIT
+  Parts of the plugin code are based on it / une partie du code du plugin en est issue.
+  https://github.com/mhwlng/streamdeck-elite
+- EliteJournalReader, MagicMau - https://github.com/MagicMau/EliteJournalReader
+- InputSimulatorPlus (WindowsInput) - Microsoft Public License (Ms-PL), see licenses/InputSimulatorPlus_Ms-PL.txt
+- StreamDeck-Tools, BarRaider - MIT
+- streamdeck-client-csharp - MIT
+- NAudio, Mark Heath - MIT
+- Newtonsoft.Json / Newtonsoft.Json.Bson, James Newton-King - MIT
+- NLog - BSD 3-Clause
+- CommandLineParser - MIT
+- ini-parser - MIT
+- Microsoft .NET libraries (System.*, Microsoft.*) - MIT
+
+Sounds / Sons (Sounds\Beeper) :
+- Some optional sounds come from Frank's BeepBeep (CMDR Frank Likes Pie), based on
+  elite-beepbeep (CMDR-WDX), GPL v3 - https://github.com/CMDR-WDX/elite-beepbeep
+  Une partie des sons optionnels provient de Frank's BeepBeep (GPL v3).
+
+Elite Dangerous is a trademark of Frontier Developments plc. ED-DECKLINK is independent and
+is not affiliated with or endorsed by Frontier Developments, HotSpot or Streonor.
+Elite Dangerous est une marque de Frontier Developments plc. ED-DECKLINK est independant et
+n'est ni affilie ni approuve par Frontier Developments, HotSpot ou Streonor.

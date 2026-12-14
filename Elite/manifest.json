@@ -1,0 +1,299 @@
+{
+  "Actions": [
+    {
+      "Icon": "Images/Keys/route",
+      "Name": "Route Button",
+      "States": [
+        {
+          "Image": "Images/Keys/route",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous Route Button",
+      "UUID": "com.conandecklink.elite.route",
+      "PropertyInspectorPath": "PropertyInspector/Elite/Route.html"
+    },
+    {
+      "Icon": "Images/Keys/scassist",
+      "Name": "Supercruise Assist",
+      "States": [
+        {
+          "Image": "Images/Keys/scassist",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous Supercruise Assist: replays the left panel sequence (no game key exists)",
+      "UUID": "com.conandecklink.elite.scassist",
+      "PropertyInspectorPath": "PropertyInspector/Elite/SupercruiseAssist.html"
+    },
+    {
+      "Icon": "Images/Keys/dockreq",
+      "Name": "Docking Request",
+      "States": [
+        {
+          "Image": "Images/Keys/dockreq",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous Docking Request: replays the left panel sequence (no game key exists)",
+      "UUID": "com.conandecklink.elite.dockreq",
+      "PropertyInspectorPath": "PropertyInspector/Elite/DockingRequest.html"
+    },
+    {
+      "Icon": "Images/Keys/beeper",
+      "Name": "Beeper",
+      "States": [
+        {
+          "Image": "Images/Keys/beeper",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous BEEPER: sound + key status when another CMDR enters your instance (press = ON/OFF)",
+      "UUID": "com.conandecklink.elite.beeper",
+      "PropertyInspectorPath": "PropertyInspector/Elite/Beeper.html"
+    },
+    {
+      "Icon": "Images/Keys/beepersound",
+      "Name": "Beeper Sound",
+      "States": [
+        {
+          "Image": "Images/Keys/beepersound",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "BEEPER: press to select and play the next CMDR or friend alert sound (friend alert: long press = mute / unmute)",
+      "UUID": "com.conandecklink.elite.beepersound",
+      "PropertyInspectorPath": "PropertyInspector/Elite/BeeperSound.html"
+    },
+    {
+      "Icon": "Images/Keys/beepervolume",
+      "Name": "Beeper Volume",
+      "States": [
+        {
+          "Image": "Images/Keys/beepervolume",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "BEEPER: CMDR or friend alert volume, +/- 10 % per press",
+      "UUID": "com.conandecklink.elite.beepervolume",
+      "PropertyInspectorPath": "PropertyInspector/Elite/BeeperVolume.html"
+    },
+    {
+      "Icon": "Images/Keys/onfoot",
+      "Name": "OnFoot Button",
+      "States": [
+        {
+          "Image": "Images/Keys/onfoot",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "Tooltip": "Elite Dangerous on-foot buttons with dynamic icons (health, shield, battery, holster, tool, grenade)",
+      "UUID": "com.conandecklink.elite.onfoot",
+      "PropertyInspectorPath": "PropertyInspector/Elite/OnFootButton.html"
+    },
+    {
+      "Icon": "Images/Keys/rhino",
+      "Name": "Rhino Button",
+      "States": [
+        {
+          "Image": "Images/Keys/rhino",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous Rhino mining SRV: rigs deployed indicator and cargo (72 t) with refined tonnes",
+      "UUID": "com.conandecklink.elite.rhino",
+      "PropertyInspectorPath": "PropertyInspector/Elite/RhinoButton.html"
+    },
+    {
+      "Icon": "Images/Keys/firegroupcycle",
+      "Name": "Fire Group Cycle",
+      "States": [
+        {
+          "Image": "Images/Keys/firegroupcycle",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous next / previous fire group with live fire group display",
+      "UUID": "com.conandecklink.elite.firegroupcycle",
+      "PropertyInspectorPath": "PropertyInspector/Elite/FireGroupCycle.html"
+    },
+    {
+      "Icon": "Images/Keys/info",
+      "Name": "Info Display",
+      "Controllers": [
+        "Keypad",
+        "Information"
+      ],
+      "States": [
+        {
+          "Image": "Images/Keys/info",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous live information (fuel, cargo, hull, shields, alerts, jumps)",
+      "UUID": "com.conandecklink.elite.info",
+      "PropertyInspectorPath": "PropertyInspector/Elite/Info.html"
+    },
+    {
+      "Icon": "Images/Keys/static",
+      "Name": "Static Button",
+      "States": [
+        {
+          "Image": "Images/Keys/static",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": true,
+      "Tooltip": "Elite Dangerous Static Button",
+      "UUID": "com.conandecklink.elite.static",
+      "PropertyInspectorPath": "PropertyInspector/Elite/Static.html"
+    },
+    {
+      "Icon": "Images/Keys/elite",
+      "Name": "Toggle Button",
+      "States": [
+        {
+          "Image": "Images/Keys/elite",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous Toggle Button",
+      "UUID": "com.conandecklink.elite",
+      "PropertyInspectorPath": "PropertyInspector/Elite/Toggle.html"
+    },
+    {
+      "Icon": "Images/pluginIcon",
+      "Name": "Dial Button",
+      "Controllers": [
+        "Encoder"
+      ],
+      "States": [
+        {
+          "Image": "Images/pluginIcon"
+        }
+      ],
+      "Encoder": {
+        "Icon": "Images/pluginDialIcon",
+        "layout": "./layout2.json"
+      },
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous Dial Button",
+      "UUID": "com.conandecklink.elite.dial",
+      "PropertyInspectorPath": "PropertyInspector/Elite/Dial.html"
+    },
+    {
+      "Icon": "Images/pluginIcon",
+      "Name": "FireGroup Dial",
+      "Controllers": [
+        "Encoder"
+      ],
+      "States": [
+        {
+          "Image": "Images/pluginIcon"
+        }
+      ],
+      "Encoder": {
+        "Icon": "Images/pluginDialIcon",
+        "layout": "./layout1.json"
+      },
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous FireGroup Dial",
+      "UUID": "com.conandecklink.elite.firegroupdial",
+      "PropertyInspectorPath": "PropertyInspector/Elite/FireGroupDial.html"
+    },
+    {
+      "Icon": "Images/AutoScene",
+      "Name": "Auto Scene (Elite)",
+      "States": [
+        {
+          "Image": "Images/AutoScene",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Switch to the Elite scene matching the current state (ship, SRV or on foot)",
+      "UUID": "com.conandecklink.elite.autoscene"
+    }
+  ],
+  "Author": "CMDR Conan Meriadec",
+  "Description": "ED-DECKLINK - Elite Dangerous plugin for StreamDock and Elgato Stream Deck",
+  "Name": "ED-DECKLINK",
+  "Icon": "Images/pluginIcon",
+  "Version": "1.0",
+  "CodePath": "com.conandecklink.elite",
+  "Category": "ED-DECKLINK",
+  "CategoryIcon": "Images/categoryIcon",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "6.1"
+  },
+  "ProfilesForAllDevices": true,
+  "Profiles": [
+    {
+      "Name": "Elite OnFoot",
+      "DeviceType": "StreamDeckClassic",
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    },
+    {
+      "Name": "Elite InRhino",
+      "DeviceType": "StreamDeckClassic",
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    },
+    {
+      "Name": "Elite InSRV",
+      "DeviceType": "StreamDeckClassic",
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    },
+    {
+      "Name": "Elite Main Combat",
+      "DeviceType": "StreamDeckClassic",
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    },
+    {
+      "Name": "Elite Main",
+      "DeviceType": "StreamDeckClassic",
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    },
+    {
+      "Name": "Elite Beeper",
+      "DeviceType": "StreamDeckClassic",
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    }
+  ]
+}

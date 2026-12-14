@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,minimal-ui,viewport-fit=cover">
+    <meta name=apple-mobile-web-app-capable content=yes>
+    <meta name=apple-mobile-web-app-status-bar-style content=black>
+    <title>ED-DECKLINK</title>
+    <link rel="stylesheet" href="../sdpi.css">
+    <link rel="stylesheet" href="../jquery.highlight-within-textarea.css">
+    <script src="../sdtools.common.js"></script>
+    <script src="../jquery-3.3.1.min.js"></script>
+    <script src="../jquery.highlight-within-textarea.js"></script>
+</head>
+<body>
+    <div class="sdpi-wrapper">
+
+        <div class="sdpi-item" id="select_single">
+            <div class="sdpi-item-label">Information</div>
+            <select class="sdpi-item-value select sdProperty" id="metric" oninput="setSettings()">
+                <option value="fuel">Fuel</option>
+                <option value="cargo">Cargo and limpets</option>
+                <option value="hull">Hull (health on foot)</option>
+                <option value="battery">Oxygen (on foot)</option>
+                <option value="heading">Heading</option>
+                <option value="temperature">Temperature (on foot, deg C)</option>
+                <option value="altitude">Altitude (m / km)</option>
+                <option value="chaff">Chaff (estimated count)</option>
+                <option value="heatsink">Heat sinks (estimated count)</option>
+                <option value="shieldcell">Shield cells (estimated count)</option>
+                <option value="shield">Shields (up / down, suit shield on foot)</option>
+                <option value="alerts">Alerts (heat, danger, interdiction, low fuel)</option>
+                <option value="pips">Pips (SYS / ENG / WEP)</option>
+                <option value="jumps">Remaining jumps</option>
+                <option value="system">Current system</option>
+                <option value="firegroup">Fire group</option>
+                <option value="legal">Legal status</option>
+            </select>
+        </div>
+
+    </div>
+</body>
+</html>

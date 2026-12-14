@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,minimal-ui,viewport-fit=cover">
+    <meta name=apple-mobile-web-app-capable content=yes>
+    <meta name=apple-mobile-web-app-status-bar-style content=black>
+    <title>ED-DECKLINK</title>
+    <link rel="stylesheet" href="../sdpi.css">
+    <link rel="stylesheet" href="../jquery.highlight-within-textarea.css">
+    <script src="../sdtools.common.js"></script>
+    <script src="../jquery-3.3.1.min.js"></script>
+    <script src="../jquery.highlight-within-textarea.js"></script>
+</head>
+<body>
+    <div class="sdpi-wrapper">
+
+        <div class="sdpi-item" id="select_single">
+            <div class="sdpi-item-label">Kind</div>
+            <select class="sdpi-item-value select sdProperty" id="kind" oninput="setSettings()">
+                <option value="health">Health (medkit)</option>
+                <option value="shield">Suit shield</option>
+                <option value="battery">Battery (energy cell)</option>
+                <option value="holster">Holster / draw</option>
+                <option value="tool">Tool mode</option>
+                <option value="grenade">Grenade type</option>
+                <option value="authority">Clear authority level</option>
+                <option value="options">Options (Insight hub, touche maintenue)</option>
+                <option value="backpack">Backpack (sac à dos, violet si objet volé)</option>
+            </select>
+        </div>
+
+        <details class="message info">
+            <summary>Info</summary>
+            <p>The icon changes colour with the state (cyan = active, gradient = level).<br />
+               Only works on foot.</p>
+        </details>
+
+    </div>
+</body>
+</html>
