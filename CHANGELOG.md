@@ -3,6 +3,8 @@
 ## ED-DECKLINK v1.0.1 (2026-12-15)
 - Mentions et textes des licences tierces complétés (LICENSE, THIRD-PARTY-NOTICES, licenses/).
 - Retrait des images héritées inutilisées et de 3 extraits sonores protégés du Beeper.
+- Manuels FR / EN : source HTML modifiable (docs/manuels), mention des sons corrigée.
+- Compatibilité mise à jour : Stream Controller, VSD Craft et Ulanzi D200 (via Taurilanzi) testés ; Ulanzi D200H / D200X pas compatibles pour le moment.
 
 ## ED-DECKLINK v1.0 — édition universelle (2026-12-12)
 - Paquet unique StreamDock / Mirabox + Elgato (assistant de profils), installeur graphique Setup.exe, liste des touches du jeu à assigner.
