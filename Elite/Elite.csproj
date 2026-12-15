@@ -210,7 +210,6 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
-    <None Include="Images\button.psd" />
     <None Include="layout2.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
@@ -224,20 +223,12 @@
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="Images\analysis mode off.png" />
-    <Content Include="Images\analysis mode on.png" />
-    <Content Include="Images\cargo scoop off.png" />
-    <Content Include="Images\cargo scoop on.png" />
     <Content Include="Images\categoryIcon%402x.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Images\categoryIcon.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="Images\chaff off.png" />
-    <Content Include="Images\chaff on.png" />
-    <Content Include="Images\collector off.png" />
-    <Content Include="Images\collector on.png" />
     <Content Include="Images\Keys\beeper.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -313,39 +304,12 @@
     <Content Include="Images\AutoScene.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="Images\Default.png">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Content>
-    <Content Include="Images\ENG off.png" />
-    <Content Include="Images\ENG on.png" />
-    <Content Include="Images\flight assist off.png" />
-    <Content Include="Images\flight assist on.png" />
-    <Content Include="Images\FSS alarm.png" />
-    <Content Include="Images\FSS off.png" />
-    <Content Include="Images\FSS on.png" />
-    <Content Include="Images\galaxy map off.png" />
-    <Content Include="Images\galaxy map on.png" />
-    <Content Include="Images\hardpoints off.png" />
-    <Content Include="Images\hardpoints on.png" />
-    <Content Include="Images\heatsink off.png" />
-    <Content Include="Images\heatsink on.png" />
-    <Content Include="Images\highest threat off.png" />
-    <Content Include="Images\highest threat on.png" />
     <Content Include="Images\icon%402x.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="Images\icon.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="Images\jump alarm.png" />
-    <Content Include="Images\jump off.png" />
-    <Content Include="Images\jump on.png" />
-    <Content Include="Images\landing gear off.png" />
-    <Content Include="Images\landing gear on.png" />
-    <Content Include="Images\lights off.png" />
-    <Content Include="Images\lights on.png" />
-    <Content Include="Images\night vision off.png" />
-    <Content Include="Images\night vision on.png" />
     <Content Include="Images\pluginDialIcon.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -355,29 +319,6 @@
     <Content Include="Images\pluginIcon.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Include="Images\prospector off.png" />
-    <Content Include="Images\prospector on.png" />
-    <Content Include="Images\RST.png" />
-    <Content Include="Images\scb off.png" />
-    <Content Include="Images\SCB on.png" />
-    <Content Include="Images\silent running off.png" />
-    <Content Include="Images\silent running on.png" />
-    <Content Include="Images\srv brake off.png" />
-    <Content Include="Images\srv brake on.png" />
-    <Content Include="Images\srv drive assist off.png" />
-    <Content Include="Images\srv drive assist on.png" />
-    <Content Include="Images\srv turret off.png" />
-    <Content Include="Images\srv turret on.png" />
-    <Content Include="Images\supercruise alarm.png" />
-    <Content Include="Images\supercruise off.png" />
-    <Content Include="Images\supercruise on.png" />
-    <Content Include="Images\SYS alarm.png" />
-    <Content Include="Images\SYS off.png" />
-    <Content Include="Images\SYS on.png" />
-    <Content Include="Images\system map off.png" />
-    <Content Include="Images\system map on.png" />
-    <Content Include="Images\WEP off.png" />
-    <Content Include="Images\WEP on.png" />
     <Content Include="PropertyInspector\caret.svg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
