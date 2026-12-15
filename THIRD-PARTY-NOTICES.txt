@@ -6,10 +6,12 @@ It includes or uses the following components, each under its own licence:
 ED-DECKLINK (c) 2026 Conan Meriadec est distribue sous licence MIT (voir LICENSE).
 Il contient ou utilise les composants suivants, chacun sous sa propre licence :
 
-- streamdeck-elite, (c) 2019 mhwlng - MIT
+- streamdeck-elite, (c) 2019 mhwlng - MIT - see licenses/streamdeck-elite_MIT.txt
   Parts of the plugin code are based on it / une partie du code du plugin en est issue.
   https://github.com/mhwlng/streamdeck-elite
-- EliteJournalReader, MagicMau - https://github.com/MagicMau/EliteJournalReader
+- EliteJournalReader, (c) 2016 Maurits Elbers (MagicMau) - MIT, version modifiee par mhwlng
+  / modified version by mhwlng - see licenses/EliteJournalReader_MIT.txt
+  https://github.com/MagicMau/EliteJournalReader
 - InputSimulatorPlus (WindowsInput) - Microsoft Public License (Ms-PL), see licenses/InputSimulatorPlus_Ms-PL.txt
 - StreamDeck-Tools, BarRaider - MIT
 - streamdeck-client-csharp - MIT
@@ -19,6 +21,14 @@ Il contient ou utilise les composants suivants, chacun sous sa propre licence :
 - CommandLineParser - MIT
 - ini-parser - MIT
 - Microsoft .NET libraries (System.*, Microsoft.*) - MIT
+
+Property Inspector (web) / Inspecteur de proprietes (web) :
+- jQuery 3.3.1, (c) JS Foundation and other contributors - MIT - see licenses/jQuery_MIT.txt
+- highlight-within-textarea, (c) 2016 Will Boyd - MIT - see licenses/highlight-within-textarea_MIT.txt
+- sdtools.common.js, BarRaider (credit only: no licence declared in the source repository
+  / credit seul : licence non declaree dans le depot source)
+- sdpi.css, based on the Elgato Property Inspector template (credit only: licence not verified
+  / d'apres le modele Property Inspector d'Elgato, credit seul : licence non verifiee)
 
 Sounds / Sons (Sounds\Beeper) :
 - Some optional sounds come from Frank's BeepBeep (CMDR Frank Likes Pie), based on
