@@ -13,4 +13,5 @@ Décisions validées par l'utilisateur uniquement.
 | 2026-12-12 | Installeur graphique (Setup.exe) plutôt que terminal. |
 | 2026-12-12 | Notoriété retirée de SYSTEM MAP pour l'instant (mécanique du jeu trop récente). |
 | 2026-12-12 | Release nommée « ED-DECKLINK v1.0 » (sans « Alpha »). |
+| 2026-12-15 | Licences : option A (conformité sans réécriture), mhwlng crédité dans LICENSE et THIRD-PARTY-NOTICES ; 57 images héritées inutilisées retirées ; 3 extraits sonores protégés retirés du Beeper, les 13 autres sons déclarés libres de droits. |
 | — | Crédit auteur : « CMDR Conan Meriadec » (manuels, manifests). |
