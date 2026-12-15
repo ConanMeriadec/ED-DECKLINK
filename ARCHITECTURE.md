@@ -17,7 +17,7 @@ Info Display, Fire Group Cycle, Supercruise Assist, Docking Request (états DEAC
 
 ## Logiciels compatibles (même dossier de données)
 `%APPDATA%\HotSpot\StreamDock` : StreamDock, VSD Craft, Soomfon Stream Controller, Mars Gaming MSD Software.
-Ulanzi D200 / D200H / D200X : via Taurilanzi et OpenDeck.
+Ulanzi D200 : via Taurilanzi (testé), OpenDeck possible (non testé) ; D200H / D200X : pas compatibles pour le moment.
 Elgato : assistant qui déclare les profils exportés par l'utilisateur.
 
 ## Distribution

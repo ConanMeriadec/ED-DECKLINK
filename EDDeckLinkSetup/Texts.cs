@@ -38,7 +38,7 @@ namespace EDDeckLinkSetup
             { "w.el.s2", new[] { "Stream Deck MK.2, Mini, XL, Stream Deck +, Neo, Pedal, Mobile", "Stream Deck MK.2, Mini, XL, Stream Deck +, Neo, Pedal, Mobile" } },
             { "w.ul.title", new[] { "Ulanzi Studio", "Ulanzi Studio" } },
             { "w.ul.i1", new[] { "Produits compatibles", "Compatible products" } },
-            { "w.ul.s1", new[] { "D200, D200H, D200X", "D200, D200H, D200X" } },
+            { "w.ul.s1", new[] { "D200 (D200H, D200X : pas encore)", "D200 (D200H, D200X: not yet)" } },
             { "w.ul.i2", new[] { "Logiciels à utiliser", "Software to use" } },
             { "w.ul.s2", new[] { "Taurilanzi ou OpenDeck\nUlanzi Studio n’accepte pas le plugin", "Taurilanzi or OpenDeck\nUlanzi Studio does not accept the plugin" } },
             { "w.ul.i3", new[] { "Ulanzi Studio", "Ulanzi Studio" } },
@@ -132,7 +132,7 @@ namespace EDDeckLinkSetup
             { "el.err.none", new[] { "Aucun profil .streamDeckProfile dans le dossier d’export.", "No .streamDeckProfile file in the export folder." } },
 
             // Ulanzi
-            { "ul.title", new[] { "Ulanzi Studio (D200, D200H, D200X)", "Ulanzi Studio (D200, D200H, D200X)" } },
+            { "ul.title", new[] { "Ulanzi Studio (D200 (D200H, D200X : pas encore))", "Ulanzi Studio (D200 (D200H, D200X: not yet))" } },
             { "ul.text", new[] {
                 "Ulanzi Studio n’accepte pas les plugins Stream Deck ou StreamDock. Installez l’un de ces deux logiciels gratuits, qui remplacent Ulanzi Studio (quittez Ulanzi Studio avant de les lancer), puis ajoutez-y le plugin comme indiqué. Ce sont des projets indépendants, ni d’Ulanzi ni de l’auteur.",
                 "Ulanzi Studio does not accept Stream Deck or StreamDock plugins. Install one of these two free programs, which replace Ulanzi Studio (quit Ulanzi Studio before starting them), then add the plugin as shown. They are independent projects, made neither by Ulanzi nor by the author." } },

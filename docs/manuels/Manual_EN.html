@@ -35,7 +35,7 @@
   <div class="entry ch"><span>3. Installation</span><span>3</span></div>
   <div class="entry sub"><span>3.1 StreamDock and compatible (Stream Controller, VSD Craft, Soomfon, Mars Gaming)</span><span>3</span></div>
   <div class="entry sub"><span>3.2 Elgato Stream Deck</span><span>3</span></div>
-  <div class="entry sub"><span>3.3 Ulanzi D200, D200H, D200X</span><span>4</span></div>
+  <div class="entry sub"><span>3.3 Ulanzi D200</span><span>4</span></div>
   <div class="entry sub"><span>3.4 Update and uninstall</span><span>4</span></div>
   <div class="entry ch"><span>4. Game keys to bind</span><span>5</span></div>
   <div class="entry ch"><span>5. The plugin’s buttons</span><span>8</span></div>
@@ -73,7 +73,7 @@
 <!-- ===================== 1 ===================== -->
 <h1 style="break-before: auto">1. Overview</h1>
 <p><strong>ED-DECKLINK</strong> drives Elite Dangerous from a button deck: keys send game commands, show the state of your ship, SRV or commander on foot, and the deck switches scenes by itself as the situation changes (ship, combat mode, SRV, Rhino, on foot). The built-in <strong>BEEPER</strong> warns you when another player enters your instance.</p>
-<p>Version <strong>1.0</strong> is the first universal release: it carries over all the work done on the Streonor S15 and opens it to other decks. Setups other than the Streonor S15 have not been tested by the author yet: your feedback is welcome.</p>
+<p>Version <strong>1.0</strong> is the first universal release: it carries over all the work done on the Streonor S15 and opens it to other decks. Stream Controller, VSD Craft and the Ulanzi D200 (through Taurilanzi) have been tested; the Elgato software has not been yet: your feedback is welcome.</p>
 
 <!-- ===================== 2 ===================== -->
 <h1>2. Compatibility</h1>
@@ -82,10 +82,11 @@
   <thead><tr><th>Software and hardware</th><th>Support</th><th>Supplied scenes</th></tr></thead>
   <tbody>
     <tr><td>Stream Controller (StreamDock) + <strong>Streonor S15</strong></td><td>Full, tested</td><td>6 full scenes</td></tr>
-    <tr><td>Stream Controller (StreamDock): MiraBox, AJAZZ, TreasLin, generic decks</td><td>Full plugin</td><td>6 basic scenes to fill in</td></tr>
-    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Full plugin (same folder as StreamDock)</td><td>6 basic scenes to fill in</td></tr>
+    <tr><td>Stream Controller (StreamDock): MiraBox, AJAZZ, TreasLin, generic decks</td><td>Full plugin, tested</td><td>6 basic scenes to fill in</td></tr>
+    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Full plugin, tested (same folder as StreamDock)</td><td>6 basic scenes to fill in</td></tr>
     <tr><td><strong>Elgato Stream Deck</strong> software (MK.2, Mini, XL, +, Neo, Pedal, Mobile)</td><td>Full plugin, untested</td><td>Your profiles, declared by the assistant</td></tr>
-    <tr><td><strong>Ulanzi D200, D200H, D200X</strong> through Taurilanzi or OpenDeck</td><td>Possible</td><td>Depends on the software used</td></tr>
+    <tr><td><strong>Ulanzi D200</strong> through Taurilanzi</td><td>Full, tested (OpenDeck: possible, untested)</td><td>Depends on the software used</td></tr>
+    <tr><td><strong>Ulanzi D200H, D200X</strong></td><td>Not compatible for now</td><td>—</td></tr>
   </tbody>
 </table>
 <ul>
@@ -131,11 +132,11 @@
 </ol>
 <p>For a second Stream Deck model, empty the export folder and repeat steps 3 and 4 with its own profiles.</p>
 
-<h2 class="pb">3.3 Ulanzi D200, D200H, D200X</h2>
-<p>Ulanzi’s own software (Ulanzi Studio) does not accept Stream Deck or StreamDock plugins. To use ED-DECKLINK with a Ulanzi D200, D200H or D200X, go through one of these two free programs, which replace Ulanzi Studio. The setup’s <strong>Ulanzi</strong> page opens their download pages and the folder of the plugin to install:</p>
+<h2 class="pb">3.3 Ulanzi D200</h2>
+<p>Ulanzi’s own software (Ulanzi Studio) does not accept Stream Deck or StreamDock plugins. To use ED-DECKLINK with a Ulanzi D200, go through one of these two free programs, which replace Ulanzi Studio. The Ulanzi D200H and D200X are not compatible for now. The setup’s <strong>Ulanzi</strong> page opens their download pages and the folder of the plugin to install:</p>
 <ul>
-  <li><strong>Taurilanzi</strong> — an app for Ulanzi decks (Windows, macOS, Linux) that accepts StreamDock (Mirabox) plugins and many Elgato plugins. Download: <strong>https://taurilanzi.com/en/downloads</strong> (source code: https://github.com/fstechlabs/taurilanzi). In its plugins, choose to install from a folder and select the package’s StreamDock plugin (<em>files.conandecklink.elite.sdPlugin</em>).</li>
-  <li><strong>OpenDeck</strong> — free software compatible with Elgato Stream Deck plugins; Ulanzi decks are supported through a device plugin. Download: <strong>https://github.com/nekename/OpenDeck/releases/latest</strong> (.exe or .msi for Windows). Add support for your Ulanzi deck (device plugin), then click <em>Plugins</em> &gt; <em>Install from file</em> and pick the package’s Elgato plugin (<em>files.conandecklink.elite.streamDeckPlugin</em>).</li>
+  <li><strong>Taurilanzi</strong> (tested) — an app for Ulanzi decks (Windows, macOS, Linux) that accepts StreamDock (Mirabox) plugins and many Elgato plugins. Download: <strong>https://taurilanzi.com/en/downloads</strong> (source code: https://github.com/fstechlabs/taurilanzi). In its plugins, choose to install from a folder and select the package’s StreamDock plugin (<em>files.conandecklink.elite.sdPlugin</em>).</li>
+  <li><strong>OpenDeck</strong> (untested) — free software compatible with Elgato Stream Deck plugins; Ulanzi decks are supported through a device plugin. Download: <strong>https://github.com/nekename/OpenDeck/releases/latest</strong> (.exe or .msi for Windows). Add support for your Ulanzi deck (device plugin), then click <em>Plugins</em> &gt; <em>Install from file</em> and pick the package’s Elgato plugin (<em>files.conandecklink.elite.streamDeckPlugin</em>).</li>
 </ul>
 <p>Both programs are independent projects, made neither by Ulanzi nor by the author. Then check your game keys (<strong>Game keys</strong> button).</p>
 
@@ -430,7 +431,7 @@
 <p>ED-DECKLINK is developed and laid out by CMDR Conan Meriadec (MIT licence). Part of the code comes from streamdeck-elite by mhwlng (MIT licence, notice kept in the LICENSE file); it uses BarRaider’s Stream Deck Tools library and other open-source components listed in THIRD-PARTY-NOTICES.txt. BEEPER inspired by Frank’s BeepBeep (CMDR Frank Likes Pie) and elite-beepbeep (CMDR-WDX). The bundled sounds are royalty-free. Elite Dangerous is a trademark of Frontier Developments plc; this project is independent and is not affiliated with or endorsed by Frontier, HotSpot, Streonor, Elgato or Ulanzi. Provided without warranty.</p>
 <p><strong>Special thanks</strong> to <strong>CMDR McDust</strong>, ED-DECKLINK tester, for the trials and feedback.</p>
 <p><strong>History</strong>: 1.0 — first universal release (StreamDock all keyboards, Elgato, Ulanzi through Taurilanzi or OpenDeck, game key check). It follows the versions made for the Streonor S15 only.<br>
-1.0.1 — third-party licence notices completed, 3 sounds removed from the BEEPER.</p>
+1.0.1 — third-party licence notices completed, 3 sounds removed from the BEEPER; compatibility updated.</p>
 
 <!-- ===================== Appendix A ===================== -->
 <h1>Appendix A. Streonor S15 scenes</h1>
