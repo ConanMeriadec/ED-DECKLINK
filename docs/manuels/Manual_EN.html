@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ED-DECKLINK v1.0.1 · User manual</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Footer for this manual. The total (after "/") = number of PDF pages - 2
+     (cover and contents). build-manuels.ps1 checks it after generating the PDF. */
+  @page main {
+    @bottom-left { content: "ED-DECKLINK v1.0.1 · User manual"; }
+    @bottom-right { content: "Page " counter(page) " / 19"; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== Cover ===================== -->
+<section class="cover">
+  <img class="logo" src="img/logo.png" alt="ED-DECKLINK">
+  <div class="subtitle">Elite Dangerous plugin for button decks</div>
+  <div class="doctype">USER MANUAL</div>
+  <div class="version">v1.0.1</div>
+  <div class="edition">First universal release</div>
+  <div class="author">by <strong>CMDR Conan Meriadec</strong></div>
+  <div class="date">December 2026</div>
+</section>
+
+<!-- ===================== Contents ===================== -->
+<section class="toc">
+  <h1>Contents</h1>
+  <div class="entry ch"><span>1. Overview</span><span>1</span></div>
+  <div class="entry ch"><span>2. Compatibility</span><span>2</span></div>
+  <div class="entry sub"><span>2.1 HOTAS, joysticks and gamepads</span><span>2</span></div>
+  <div class="entry ch"><span>3. Installation</span><span>3</span></div>
+  <div class="entry sub"><span>3.1 StreamDock and compatible (Stream Controller, VSD Craft, Soomfon, Mars Gaming)</span><span>3</span></div>
+  <div class="entry sub"><span>3.2 Elgato Stream Deck</span><span>3</span></div>
+  <div class="entry sub"><span>3.3 Ulanzi D200, D200H, D200X</span><span>4</span></div>
+  <div class="entry sub"><span>3.4 Update and uninstall</span><span>4</span></div>
+  <div class="entry ch"><span>4. Game keys to bind</span><span>5</span></div>
+  <div class="entry ch"><span>5. The plugin’s buttons</span><span>8</span></div>
+  <div class="entry sub"><span>5.1 Toggle Button</span><span>8</span></div>
+  <div class="entry sub"><span>5.2 Static Button</span><span>8</span></div>
+  <div class="entry sub"><span>5.3 Fire Group Cycle</span><span>8</span></div>
+  <div class="entry sub"><span>5.4 Route Button</span><span>9</span></div>
+  <div class="entry sub"><span>5.5 Docking Request</span><span>9</span></div>
+  <div class="entry sub"><span>5.6 Supercruise Assist</span><span>9</span></div>
+  <div class="entry sub"><span>5.7 Info Display</span><span>9</span></div>
+  <div class="entry sub"><span>5.8 OnFoot Button</span><span>9</span></div>
+  <div class="entry sub"><span>5.9 Rhino Button</span><span>10</span></div>
+  <div class="entry sub"><span>5.10 Beeper, Beeper Sound, Beeper Volume</span><span>10</span></div>
+  <div class="entry sub"><span>5.11 Auto Scene (Elite)</span><span>10</span></div>
+  <div class="entry sub"><span>5.12 Dial Button and FireGroup Dial (Stream Deck +)</span><span>10</span></div>
+  <div class="entry ch"><span>6. Scenes and automatic switching</span><span>11</span></div>
+  <div class="entry ch"><span>7. BEEPER</span><span>12</span></div>
+  <div class="entry ch"><span>8. Troubleshooting</span><span>13</span></div>
+  <div class="entry ch"><span>9. Known limits</span><span>14</span></div>
+  <div class="entry ch"><span>10. Credits and licence</span><span>15</span></div>
+  <div class="entry ch"><span>Appendix A. Streonor S15 scenes</span><span>16</span></div>
+  <div class="entry sub"><span>A.1 Elite Main (ship)</span><span>16</span></div>
+  <div class="entry sub"><span>A.2 Elite Main Combat (combat mode)</span><span>16</span></div>
+  <div class="entry sub"><span>A.3 Elite InSRV (buggy)</span><span>16</span></div>
+  <div class="entry sub"><span>A.4 Elite OnFoot – main page</span><span>17</span></div>
+  <div class="entry sub"><span>A.5 EMOTES page (EMOTES key)</span><span>17</span></div>
+  <div class="entry sub"><span>A.6 OPTIONS page – Insight hub shortcuts</span><span>17</span></div>
+  <div class="entry sub"><span>A.7 Elite InRhino (mining SRV)</span><span>18</span></div>
+  <div class="entry sub"><span>A.8 Elite Beeper (BEEPER settings)</span><span>18</span></div>
+  <div class="entry ch"><span>Appendix B. Icon style guide</span><span>19</span></div>
+</section>
+
+<main class="main">
+
+<!-- ===================== 1 ===================== -->
+<h1 style="break-before: auto">1. Overview</h1>
+<p><strong>ED-DECKLINK</strong> drives Elite Dangerous from a button deck: keys send game commands, show the state of your ship, SRV or commander on foot, and the deck switches scenes by itself as the situation changes (ship, combat mode, SRV, Rhino, on foot). The built-in <strong>BEEPER</strong> warns you when another player enters your instance.</p>
+<p>Version <strong>1.0</strong> is the first universal release: it carries over all the work done on the Streonor S15 and opens it to other decks. Setups other than the Streonor S15 have not been tested by the author yet: your feedback is welcome.</p>
+
+<!-- ===================== 2 ===================== -->
+<h1>2. Compatibility</h1>
+<table>
+  <colgroup><col style="width:202pt"><col style="width:143pt"><col></colgroup>
+  <thead><tr><th>Software and hardware</th><th>Support</th><th>Supplied scenes</th></tr></thead>
+  <tbody>
+    <tr><td>Stream Controller (StreamDock) + <strong>Streonor S15</strong></td><td>Full, tested</td><td>6 full scenes</td></tr>
+    <tr><td>Stream Controller (StreamDock): MiraBox, AJAZZ, TreasLin, generic decks</td><td>Full plugin</td><td>6 basic scenes to fill in</td></tr>
+    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Full plugin (same folder as StreamDock)</td><td>6 basic scenes to fill in</td></tr>
+    <tr><td><strong>Elgato Stream Deck</strong> software (MK.2, Mini, XL, +, Neo, Pedal, Mobile)</td><td>Full plugin, untested</td><td>Your profiles, declared by the assistant</td></tr>
+    <tr><td><strong>Ulanzi D200, D200H, D200X</strong> through Taurilanzi or OpenDeck</td><td>Possible</td><td>Depends on the software used</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li><strong>System</strong>: Windows 10 or 11 with .NET Framework 4.8 (already present on Windows 11). The plugin is a Windows program.</li>
+  <li><strong>Game</strong>: Elite Dangerous (Frontier, Steam or Epic). On-foot buttons need Odyssey.</li>
+  <li><strong>Game controls</strong>: the plugin sends <strong>keyboard keys</strong>. Every command it uses needs a keyboard key in the game (chapter 4).</li>
+  <li><strong>Info screen</strong>: the 3 info slots belong to the Streonor S15. On other decks, put <em>Info Display</em> actions on keys.</li>
+  <li><strong>Dials</strong>: <em>Dial Button</em> and <em>FireGroup Dial</em> are only for decks with dials (Stream Deck +).</li>
+</ul>
+
+<h2>2.1 HOTAS, joysticks and gamepads</h2>
+<p>ED-DECKLINK works with your HOTAS, joysticks and gamepads: it never changes your game controls and your bindings stay as they are.</p>
+<ul>
+  <li><strong>A keyboard key on top, not instead</strong>: the plugin sends keyboard keys. For each command it uses, keep your HOTAS or gamepad button as the primary binding and add a keyboard key as the secondary binding (the game accepts two bindings per command). The physical button and the deck key then both work.</li>
+  <li><strong>The key check</strong> shows “NO KEYBOARD” in red for a command bound only to a HOTAS, a gamepad or the mouse: just add a keyboard key as its secondary binding.</li>
+  <li><strong>CHAFF, HEAT SINK and SHIELD CELL counters</strong>: presses made on a HOTAS or a joystick are counted (device seen by Windows as a game controller, button bound directly to the command and not in a fire group, up to 32 buttons and 1 hat per device). Presses made on an Xbox-type <strong>gamepad</strong> or on the <strong>mouse</strong> are not counted: for those commands, use the deck key or a keyboard key.</li>
+  <li>The other deck keys (landing gear, lights, cargo scoop, maps…) read the game state: they follow a press on the deck as well as one on your HOTAS or gamepad.</li>
+</ul>
+
+<!-- ===================== 3 ===================== -->
+<h1>3. Installation</h1>
+<p>Extract the <strong>whole</strong> zip into a folder, then double-click <strong>ED-DECKLINK Setup.exe</strong>. The setup opens on its welcome screen: pick the software that runs your deck (StreamDock and compatible, Elgato Stream Deck or Ulanzi). It shows for each one whether it is present on the PC and whether ED-DECKLINK is already installed. No administrator rights are needed. The button at the bottom of the sidebar switches the setup to French.</p>
+<p>If Windows shows “Windows protected your PC” (recent, unsigned program), click <em>More info</em>, then <em>Run anyway</em>.</p>
+
+<h2>3.1 StreamDock and compatible (Stream Controller, VSD Craft, Soomfon, Mars Gaming)</h2>
+<ol>
+  <li>Pick <strong>StreamDock</strong> (also for VSD Craft, Soomfon Stream Controller and Mars Gaming MSD Software, which use the same folder). The setup lists the keyboards found and the scenes each one will get.</li>
+  <li>If the deck software is running, click <strong>Close the software</strong> (it must be closed during the installation).</li>
+  <li>Click <strong>Install</strong>: the progress bar and the log follow each step.</li>
+  <li>Click <strong>Game keys</strong> to read the check of your controls (chapter 4), then <strong>Finish</strong>. The setup offers to start the deck software again.</li>
+</ol>
+<p>The setup finds every keyboard known to StreamDock and installs the 6 Elite scenes for each one: full scenes for the Streonor S15 (appendix A), basic scenes for the other keyboards (<em>Auto Scene</em> and BEEPER keys, to fill in by drag and drop). The Elite scenes are sorted Main, Main Combat, InSRV, InRhino, OnFoot, Beeper, after your other scenes. A keyboard must have been opened at least once in StreamDock to be found; if you add one later, run the installation again.</p>
+<p>Every replaced scene is first copied to an <em>elite-backup-…</em> folder (next to the <em>profiles</em> folder), together with StreamDock’s scene list.</p>
+
+<h2>3.2 Elgato Stream Deck</h2>
+<p>The Elgato software only lets a plugin switch to profiles that the plugin installed itself. So you build your Elite profiles in the Elgato software, and the setup hands them over to the plugin. Pick <strong>Elgato Stream Deck</strong> and follow the 5 steps on the page:</p>
+<ol>
+  <li><strong>Install the plugin</strong>: the Stream Deck software installs ED-DECKLINK (<em>Refresh</em> button to see the state).</li>
+  <li>Create your profiles with exactly these names: <em>Elite Main</em> (required), <em>Elite Main Combat</em>, <em>Elite InSRV</em>, <em>Elite InRhino</em>, <em>Elite OnFoot</em>, <em>Elite Beeper</em>. Put the ED-DECKLINK buttons you want on them, with an <em>Auto Scene (Elite)</em> button on each.</li>
+  <li><strong>Open the folder</strong> for exports (on the Desktop) and export your profiles into it (Preferences &gt; Profiles &gt; right-click &gt; Export).</li>
+  <li>Pick your Stream Deck model and click <strong>Declare the profiles</strong>.</li>
+  <li>In the Stream Deck software, delete the exported profiles, quit it completely, start it again and accept the installation of the ED-DECKLINK profiles. Then go on to <strong>Game keys</strong>.</li>
+</ol>
+<p>For a second Stream Deck model, empty the export folder and repeat steps 3 and 4 with its own profiles.</p>
+
+<h2 class="pb">3.3 Ulanzi D200, D200H, D200X</h2>
+<p>Ulanzi’s own software (Ulanzi Studio) does not accept Stream Deck or StreamDock plugins. To use ED-DECKLINK with a Ulanzi D200, D200H or D200X, go through one of these two free programs, which replace Ulanzi Studio. The setup’s <strong>Ulanzi</strong> page opens their download pages and the folder of the plugin to install:</p>
+<ul>
+  <li><strong>Taurilanzi</strong> — an app for Ulanzi decks (Windows, macOS, Linux) that accepts StreamDock (Mirabox) plugins and many Elgato plugins. Download: <strong>https://taurilanzi.com/en/downloads</strong> (source code: https://github.com/fstechlabs/taurilanzi). In its plugins, choose to install from a folder and select the package’s StreamDock plugin (<em>files.conandecklink.elite.sdPlugin</em>).</li>
+  <li><strong>OpenDeck</strong> — free software compatible with Elgato Stream Deck plugins; Ulanzi decks are supported through a device plugin. Download: <strong>https://github.com/nekename/OpenDeck/releases/latest</strong> (.exe or .msi for Windows). Add support for your Ulanzi deck (device plugin), then click <em>Plugins</em> &gt; <em>Install from file</em> and pick the package’s Elgato plugin (<em>files.conandecklink.elite.streamDeckPlugin</em>).</li>
+</ul>
+<p>Both programs are independent projects, made neither by Ulanzi nor by the author. Then check your game keys (<strong>Game keys</strong> button).</p>
+
+<h2>3.4 Update and uninstall</h2>
+<ul>
+  <li><strong>Update</strong>: run the new version’s ED-DECKLINK Setup.exe. BEEPER settings (learned friends, sounds, volumes) and countermeasure counters are kept; your edits to the Elite scenes are replaced but stay in the backup folder.</li>
+  <li><strong>Former “Elite Dangerous” plugin</strong> (<em>com.mhwlng.elite</em>): the StreamDock installation replaces it with ED-DECKLINK, carries over its counters and converts its keys placed in your own scenes.</li>
+  <li><strong>StreamDock uninstall</strong>: <strong>Uninstall</strong> button on the welcome screen (StreamDock closed). It also removes the BEEPER settings. With Elgato, remove the plugin from the Stream Deck software.</li>
+  <li><strong>Without the graphical setup</strong>: the <em>files</em> folder also holds the Install.bat, Uninstall.bat and Verifier_touches.bat scripts, usable in a console.</li>
+</ul>
+
+<!-- ===================== 4 ===================== -->
+<h1>4. Game keys to bind</h1>
+<p>The plugin presses <strong>keyboard keys</strong> for you: it reads your game controls (active preset) and sends the key you chose. A command with no keyboard key (nothing bound, or only a HOTAS, mouse or gamepad button) cannot be triggered by the plugin: the matching deck button does nothing.</p>
+<p><strong>Automatic check</strong>: during the installation (<strong>Game keys</strong> page), and at any time with the <strong>Check game keys</strong> button of the welcome screen, the plugin checks your game controls and shows each command in green (OK, with the key found) or red (MISSING, or NO KEYBOARD when it only exists on a HOTAS). The report is saved on the Desktop (<em>ED-DECKLINK - touches du jeu.txt</em>) and opens by itself when something is missing. After adding a key in the game (Options &gt; Controls), nothing to restart: the plugin reads your controls again at once.</p>
+<p>Commands needed by the buttons of the supplied scenes:</p>
+
+<h3>Ship</h3>
+<table>
+  <colgroup><col style="width:271pt"><col></colgroup>
+  <thead><tr><th>Function</th><th>Command (.binds file)</th></tr></thead>
+  <tbody>
+    <tr><td>Landing gear</td><td>LandingGearToggle</td></tr>
+    <tr><td>Hardpoints</td><td>DeployHardpointToggle</td></tr>
+    <tr><td>Cargo scoop</td><td>ToggleCargoScoop</td></tr>
+    <tr><td>Ship lights</td><td>ShipSpotLightToggle</td></tr>
+    <tr><td>Night vision</td><td>NightVisionToggle</td></tr>
+    <tr><td>HUD mode (combat / analysis)</td><td>PlayerHUDModeToggle</td></tr>
+    <tr><td>Galaxy map</td><td>GalaxyMapOpen</td></tr>
+    <tr><td>System map</td><td>SystemMapOpen</td></tr>
+    <tr><td>Next fire group</td><td>CycleFireGroupNext</td></tr>
+    <tr><td>Target next system in route</td><td>TargetNextRouteSystem</td></tr>
+    <tr><td>UI focus</td><td>UIFocus</td></tr>
+  </tbody>
+</table>
+
+<h3>Interface and camera</h3>
+<table>
+  <colgroup><col style="width:246pt"><col></colgroup>
+  <thead><tr><th>Function</th><th>Command (.binds file)</th></tr></thead>
+  <tbody>
+    <tr><td>UI left</td><td>UI_Left</td></tr>
+    <tr><td>UI right</td><td>UI_Right</td></tr>
+    <tr><td>UI up</td><td>UI_Up</td></tr>
+    <tr><td>UI down</td><td>UI_Down</td></tr>
+    <tr><td>UI select</td><td>UI_Select</td></tr>
+    <tr><td>UI back</td><td>UI_Back</td></tr>
+    <tr><td>Next panel tab</td><td>CycleNextPanel</td></tr>
+    <tr><td>Previous panel tab</td><td>CyclePreviousPanel</td></tr>
+    <tr><td>External camera (ship)</td><td>PhotoCameraToggle</td></tr>
+  </tbody>
+</table>
+
+<h3 class="pb">SRV</h3>
+<table>
+  <colgroup><col style="width:221pt"><col></colgroup>
+  <thead><tr><th>Function</th><th>Command (.binds file)</th></tr></thead>
+  <tbody>
+    <tr><td>Galaxy map (SRV)</td><td>GalaxyMapOpen_Buggy</td></tr>
+    <tr><td>System map (SRV)</td><td>SystemMapOpen_Buggy</td></tr>
+    <tr><td>Cargo scoop (SRV)</td><td>ToggleCargoScoop_Buggy</td></tr>
+    <tr><td>Headlights (SRV)</td><td>HeadlightsBuggyButton</td></tr>
+    <tr><td>Turret mode (SRV)</td><td>ToggleBuggyTurretButton</td></tr>
+    <tr><td>Drive assist (SRV)</td><td>ToggleDriveAssist</td></tr>
+    <tr><td>Handbrake (SRV)</td><td>AutoBreakBuggyButton</td></tr>
+    <tr><td>Recall / dismiss ship</td><td>RecallDismissShip</td></tr>
+    <tr><td>External camera (SRV)</td><td>PhotoCameraToggle_Buggy</td></tr>
+    <tr><td>Next fire group (SRV)</td><td>BuggyCycleFireGroupNext</td></tr>
+  </tbody>
+</table>
+
+<h3>On foot</h3>
+<table>
+  <colgroup><col style="width:208pt"><col></colgroup>
+  <thead><tr><th>Function</th><th>Command (.binds file)</th></tr></thead>
+  <tbody>
+    <tr><td>Galaxy map (on foot)</td><td>GalaxyMapOpen_Humanoid</td></tr>
+    <tr><td>System map (on foot)</td><td>SystemMapOpen_Humanoid</td></tr>
+    <tr><td>Flashlight</td><td>HumanoidToggleFlashlightButton</td></tr>
+    <tr><td>Night vision (on foot)</td><td>HumanoidToggleNightVisionButton</td></tr>
+    <tr><td>External camera (on foot)</td><td>PhotoCameraToggle_Humanoid</td></tr>
+    <tr><td>Medkit</td><td>HumanoidHealthPack</td></tr>
+    <tr><td>Personal shield</td><td>HumanoidToggleShieldsButton</td></tr>
+    <tr><td>Energy cell</td><td>HumanoidBattery</td></tr>
+    <tr><td>Holster weapon</td><td>HumanoidHideWeaponButton</td></tr>
+    <tr><td>Tool mode</td><td>HumanoidToggleToolModeButton</td></tr>
+    <tr><td>Clear authority level</td><td>HumanoidClearAuthorityLevel</td></tr>
+    <tr><td>Access panel (Insight)</td><td>HumanoidOpenAccessPanelButton</td></tr>
+    <tr><td>Frag grenade</td><td>HumanoidSelectFragGrenade</td></tr>
+    <tr><td>EMP grenade</td><td>HumanoidSelectEMPGrenade</td></tr>
+    <tr><td>Shield grenade</td><td>HumanoidSelectShieldGrenade</td></tr>
+    <tr><td>Emote 1</td><td>HumanoidEmoteSlot1</td></tr>
+    <tr><td>Emote 2</td><td>HumanoidEmoteSlot2</td></tr>
+    <tr><td>Emote 3</td><td>HumanoidEmoteSlot3</td></tr>
+    <tr><td>Emote 4</td><td>HumanoidEmoteSlot4</td></tr>
+    <tr><td>Emote 5</td><td>HumanoidEmoteSlot5</td></tr>
+    <tr><td>Emote 6</td><td>HumanoidEmoteSlot6</td></tr>
+    <tr><td>Emote 7</td><td>HumanoidEmoteSlot7</td></tr>
+    <tr><td>Emote 8</td><td>HumanoidEmoteSlot8</td></tr>
+  </tbody>
+</table>
+
+<h3>Counters (keyboard key OR HOTAS button)</h3>
+<table>
+  <colgroup><col style="width:289pt"><col></colgroup>
+  <thead><tr><th>Function</th><th>Command (.binds file)</th></tr></thead>
+  <tbody>
+    <tr><td>Chaff (CHAFF counter)</td><td>FireChaffLauncher</td></tr>
+    <tr><td>Heat sink (HEAT SINK counter)</td><td>DeployHeatSink</td></tr>
+    <tr><td>Shield cell (SHIELD CELL counter)</td><td>UseShieldCell</td></tr>
+  </tbody>
+</table>
+<p>If you add other functions with <em>Toggle Button</em>, <em>Static Button</em> or the dials, the chosen command needs a keyboard key too. The BEEPER and the displays (Info Display, Rhino) need no key.</p>
+
+<!-- ===================== 5 ===================== -->
+<h1>5. The plugin’s buttons</h1>
+<p>In StreamDock (or the Stream Deck software), the buttons are in the <strong>ED-DECKLINK</strong> category of the right-hand menu: drag one onto a key, then set it up in the bottom panel. Each button comes with its icon. Colours follow the same rule everywhere: <strong>orange</strong> = idle or off, <strong>cyan</strong> = active, <strong>green</strong> = good level, <strong>red</strong> = alert or empty, <strong>purple</strong> = illegal or wanted.</p>
+
+<h2>5.1 Toggle Button</h2>
+<img class="ico" src="img/btn-toggle.png" alt="Toggle Button">
+<p>Two-state button for a game function, following the real state read from the game (orange icon = off, cyan = on). Settings: <strong>Function</strong> and the two icons (<em>On Image</em>, <em>Off Image</em>).</p>
+<p>Functions: Analysis Mode (combat / analysis HUD), Cargo Scoop, Recall / Dismiss Ship, Flight Assist, External Camera, Galaxy Map, Hardpoints, Landing Gear, Lights, Night Vision, Silent Running, SRV Drive Assist, SRV Handbrake, SRV Turret, Supercruise, System Map, Comms Panel, Nav Panel, Role Panel, Systems Panel.</p>
+<img class="strip clear" src="img/ex-toggle.png" alt="Toggle Button icon examples" style="width:326.2pt">
+<ul>
+  <li>The same function works in the ship, in the SRV and on foot where the game allows it (Lights = ship lights, SRV headlights or flashlight; Galaxy / System Map; Night Vision; External Camera).</li>
+  <li><strong>Lights</strong>: three icons (off, lights, high beam); in the SRV, the key follows the game’s cycle.</li>
+  <li><strong>External Camera</strong>: the game does not say whether the camera is active; the orange / cyan icon follows your presses.</li>
+  <li><strong>System Map</strong>: every second, the icon alternates with the commander’s <strong>criminal state</strong> in the system (yellow = unconfirmed crime, red = wanted).</li>
+</ul>
+<div class="icons-inline"><img src="img/ex-systemmap-1.png" alt="System Map"><img src="img/ex-systemmap-2.png" alt="System Map, unconfirmed crime"><img src="img/ex-systemmap-3.png" alt="System Map, wanted"></div>
+
+<h2>5.2 Static Button</h2>
+<img class="ico" src="img/btn-static.png" alt="Static Button">
+<p>Sends a game command on each press, with no state. Setting: <strong>Function</strong>, out of more than 150 commands (targets, crew orders, emotes, interface, camera…). The icon is chosen freely in StreamDock. The supplied scenes use it for emotes and inside the on-foot OPTIONS page shortcuts.</p>
+<img class="strip clear" src="img/ex-emotes.png" alt="Emote icon examples" style="width:231.7pt">
+
+<h2>5.3 Fire Group Cycle</h2>
+<img class="ico double" src="img/btn-firegroup.png" alt="Fire Group Cycle">
+<p>Next or previous fire group (<strong>Direction</strong> setting), with the active group number shown on the key. In the SRV, it cycles the SRV fire groups. After a premium ammo synthesis, the key turns cyan with PREMIUM.</p>
+
+<h2 class="clear pb">5.4 Route Button</h2>
+<img class="ico double" src="img/btn-route.png" alt="Route Button">
+<p>Targets the next system of your route (cyan icon when a route is plotted). Settings: icon and colour for the enabled and disabled states, optional sound.</p>
+
+<h2 class="clear">5.5 Docking Request</h2>
+<img class="ico" src="img/btn-docking.png" alt="Docking Request">
+<p>Docking request in one press (the game has no key for it: the plugin replays the left panel sequence). The key shows one text per state, with the destination name at the top:</p>
+<table class="clear">
+  <colgroup><col style="width:138pt"><col style="width:64pt"><col></colgroup>
+  <thead><tr><th>Text</th><th>Colour</th><th>When</th></tr></thead>
+  <tbody>
+    <tr><td>DEACTIVATED</td><td>red</td><td>No station nearby, or request impossible</td></tr>
+    <tr><td>REQUEST</td><td>orange</td><td>Ready: the press sends the request</td></tr>
+    <tr><td>SEND</td><td>cyan</td><td>Sending, then waiting for the answer</td></tr>
+    <tr><td>GRANTED</td><td>green</td><td>Docking granted</td></tr>
+    <tr><td>DENIED</td><td>red</td><td>Denied (out of range, no room…)</td></tr>
+    <tr><td>DOCKED / LANDED</td><td>red</td><td>Docked or landed</td></tr>
+  </tbody>
+</table>
+<p>Setting: <strong>Sequence</strong> (the key sequence, editable if your panel differs).</p>
+
+<h2>5.6 Supercruise Assist</h2>
+<img class="ico" src="img/btn-scassist.png" alt="Supercruise Assist">
+<p>Turns on supercruise assist towards the target by replaying the left panel sequence. Setting: <strong>Sequence</strong>.</p>
+
+<h2 class="clear">5.7 Info Display</h2>
+<img class="ico" src="img/btn-info.png" alt="Info Display">
+<p>Shows live information, picked in <strong>Information</strong>: fuel, cargo and limpets, hull (health on foot), oxygen, heading, temperature, altitude, chaff, heat sinks, shield cells, shields, alerts (heat, danger, interdiction, low fuel), pips (SYS / ENG / WEP), remaining jumps, current system, fire group, legal status.</p>
+<ul class="clear">
+  <li>On the Streonor S15, the 3 info screen slots use this button.</li>
+  <li><strong>Chaff, heat sinks, shield cells</strong>: the game does not report their use. The plugin starts from the ship’s stock and takes 1 off for each press it sees, on the keyboard <strong>or on a HOTAS</strong> (button bound directly to the command, not in a fire group). It remembers each ship’s true maximum, counts syntheses and turns cyan PREMIUM after a premium synthesis. The count resets on rearm or ship change. HOTAS diagnosis: <em>hotas.log</em> file in the plugin folder.</li>
+</ul>
+
+<h2>5.8 OnFoot Button</h2>
+<img class="ico" src="img/btn-onfoot.png" alt="OnFoot Button">
+<p>On-foot buttons with dynamic icons (Odyssey), picked in <strong>Kind</strong>. They are dimmed when you are not on foot.</p>
+<img class="strip beside" src="img/ex-onfoot.png" alt="OnFoot icon examples" style="width:373.5pt">
+<ul class="clear pb">
+  <li><strong>Health (medkit)</strong>: number of medkits (“×N”); red at 0, orange at 1, green at 2 and more. A press = one medkit.</li>
+  <li><strong>Battery (energy cell)</strong>: energy cells in the backpack (segments + “×N”); red at 0, orange at 1–2, green at 3 and more.</li>
+  <li><strong>Suit shield</strong>: cyan = on, red = off. <strong>Holster / draw</strong>: orange = holstered, cyan = weapon drawn.</li>
+  <li><strong>Tool mode</strong>: icon of the tool in hand; orange in legal mode, purple in illegal mode.</li>
+  <li><strong>Grenade type</strong>: picks and shows the type (frag, EMP, shield).</li>
+  <li><strong>Clear authority level</strong>: orange when “Clean”, purple when wanted; a press clears the authority level.</li>
+  <li><strong>Options (Insight hub)</strong>: holds the access panel key; used in the OPTIONS page shortcuts.</li>
+  <li><strong>Backpack</strong>: opens the backpack; purple when it holds a stolen item or illegal cargo.</li>
+</ul>
+
+<h2>5.9 Rhino Button</h2>
+<img class="ico" src="img/btn-rhino.png" alt="Rhino Button">
+<p>Displays for the Rhino mining SRV, picked in <strong>Kind</strong> (“NO RHINO” outside a Rhino):</p>
+<ul style="margin-left:58.5pt">
+  <li><strong>Mining efficiency</strong>: refining yield of the session (green ≥ 90 %, yellow ≥ 80 %, orange ≥ 70 %, red below).</li>
+  <li><strong>Refined total</strong>: tonnes refined this session; a press resets it to 0.</li>
+  <li><strong>Distance from drop</strong>: distance and arrow to the drop point, relative to the Rhino’s heading (up = straight ahead).</li>
+  <li><strong>Rhino cargo</strong>: hold in tonnes / 72, green bar, yellow at 75 %, red at 95 %.</li>
+</ul>
+
+<h2 class="clear">5.10 Beeper, Beeper Sound, Beeper Volume</h2>
+<div class="ico-group"><img src="img/btn-beeper.png" alt="Beeper"><img src="img/btn-beeper-sound.png" alt="Beeper Sound"><img src="img/btn-beeper-volume.png" alt="Beeper Volume"></div>
+<ul style="padding-left:0; margin-top:0">
+  <li><strong>Beeper</strong>: BEEPER state (chapter 7). <strong>Press</strong> setting: <em>BEEPER ON / OFF</em>, or <em>Open the Elite Beeper scene</em> (opens the settings scene).</li>
+  <li><strong>Beeper Sound</strong>: a press moves to the next sound and plays it. <strong>Alert</strong> setting: CMDR alert (unknown player) or friend alert. Friend alert: a <strong>long press (1.5 s)</strong> mutes the friend alert (orange <strong>MUTED</strong> key): friends are still shown in cyan on the BEEPER key, but no sound is played. Another press, long or short, brings the sound back.</li>
+  <li><strong>Beeper Volume</strong>: volume of the chosen alert, ±10 % per press, played on each press. <strong>Alert</strong> and <strong>Direction</strong> settings.</li>
+</ul>
+
+<h2 class="clear">5.11 Auto Scene (Elite)</h2>
+<img class="ico" src="img/btn-autoscene.png" alt="Auto Scene (Elite)">
+<p>Goes back to the Elite scene matching your situation (ship, combat mode, SRV, Rhino, on foot), even if it has not changed. Put one in every scene that is not chosen automatically (Beeper scene, your own scenes). The scene changes when the key is <strong>released</strong>.</p>
+
+<h2 class="clear">5.12 Dial Button and FireGroup Dial (Stream Deck +)</h2>
+<img class="ico" src="img/btn-dial.png" alt="Dial Button and FireGroup Dial">
+<p>Buttons for dials: <strong>Dial Button</strong> binds a command to each turning direction, to the dial press, to a touch and to a long touch on the screen; <strong>FireGroup Dial</strong> cycles fire groups when turned and shows the active group.</p>
+<div class="clear"></div>
+
+<!-- ===================== 6 ===================== -->
+<h1>6. Scenes and automatic switching</h1>
+<p>The plugin picks the scene by its <strong>name</strong>. The Elite scenes are, in the order they are checked:</p>
+<table>
+  <colgroup><col style="width:136pt"><col></colgroup>
+  <thead><tr><th>Scene</th><th>Shown when</th></tr></thead>
+  <tbody>
+    <tr><td>Elite InRhino</td><td>You are in a Rhino SRV</td></tr>
+    <tr><td>Elite InSRV</td><td>You are in an SRV</td></tr>
+    <tr><td>Elite OnFoot</td><td>You are on foot</td></tr>
+    <tr><td>Elite Main Combat</td><td>Ship in combat mode</td></tr>
+    <tr><td>Elite Main</td><td>Every other case (base scene)</td></tr>
+    <tr><td>Elite Beeper</td><td>Never automatically: opened by the Beeper button</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li><strong>Do not rename</strong> the Elite scenes. You may change their content freely.</li>
+  <li>Automatic switching only happens while the game is running; the <em>Auto Scene</em> button forces it at any time.</li>
+  <li>A missing scene is simply skipped: only <em>Elite Main</em> is required.</li>
+  <li>Other game states can be used as scene names (e.g. <em>Elite Hardpoints</em>, <em>Elite Supercruise</em>, <em>Elite Docked</em>); the <em>Inv</em> prefix inverts a state. Full list: wiki of the original streamdeck-elite project.</li>
+</ul>
+<p>The full Streonor S15 scenes are described in appendix A.</p>
+
+<!-- ===================== 7 ===================== -->
+<h1>7. BEEPER</h1>
+<p>The BEEPER warns you when another player enters your instance: a sound and the BEEPER key display. It runs all the time, whatever scene is shown, and it is <strong>on by default</strong>.</p>
+<img class="illustration" src="img/beeper-states.png" alt="BEEPER key states" style="width:334.5pt">
+<table>
+  <colgroup><col style="width:138pt"><col style="width:83pt"><col></colgroup>
+  <thead><tr><th>Display</th><th>Colour</th><th>When</th></tr></thead>
+  <tbody>
+    <tr><td>OFF</td><td>orange</td><td>BEEPER switched off</td></tr>
+    <tr><td>CLEAR</td><td>green</td><td>Nobody else in the instance</td></tr>
+    <tr><td>x CMDR</td><td>red</td><td>At least one unknown player</td></tr>
+    <tr><td>friend’s name / x FRIENDS</td><td>cyan</td><td>Friends only</td></tr>
+    <tr><td>NO DATA</td><td>red</td><td>Game history not found (game never started on this Windows account)</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li><strong>Detection</strong>: the game logs the players you meet in its history; the BEEPER watches it. The count resets on every instance change (jump, supercruise, death, loading).</li>
+  <li><strong>Sounds</strong>: a single sound when entering an instance that is already occupied, then one per newcomer, at least 5 s between two sounds. <strong>CMDR</strong> alert (<em>Coyote</em> sound by default) and <strong>friend</strong> alert (<em>Friend</em> sound), which can be muted with a long press on the friend Beeper Sound key. 13 sounds supplied; any .wav or .mp3 file copied into <em>Sounds\Beeper</em> in the plugin folder shows up in the list.</li>
+  <li><strong>Friends</strong>: your in-game friends list is read automatically. The history only holds IDs: the plugin learns which ID belongs to which friend when you <strong>target</strong> them, when they write in <strong>local chat</strong> or when you fly in a <strong>wing</strong> with them. The <em>Use my in-game friends list</em> box and the <em>Detected</em> list are in the Beeper button’s settings.</li>
+  <li><strong>Settings</strong> saved in <em>%LOCALAPPDATA%\ED-DECKLINK\Beeper.json</em>.</li>
+  <li><strong>Limits</strong>: the alert may come a few seconds after the real arrival (when the game writes its history); the game does not report when a player leaves; a friend not yet linked triggers the CMDR alert.</li>
+</ul>
+
+<!-- ===================== 8 ===================== -->
+<h1>8. Troubleshooting</h1>
+<table>
+  <colgroup><col style="width:139pt"><col></colgroup>
+  <thead><tr><th>Problem</th><th>Solution</th></tr></thead>
+  <tbody>
+    <tr><td>A button does nothing</td><td>The command has no keyboard key in the game: open the setup’s Game keys page and add the missing key.</td></tr>
+    <tr><td>The Elite scenes do not show (StreamDock)</td><td>Open the keyboard once in StreamDock (create any scene), then run the installation again.</td></tr>
+    <tr><td>The scene does not switch by itself</td><td>The game must be running. Check the scene names (chapter 6); with Elgato, that the assistant declared the profiles. The Auto Scene button forces the switch.</td></tr>
+    <tr><td>The Elite scenes are not in order</td><td>Sort them by hand in StreamDock.</td></tr>
+    <tr><td>A countermeasure counter is wrong</td><td>It resets on rearm or ship change; with a HOTAS, see <em>hotas.log</em>.</td></tr>
+    <tr><td>BEEPER: a friend shows in red</td><td>Their ID is not learned yet: target them once while they are in your instance.</td></tr>
+    <tr><td>BEEPER: no sound</td><td>Check that the BEEPER is on and the alert volume; sound goes to Windows’ default audio device.</td></tr>
+    <tr><td>Plugin log</td><td><em>pluginlog.log</em> in the plugin folder (StreamDock: <em>%APPDATA%\HotSpot\StreamDock\plugins\com.conandecklink.elite.sdPlugin</em>; Elgato: <em>%APPDATA%\Elgato\StreamDeck\Plugins\com.conandecklink.elite.sdPlugin</em>).</td></tr>
+  </tbody>
+</table>
+
+<!-- ===================== 9 ===================== -->
+<h1>9. Known limits</h1>
+<ul>
+  <li>Version 1.0.1: full scenes are only supplied for the Streonor S15; other decks get basic scenes.</li>
+  <li>The plugin only sends keyboard keys.</li>
+  <li>The game does not publish: suit energy, exact authority level, the tool’s legal mode, camera state. The buttons concerned follow your presses or the journal events.</li>
+  <li>The DISCORD and OBS keys of the full S15 scenes lead to one of the author’s personal scenes: replace them with your own shortcuts.</li>
+  <li>The on-foot OPTIONS page shortcuts assume the standard Insight hub menu.</li>
+  <li>Ship notoriety is not shown in this version: its mechanics were just changed in the game and still need testing.</li>
+</ul>
+
+<!-- ===================== 10 ===================== -->
+<h1>10. Credits and licence</h1>
+<p>ED-DECKLINK is developed and laid out by CMDR Conan Meriadec (MIT licence). Part of the code comes from streamdeck-elite by mhwlng (MIT licence, notice kept in the LICENSE file); it uses BarRaider’s Stream Deck Tools library and other open-source components listed in THIRD-PARTY-NOTICES.txt. BEEPER inspired by Frank’s BeepBeep (CMDR Frank Likes Pie) and elite-beepbeep (CMDR-WDX). The bundled sounds are royalty-free. Elite Dangerous is a trademark of Frontier Developments plc; this project is independent and is not affiliated with or endorsed by Frontier, HotSpot, Streonor, Elgato or Ulanzi. Provided without warranty.</p>
+<p><strong>Special thanks</strong> to <strong>CMDR McDust</strong>, ED-DECKLINK tester, for the trials and feedback.</p>
+<p><strong>History</strong>: 1.0 — first universal release (StreamDock all keyboards, Elgato, Ulanzi through Taurilanzi or OpenDeck, game key check). It follows the versions made for the Streonor S15 only.<br>
+1.0.1 — third-party licence notices completed, 3 sounds removed from the BEEPER.</p>
+
+<!-- ===================== Appendix A ===================== -->
+<h1>Appendix A. Streonor S15 scenes</h1>
+<p>The grids mirror the StreamDock window: 3 rows of 5 keys. The 3 info screen slots are given under each grid. DISCORD / OBS: see chapter 9.</p>
+
+<h2>A.1 Elite Main (ship)</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>ROUTE</td><td>BEEPER</td></tr>
+    <tr><td>Row 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SC ASSIST</td><td>DOCKING</td></tr>
+    <tr><td>Row 3</td><td>HARDPOINTS</td><td>MODE</td><td>GROUP</td><td>LANDING GEAR</td><td>Info: cargo</td></tr>
+  </tbody>
+</table>
+<p>Info screen: fuel · clock · alerts.</p>
+<ul>
+  <li><strong>BEEPER</strong>: BEEPER status (chapter 7); a press opens the <em>Elite Beeper</em> scene.</li>
+  <li><strong>ROUTE</strong>: next jump of the route. <strong>SC ASSIST</strong>: supercruise assist. <strong>DOCKING</strong>: docking request (5.5).</li>
+  <li><strong>SYSTEM / GALAXY</strong>: system and galaxy maps. <strong>GROUP</strong>: next fire group. <strong>MODE</strong>: combat / analysis HUD.</li>
+  <li><strong>CARGO</strong>: cargo scoop. <strong>LIGHTS</strong>: headlights (off / on icon). <strong>LANDING GEAR</strong>: landing gear.</li>
+</ul>
+
+<h2>A.2 Elite Main Combat (combat mode)</h2>
+<p>Same layout as <em>Elite Main</em>, in combat mode, with the countermeasure counters:</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>ROUTE</td><td>BEEPER</td></tr>
+    <tr><td>Row 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SC ASSIST</td><td>DOCKING</td></tr>
+    <tr><td>Row 3</td><td>HARDPOINTS</td><td>MODE</td><td>GROUP</td><td>LANDING GEAR</td><td>Info: alerts</td></tr>
+  </tbody>
+</table>
+<p>Info screen: <strong>chaff</strong> · <strong>heat sinks</strong> · <strong>shield cells</strong> (5.7).</p>
+<p>The scene shows up by itself when you switch to combat mode aboard the ship, and <em>Elite Main</em> comes back in analysis mode.</p>
+
+<h2>A.3 Elite InSRV (buggy)</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>DRIVE ASSIST</td><td>OBS</td></tr>
+    <tr><td>Row 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SHIP</td><td>CAMERA</td></tr>
+    <tr><td>Row 3</td><td>MODE</td><td>GROUP</td><td>TURRET</td><td>HANDBRAKE</td><td>Info: cargo</td></tr>
+  </tbody>
+</table>
+<p>Info screen: fuel · heading · shield.</p>
+<ul>
+  <li><strong>CAMERA</strong>: external camera, 2 orange / cyan icons. <strong>SHIP</strong>: recall / dismiss ship.</li>
+  <li><strong>LIGHTS</strong>: off / low beam / high beam. <strong>TURRET</strong>: turret. <strong>HANDBRAKE</strong>: handbrake.</li>
+</ul>
+
+<h2 class="pb">A.4 Elite OnFoot – main page</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info: temperature</td><td>AUTHORITY</td></tr>
+    <tr><td>Row 2</td><td>NIGHT VISION</td><td>FLASHLIGHT</td><td>MEDIC</td><td>CELLS</td><td>SHIELD</td></tr>
+    <tr><td>Row 3</td><td>GRENADE</td><td>HOLSTER</td><td>TOOL</td><td>EMOTES → page 2</td><td>OPTIONS → page 3</td></tr>
+  </tbody>
+</table>
+<p>Info screen: health · shield · oxygen.</p>
+<h3>Dynamic-icon buttons (colours):</h3>
+<ul>
+  <li><strong>MEDIC</strong>: medkits in your backpack, shown as “×N”. Red at 0, orange at 1, green at 2 or more. One press = use a medkit.</li>
+  <li><strong>CELLS</strong>: energy cells in your backpack (up to 3 lit segments + “×N”). Red at 0, orange at 1–2, green at 3 or more. One press = use a cell.</li>
+  <li><strong>SHIELD</strong>: suit shield: cyan = on, red = off, orange = unknown.</li>
+  <li><strong>HOLSTER</strong>: orange = weapon holstered, cyan = weapon drawn.</li>
+  <li><strong>GRENADE</strong>: selects and shows the type (frag, EMP, shield); cyan when a grenade is in hand.</li>
+  <li><strong>TOOL</strong>: icon of the tool in hand (analyser, arc cutter, sampler, energy link…). Orange in legal mode, purple in illegal mode (see limits).</li>
+  <li><strong>AUTHORITY</strong>: orange when you are “Clean”, purple when you are wanted. A press clears the authority level.</li>
+  <li>All icons are dimmed when you are not on foot.</li>
+</ul>
+
+<h2>A.5 EMOTES page (EMOTES key)</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>RETOUR</td><td>–</td><td>POINT</td><td>GO</td><td>–</td></tr>
+    <tr><td>Row 2</td><td>–</td><td>SALUTE</td><td>WAVE</td><td>AGREE</td><td>DISAGREE</td></tr>
+    <tr><td>Row 3</td><td>–</td><td>–</td><td>STOP</td><td>APPLAUD</td><td>–</td></tr>
+  </tbody>
+</table>
+<p>The game’s emotes 1 to 8. RETOUR goes back to the main page.</p>
+
+<h2>A.6 OPTIONS page – Insight hub shortcuts</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>RETOUR</td><td>NAVIGATION</td><td>CODEX</td><td>CMDR</td><td>GALNET</td></tr>
+    <tr><td>Row 2</td><td>TRANS&shy;ACTIONS</td><td>SQUADRON</td><td>POWERPLAY</td><td>CONTACTS</td><td>ENGINEER</td></tr>
+    <tr><td>Row 3</td><td>SHIP</td><td>APEX</td><td>FLEET</td><td>COMMS</td><td>BACKPACK</td></tr>
+  </tbody>
+</table>
+<p>Each key opens the access panel (held key), waits, then navigates the menu and confirms, in a single press. APEX = shuttle, SHIP = dismiss ship, FLEET = Fleet Carrier. BACKPACK is purple when the backpack holds a stolen item. RETOUR goes back to the main page.</p>
+
+<h2 class="pb">A.7 Elite InRhino (mining SRV)</h2>
+<p>Scene used when you are in a Rhino SRV. The DROP, TOTAL, CARGO (hold) and EFFICIENCY buttons are displays drawn by the plugin; outside a Rhino they are dimmed and show NO RHINO.</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info: altitude</td><td>DROP</td></tr>
+    <tr><td>Row 2</td><td>NIGHT VISION</td><td>CARGO (scoop)</td><td>LIGHTS</td><td>SHIP</td><td>TURRET</td></tr>
+    <tr><td>Row 3</td><td>MODE</td><td>GROUP</td><td>EFFICIENCY</td><td>TOTAL</td><td>CARGO (hold)</td></tr>
+  </tbody>
+</table>
+<p>Info screen: fuel · heading · shield.</p>
+<ul>
+  <li><strong>DROP</strong>: distance and arrow to the drop point (5.9).</li>
+  <li><strong>TOTAL</strong>: refined tonnes; a press resets it.</li>
+  <li><strong>CARGO (hold)</strong>: Rhino hold in tonnes / capacity, bar green, then yellow at 75%, red at 95%.</li>
+  <li><strong>EFFICIENCY</strong>: session refining yield: green ≥ 90%, yellow ≥ 80%, orange ≥ 70%, red below.</li>
+</ul>
+
+<h2>A.8 Elite Beeper (BEEPER settings)</h2>
+<p>Scene opened by the BEEPER key of the <em>Elite Main</em> and <em>Elite Main Combat</em> scenes.</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>RETOUR</td><td>CAMERA</td><td>BEEPER</td><td>SOUND (CMDR)</td><td>SOUND (friend)</td></tr>
+    <tr><td>Row 2</td><td>–</td><td>–</td><td>–</td><td>VOLUME + (CMDR)</td><td>VOLUME + (friend)</td></tr>
+    <tr><td>Row 3</td><td>–</td><td>–</td><td>–</td><td>VOLUME − (CMDR)</td><td>VOLUME − (friend)</td></tr>
+  </tbody>
+</table>
+<p>Info screen: fuel · clock · alerts.</p>
+<figure>
+  <img src="img/scene-beeper.png" alt="Elite Beeper scene" style="width:221.2pt">
+  <figcaption>Elite Beeper scene (approximate preview)</figcaption>
+</figure>
+<ul>
+  <li><strong>BEEPER</strong>: a press switches the BEEPER on or off (orange OFF when off).</li>
+  <li><strong>SOUND</strong>: a press selects and plays the next sound (red for the CMDR alert, cyan for the friend alert).</li>
+  <li><strong>VOLUME + / −</strong>: alert volume in 10% steps, played on each press.</li>
+  <li><strong>RETOUR</strong>: goes back to the Elite scene matching your situation (Main, or Main Combat in combat mode).</li>
+</ul>
+<p>All settings are saved and kept across restarts.</p>
+
+<!-- ===================== Appendix B ===================== -->
+<h1>Appendix B. Icon style guide</h1>
+<ul>
+  <li>PNG 120 × 120 (or 144 × 144), near-black background, no text (the software shows the title at the bottom of the key).</li>
+  <li>Octagonal frame with 45° cut corners, with a bar at the top and a bar at the bottom.</li>
+  <li>Centred pictogram of about 54 px, stroke of about 3 px with round ends, slight glow.</li>
+  <li>State colours: orange, cyan, green, red, purple (chapter 5). A two-state button has two icons of the same size and position (<em>_OFF</em> orange, <em>_ON</em> cyan).</li>
+  <li>The plugin’s icons are in the plugin’s <em>Images</em> folder: <em>Icones Elite</em>, <em>OnFoot</em>, <em>Beeper</em> and <em>Keys</em> (default button icons).</li>
+</ul>
+
+</main>
+</body>
+</html>

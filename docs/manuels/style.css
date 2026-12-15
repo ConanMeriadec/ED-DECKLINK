@@ -1,0 +1,237 @@
+/* ED-DECKLINK - manuels FR / EN : feuille de style commune (impression A4 par Chrome ou Edge).
+   Mesures en pt, reprises des PDF v1.0. Le texte du pied de page et le total de pages
+   sont propres à chaque langue : ils sont dans le <style> de chaque fichier HTML. */
+
+/* ---------- Pages ---------- */
+@page {
+  size: A4;
+  margin: 51pt 54pt 52pt 54pt;
+}
+@page cover {
+  margin: 0;
+  counter-increment: page 0;   /* la couverture n'est pas numérotée */
+}
+@page front {
+  counter-increment: page 0;   /* le sommaire n'est pas numéroté */
+}
+@page main {
+  @bottom-left {
+    font-family: "Fira Sans", "Segoe UI", sans-serif;
+    font-size: 7.5pt;
+    color: #24282c;
+    vertical-align: top;
+    margin-top: 22.5pt;
+    padding-top: 4pt;
+    margin-left: -6pt;
+    border-top: 0.75pt solid #c9cfd4;
+  }
+  @bottom-right {
+    font-family: "Fira Sans", "Segoe UI", sans-serif;
+    font-size: 7.5pt;
+    color: #24282c;
+    text-align: right;
+    vertical-align: top;
+    margin-top: 22.5pt;
+    padding-top: 4pt;
+    margin-right: -6pt;
+    border-top: 0.75pt solid #c9cfd4;
+  }
+}
+
+* {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Fira Sans", "Segoe UI", sans-serif;
+  font-size: 10.6pt;
+  line-height: 15pt;
+  color: #1d2228;
+}
+
+strong { font-weight: 700; color: #0f1418; }
+em { font-style: italic; color: #333333; }
+
+/* ---------- Couverture ---------- */
+.cover {
+  page: cover;
+  position: relative;
+  height: 296mm;
+  overflow: hidden;
+  background: #0d1117;
+  color: #f3f5f7;
+  text-align: center;
+  break-after: page;
+}
+.cover .logo {
+  position: absolute;
+  top: 139.6pt;
+  left: 50%;
+  width: 334.5pt;
+  margin-left: -167.25pt;
+}
+.cover .subtitle { position: absolute; top: 460pt; width: 100%; font-size: 15pt; font-weight: 600; color: #f3f5f7; }
+.cover .doctype { position: absolute; top: 491pt; width: 100%; font-size: 12pt; letter-spacing: 1.5pt; color: #03b8da; }
+.cover .version { position: absolute; top: 557pt; width: 100%; font-size: 13pt; font-weight: 700; color: #f07a21; }
+.cover .edition { position: absolute; top: 597pt; width: 100%; font-size: 9.5pt; color: #9aa6b1; }
+.cover .author { position: absolute; top: 684pt; width: 100%; font-size: 11pt; color: #c6ced6; }
+.cover .author strong { color: #ffffff; }
+.cover .date { position: absolute; top: 781pt; width: 100%; font-size: 9pt; color: #7d8994; }
+
+/* ---------- Sommaire ---------- */
+.toc {
+  page: front;
+  break-after: page;
+  padding: 0 3pt;
+}
+.toc .entry {
+  display: flex;
+  justify-content: space-between;
+}
+.toc .ch {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #1d2228;
+  margin-top: 6pt;
+}
+.toc .sub {
+  font-size: 9.8pt;
+  line-height: 15pt;
+  color: #3b444d;
+  padding-left: 19pt;
+}
+
+/* ---------- Corps ---------- */
+.main { page: main; }
+
+h1 {
+  font-size: 21pt;
+  line-height: 26pt;
+  font-weight: 800;
+  color: #1d2228;
+  margin: 0 0 11pt 0;
+  padding-bottom: 9pt;
+  border-bottom: 2pt solid #da5b03;
+  break-before: page;
+  break-after: avoid;
+}
+.toc h1 { break-before: auto; }
+
+h2 {
+  font-size: 13pt;
+  line-height: 19pt;
+  font-weight: 700;
+  color: #b84c02;
+  margin: 14pt 0 5pt 0;
+  break-after: avoid;
+}
+
+h3 {
+  font-size: 10pt;
+  line-height: 14pt;
+  font-weight: 700;
+  color: #24303a;
+  margin: 10pt 0 4pt 0;
+  break-after: avoid;
+}
+
+p { margin: 0 0 6pt 0; }
+
+ul {
+  list-style: none;
+  margin: 6pt 0 6pt 0;
+  padding-left: 15pt;
+}
+li { margin-bottom: 2pt; }
+
+ol {
+  margin: 6pt 0 6pt 0;
+  padding-left: 15pt;
+}
+ol li { padding-left: 0; }
+
+.pb { break-before: page; }      /* saut de page repris des PDF v1.0 */
+.clear { clear: both; }
+
+/* ---------- Tableaux ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9.6pt;
+  line-height: 13.5pt;
+  margin: 4pt 0 9pt 0;
+  break-inside: auto;
+}
+th {
+  background: #24303a;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+  padding: 3.5pt 6pt;
+}
+td {
+  padding: 3pt 6pt;
+  border-bottom: 0.75pt solid #dfe3e7;
+  vertical-align: top;
+}
+tbody tr:nth-child(even) td { background: #f6f8f9; }
+tr { break-inside: avoid; }
+
+table.grid td:first-child { font-weight: 700; color: #0f1418; }
+
+/* ---------- Icônes et illustrations ---------- */
+.ico {
+  float: left;
+  width: 46.5pt;
+  height: 46.5pt;
+  margin: 2pt 11.5pt 4pt 0;
+}
+.ico.double {
+  width: 96.7pt;
+  margin-right: 12.3pt;
+}
+.ico-group {
+  float: left;
+  margin: 2pt 27.5pt 4pt 0;
+}
+.ico-group img {
+  width: 46.5pt;
+  height: 46.5pt;
+  margin-right: 4.5pt;
+}
+.ico-group img:last-child { margin-right: 0; }
+
+.strip {
+  display: block;
+  height: 43.5pt;
+  margin: 10pt 0 10pt 0;
+}
+.strip.beside { margin-left: 58.5pt; }
+
+.icons-inline { margin: 10pt 0 10pt 0; }
+.icons-inline img {
+  width: 43.5pt;
+  height: 43.5pt;
+  margin-right: 7.5pt;
+}
+
+.illustration {
+  display: block;
+  margin: 10pt 0 10pt 0;
+}
+
+figure { margin: 10pt 0 12pt 0; }
+figcaption {
+  font-size: 8.5pt;
+  color: #666677;
+  margin-top: 5pt;
+}
+
+.beside-ico { margin-left: 58pt; }

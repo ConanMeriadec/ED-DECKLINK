@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>ED-DECKLINK v1.0.1 · Manuel d’utilisation</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* Pied de page propre à ce manuel. Le total (après « / ») = nombre de pages du PDF - 2
+     (couverture et sommaire). build-manuels.ps1 le vérifie après génération. */
+  @page main {
+    @bottom-left { content: "ED-DECKLINK v1.0.1 · Manuel d’utilisation"; }
+    @bottom-right { content: "Page " counter(page) " / 21"; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== Couverture ===================== -->
+<section class="cover">
+  <img class="logo" src="img/logo.png" alt="ED-DECKLINK">
+  <div class="subtitle">Plugin Elite Dangerous pour decks de touches</div>
+  <div class="doctype">MANUEL D’UTILISATION</div>
+  <div class="version">v1.0.1</div>
+  <div class="edition">Première version universelle distribuée</div>
+  <div class="author">par <strong>CMDR Conan Meriadec</strong></div>
+  <div class="date">Décembre 2026</div>
+</section>
+
+<!-- ===================== Sommaire ===================== -->
+<section class="toc">
+  <h1>Sommaire</h1>
+  <div class="entry ch"><span>1. Présentation</span><span>1</span></div>
+  <div class="entry ch"><span>2. Compatibilité</span><span>2</span></div>
+  <div class="entry sub"><span>2.1 HOTAS, joysticks et manettes</span><span>2</span></div>
+  <div class="entry ch"><span>3. Installation</span><span>3</span></div>
+  <div class="entry sub"><span>3.1 StreamDock et compatibles (Stream Controller, VSD Craft, Soomfon, Mars Gaming)</span><span>3</span></div>
+  <div class="entry sub"><span>3.2 Elgato Stream Deck</span><span>3</span></div>
+  <div class="entry sub"><span>3.3 Ulanzi D200, D200H, D200X</span><span>4</span></div>
+  <div class="entry sub"><span>3.4 Mise à jour et désinstallation</span><span>4</span></div>
+  <div class="entry ch"><span>4. Touches du jeu à associer</span><span>5</span></div>
+  <div class="entry ch"><span>5. Les boutons du plugin</span><span>8</span></div>
+  <div class="entry sub"><span>5.1 Toggle Button</span><span>8</span></div>
+  <div class="entry sub"><span>5.2 Static Button</span><span>8</span></div>
+  <div class="entry sub"><span>5.3 Fire Group Cycle</span><span>8</span></div>
+  <div class="entry sub"><span>5.4 Route Button</span><span>9</span></div>
+  <div class="entry sub"><span>5.5 Docking Request</span><span>9</span></div>
+  <div class="entry sub"><span>5.6 Supercruise Assist</span><span>9</span></div>
+  <div class="entry sub"><span>5.7 Info Display</span><span>9</span></div>
+  <div class="entry sub"><span>5.8 OnFoot Button</span><span>9</span></div>
+  <div class="entry sub"><span>5.9 Rhino Button</span><span>10</span></div>
+  <div class="entry sub"><span>5.10 Beeper, Beeper Sound, Beeper Volume</span><span>10</span></div>
+  <div class="entry sub"><span>5.11 Auto Scene (Elite)</span><span>10</span></div>
+  <div class="entry sub"><span>5.12 Dial Button et FireGroup Dial (Stream Deck +)</span><span>11</span></div>
+  <div class="entry ch"><span>6. Scènes et changement automatique</span><span>12</span></div>
+  <div class="entry ch"><span>7. BEEPER</span><span>13</span></div>
+  <div class="entry ch"><span>8. Dépannage</span><span>14</span></div>
+  <div class="entry ch"><span>9. Limites connues</span><span>15</span></div>
+  <div class="entry ch"><span>10. Crédits et licence</span><span>16</span></div>
+  <div class="entry ch"><span>Annexe A. Scènes du Streonor S15</span><span>17</span></div>
+  <div class="entry sub"><span>A.1 Elite Main (vaisseau)</span><span>17</span></div>
+  <div class="entry sub"><span>A.2 Elite Main Combat (mode combat)</span><span>17</span></div>
+  <div class="entry sub"><span>A.3 Elite InSRV (buggy)</span><span>17</span></div>
+  <div class="entry sub"><span>A.4 Elite OnFoot (à pied) – page principale</span><span>18</span></div>
+  <div class="entry sub"><span>A.5 Page ÉMOTES (touche EMOTES)</span><span>18</span></div>
+  <div class="entry sub"><span>A.6 Page OPTIONS – raccourcis Insight hub</span><span>18</span></div>
+  <div class="entry sub"><span>A.7 Elite InRhino (SRV de minage)</span><span>19</span></div>
+  <div class="entry sub"><span>A.8 Elite Beeper (réglages du BEEPER)</span><span>19</span></div>
+  <div class="entry ch"><span>Annexe B. Charte graphique des icônes</span><span>21</span></div>
+</section>
+
+<main class="main">
+
+<!-- ===================== 1 ===================== -->
+<h1 style="break-before: auto">1. Présentation</h1>
+<p><strong>ED-DECKLINK</strong> pilote Elite Dangerous depuis un deck de touches : les touches envoient les commandes du jeu, affichent l’état du vaisseau, du SRV ou du commandant à pied, et le deck change tout seul de scène selon la situation (vaisseau, mode combat, SRV, Rhino, à pied). Le <strong>BEEPER</strong> intégré vous prévient quand un autre joueur arrive dans votre instance.</p>
+<p>La version <strong>1.0</strong> est la première version universelle distribuée : elle reprend tout le travail fait sur le Streonor S15 et l’ouvre aux autres decks. Les configurations autres que le Streonor S15 n’ont pas encore été testées par l’auteur : vos retours sont les bienvenus.</p>
+
+<!-- ===================== 2 ===================== -->
+<h1>2. Compatibilité</h1>
+<table>
+  <colgroup><col style="width:202pt"><col style="width:143pt"><col></colgroup>
+  <thead><tr><th>Logiciel et matériel</th><th>Prise en charge</th><th>Scènes fournies</th></tr></thead>
+  <tbody>
+    <tr><td>Stream Controller (StreamDock) + <strong>Streonor S15</strong></td><td>Complète, testée</td><td>6 scènes complètes</td></tr>
+    <tr><td>Stream Controller (StreamDock) : MiraBox, AJAZZ, TreasLin, génériques</td><td>Plugin complet</td><td>6 scènes de base à compléter</td></tr>
+    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Plugin complet (même dossier que StreamDock)</td><td>6 scènes de base à compléter</td></tr>
+    <tr><td>Logiciel <strong>Elgato Stream Deck</strong> (MK.2, Mini, XL, +, Neo, Pedal, Mobile)</td><td>Plugin complet, non testé</td><td>Vos profils, déclarés par l’assistant</td></tr>
+    <tr><td><strong>Ulanzi D200, D200H, D200X</strong> via Taurilanzi ou OpenDeck</td><td>Possible</td><td>Selon le logiciel utilisé</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li><strong>Système</strong> : Windows 10 ou 11 avec .NET Framework 4.8 (déjà présent sous Windows 11). Le plugin est un programme Windows.</li>
+  <li><strong>Jeu</strong> : Elite Dangerous (Frontier, Steam ou Epic). Les boutons « à pied » demandent Odyssey.</li>
+  <li><strong>Contrôles du jeu</strong> : le plugin envoie des <strong>touches clavier</strong>. Chaque commande utilisée doit avoir une touche clavier dans le jeu (chapitre 4).</li>
+  <li><strong>Écran d’information</strong> : les 3 emplacements d’information sont propres au Streonor S15. Sur les autres decks, placez les actions <em>Info Display</em> sur des touches.</li>
+  <li><strong>Molettes</strong> : <em>Dial Button</em> et <em>FireGroup Dial</em> ne servent que sur les decks à molettes (Stream Deck +).</li>
+</ul>
+
+<h2>2.1 HOTAS, joysticks et manettes</h2>
+<p>ED-DECKLINK fonctionne avec vos HOTAS, joysticks et manettes : il ne modifie jamais vos contrôles du jeu et vos associations restent intactes.</p>
+<ul>
+  <li><strong>Une touche clavier en plus, pas à la place</strong> : le plugin envoie des touches clavier. Pour chaque commande qu’il utilise, gardez votre bouton de HOTAS ou de manette en association principale et ajoutez une touche clavier en association secondaire (le jeu accepte deux associations par commande). Le bouton physique et la touche du deck fonctionnent alors tous les deux.</li>
+  <li><strong>La vérification des touches</strong> signale en rouge « PAS CLAVIER » une commande associée seulement à un HOTAS, une manette ou la souris : il suffit de lui ajouter une touche clavier en secondaire.</li>
+  <li><strong>Compteurs CHAFF, HEAT SINK et SHIELD CELL</strong> : les appuis faits sur un HOTAS ou un joystick sont comptés (périphérique vu par Windows comme contrôleur de jeu, bouton associé directement à la commande et non dans un groupe de tir, jusqu’à 32 boutons et 1 chapeau par périphérique). Les appuis faits sur une <strong>manette</strong> de type Xbox ou sur la <strong>souris</strong> ne sont pas comptés : pour ces commandes, utilisez la touche du deck ou une touche clavier.</li>
+  <li>Les autres touches du deck (train, phares, écope, cartes…) lisent l’état du jeu : elles suivent aussi bien un appui sur le deck que sur votre HOTAS ou votre manette.</li>
+</ul>
+
+<!-- ===================== 3 ===================== -->
+<h1>3. Installation</h1>
+<p>Décompressez <strong>entièrement</strong> le zip dans un dossier, puis double-cliquez sur <strong>ED-DECKLINK Setup.exe</strong>. L’installeur s’ouvre sur l’écran d’accueil : choisissez le logiciel qui pilote votre deck (StreamDock et compatibles, Elgato Stream Deck ou Ulanzi). Il indique pour chacun s’il est présent sur le PC et si ED-DECKLINK est déjà installé. Aucun droit administrateur n’est nécessaire. Le bouton en bas à gauche de la barre latérale passe l’installeur en anglais.</p>
+<p>Si Windows affiche « Windows a protégé votre ordinateur » (programme récent, non signé), cliquez sur <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>.</p>
+
+<h2>3.1 StreamDock et compatibles (Stream Controller, VSD Craft, Soomfon, Mars Gaming)</h2>
+<ol>
+  <li>Choisissez <strong>StreamDock</strong> (également pour VSD Craft, Soomfon Stream Controller et Mars Gaming MSD Software, qui utilisent le même dossier). L’installeur liste les claviers trouvés et indique pour chacun les scènes qui seront installées.</li>
+  <li>Si le logiciel du deck est ouvert, cliquez sur <strong>Fermer le logiciel</strong> (il doit être fermé pendant l’installation).</li>
+  <li>Cliquez sur <strong>Installer</strong> : la barre de progression et le journal suivent chaque étape.</li>
+  <li>Cliquez sur <strong>Touches du jeu</strong> pour lire la vérification de vos contrôles (chapitre 4), puis sur <strong>Terminer</strong>. L’installeur propose de relancer le logiciel du deck.</li>
+</ol>
+<p>L’installeur repère chaque clavier connu de StreamDock et installe pour chacun les 6 scènes Elite : scènes complètes pour le Streonor S15 (annexe A), scènes de base pour les autres claviers (touches <em>Auto Scene</em> et BEEPER, à compléter par glisser-déposer). Les scènes Elite sont rangées dans l’ordre Main, Main Combat, InSRV, InRhino, OnFoot, Beeper, après vos autres scènes. Un clavier doit avoir été ouvert au moins une fois dans StreamDock pour être reconnu ; si vous en ajoutez un plus tard, relancez l’installation.</p>
+<p>Toute scène remplacée est d’abord copiée dans un dossier <em>elite-backup-…</em> (à côté du dossier <em>profiles</em>), ainsi que la liste des scènes de StreamDock.</p>
+
+<h2>3.2 Elgato Stream Deck</h2>
+<p>Le logiciel Elgato ne laisse un plugin changer de profil que vers des profils installés par le plugin lui-même. Vous créez donc vos profils Elite dans le logiciel Elgato, puis l’installeur les confie au plugin. Choisissez <strong>Elgato Stream Deck</strong> et suivez les 5 étapes de la page :</p>
+<ol>
+  <li><strong>Installer le plugin</strong> : le logiciel Stream Deck installe ED-DECKLINK (bouton <em>Actualiser</em> pour voir l’état).</li>
+  <li>Créez vos profils avec exactement ces noms : <em>Elite Main</em> (obligatoire), <em>Elite Main Combat</em>, <em>Elite InSRV</em>, <em>Elite InRhino</em>, <em>Elite OnFoot</em>, <em>Elite Beeper</em>. Placez-y les boutons ED-DECKLINK de votre choix, avec un bouton <em>Auto Scene (Elite)</em> dans chacun.</li>
+  <li><strong>Ouvrir le dossier</strong> d’export (sur le Bureau) et exportez-y vos profils (Préférences &gt; Profils &gt; clic droit &gt; Exporter).</li>
+  <li>Choisissez votre modèle de Stream Deck et cliquez sur <strong>Déclarer les profils</strong>.</li>
+  <li>Dans le logiciel Stream Deck, supprimez les profils exportés, quittez-le complètement, relancez-le et acceptez l’installation des profils ED-DECKLINK. Passez ensuite à <strong>Touches du jeu</strong>.</li>
+</ol>
+<p class="pb">Pour un deuxième modèle de Stream Deck, videz le dossier d’export et recommencez les étapes 3 et 4 avec ses propres profils.</p>
+
+<h2>3.3 Ulanzi D200, D200H, D200X</h2>
+<p>Le logiciel d’Ulanzi (Ulanzi Studio) n’accepte pas les plugins Stream Deck ou StreamDock. Pour utiliser ED-DECKLINK avec un Ulanzi D200, D200H ou D200X, passez par l’un de ces deux logiciels gratuits, qui remplacent Ulanzi Studio. La page <strong>Ulanzi</strong> de l’installeur ouvre leurs pages de téléchargement et le dossier du plugin à installer :</p>
+<ul>
+  <li><strong>Taurilanzi</strong> — application pour les decks Ulanzi (Windows, macOS, Linux) qui accepte les plugins StreamDock (Mirabox) et de nombreux plugins Elgato. Téléchargement : <strong>https://taurilanzi.com/en/downloads</strong> (code source : https://github.com/fstechlabs/taurilanzi). Dans ses plugins, choisissez l’installation depuis un dossier et sélectionnez le plugin StreamDock du paquet (<em>files.conandecklink.elite.sdPlugin</em>).</li>
+  <li><strong>OpenDeck</strong> — logiciel libre compatible avec les plugins Stream Deck d’Elgato ; les decks Ulanzi y sont pris en charge par un plugin de périphérique. Téléchargement : <strong>https://github.com/nekename/OpenDeck/releases/latest</strong> (.exe ou .msi pour Windows). Ajoutez la prise en charge de votre deck Ulanzi (plugin de périphérique), puis cliquez sur <em>Plugins</em> &gt; <em>Install from file</em> et choisissez le plugin Elgato du paquet (<em>files.conandecklink.elite.streamDeckPlugin</em>).</li>
+</ul>
+<p>Ces deux logiciels sont des projets indépendants, ni d’Ulanzi ni de l’auteur. Vérifiez ensuite vos touches du jeu (bouton <strong>Touches du jeu</strong>).</p>
+
+<h2>3.4 Mise à jour et désinstallation</h2>
+<ul>
+  <li><strong>Mise à jour</strong> : relancez ED-DECKLINK Setup.exe de la nouvelle version. Les réglages du BEEPER (amis appris, sons, volumes) et les compteurs de contre-mesures sont conservés ; vos modifications des scènes Elite sont remplacées mais restent dans le dossier de sauvegarde.</li>
+  <li><strong>Ancien plugin « Elite Dangerous »</strong> (<em>com.mhwlng.elite</em>) : l’installation StreamDock le remplace par ED-DECKLINK, reprend ses compteurs et convertit ses touches placées dans vos propres scènes.</li>
+  <li><strong>Désinstallation StreamDock</strong> : bouton <strong>Désinstaller</strong> de l’écran d’accueil (StreamDock fermé). Il supprime aussi les réglages du BEEPER. Sous Elgato, supprimez le plugin depuis le logiciel Stream Deck.</li>
+  <li><strong>Sans l’installeur graphique</strong> : le dossier <em>files</em> contient aussi les scripts Install.bat, Uninstall.bat et Verifier_touches.bat, utilisables en console.</li>
+</ul>
+
+<!-- ===================== 4 ===================== -->
+<h1>4. Touches du jeu à associer</h1>
+<p>Le plugin appuie à votre place sur des <strong>touches clavier</strong> : il lit vos contrôles du jeu (preset actif) et envoie la touche que vous avez choisie. Une commande sans touche clavier (aucune association, ou seulement un bouton de HOTAS, de souris ou de manette) ne peut pas être déclenchée par le plugin : le bouton correspondant du deck ne fait rien.</p>
+<p><strong>Vérification automatique</strong> : pendant l’installation (page <strong>Touches du jeu</strong>), et à tout moment avec le bouton <strong>Vérifier les touches</strong> de l’écran d’accueil, le plugin contrôle vos contrôles du jeu et affiche chaque commande en vert (OK, avec la touche trouvée) ou en rouge (MANQUANTE, ou PAS CLAVIER si elle n’existe que sur un HOTAS). Le rapport est enregistré sur le Bureau (<em>ED-DECKLINK - touches du jeu.txt</em>) et s’ouvre tout seul s’il manque quelque chose. Après avoir ajouté une touche dans le jeu (Options &gt; Contrôles), rien à relancer : le plugin relit vos contrôles aussitôt.</p>
+<p>Commandes nécessaires aux boutons des scènes fournies :</p>
+
+<h3>Vaisseau</h3>
+<table>
+  <colgroup><col style="width:280pt"><col></colgroup>
+  <thead><tr><th>Fonction</th><th>Commande (fichier .binds)</th></tr></thead>
+  <tbody>
+    <tr><td>Train d’atterrissage</td><td>LandingGearToggle</td></tr>
+    <tr><td>Points d’emport (armes)</td><td>DeployHardpointToggle</td></tr>
+    <tr><td>Écope de cargaison</td><td>ToggleCargoScoop</td></tr>
+    <tr><td>Phares</td><td>ShipSpotLightToggle</td></tr>
+    <tr><td>Vision nocturne</td><td>NightVisionToggle</td></tr>
+    <tr><td>Mode du HUD (combat / analyse)</td><td>PlayerHUDModeToggle</td></tr>
+    <tr><td>Carte de la galaxie</td><td>GalaxyMapOpen</td></tr>
+    <tr><td>Carte du système</td><td>SystemMapOpen</td></tr>
+    <tr><td>Groupe de tir suivant</td><td>CycleFireGroupNext</td></tr>
+    <tr><td>Cibler le système suivant de la route</td><td>TargetNextRouteSystem</td></tr>
+    <tr><td>Focus de l’interface (UI Focus)</td><td>UIFocus</td></tr>
+  </tbody>
+</table>
+
+<h3>Interface et caméra</h3>
+<table>
+  <colgroup><col style="width:254pt"><col></colgroup>
+  <thead><tr><th>Fonction</th><th>Commande (fichier .binds)</th></tr></thead>
+  <tbody>
+    <tr><td>Interface : gauche</td><td>UI_Left</td></tr>
+    <tr><td>Interface : droite</td><td>UI_Right</td></tr>
+    <tr><td>Interface : haut</td><td>UI_Up</td></tr>
+    <tr><td>Interface : bas</td><td>UI_Down</td></tr>
+    <tr><td>Interface : valider</td><td>UI_Select</td></tr>
+    <tr><td>Interface : retour</td><td>UI_Back</td></tr>
+    <tr><td>Onglet suivant</td><td>CycleNextPanel</td></tr>
+    <tr><td>Onglet précédent</td><td>CyclePreviousPanel</td></tr>
+    <tr><td>Caméra extérieure (vaisseau)</td><td>PhotoCameraToggle</td></tr>
+  </tbody>
+</table>
+
+<h3 class="pb">SRV</h3>
+<table>
+  <colgroup><col style="width:262pt"><col></colgroup>
+  <thead><tr><th>Fonction</th><th>Commande (fichier .binds)</th></tr></thead>
+  <tbody>
+    <tr><td>Carte de la galaxie (SRV)</td><td>GalaxyMapOpen_Buggy</td></tr>
+    <tr><td>Carte du système (SRV)</td><td>SystemMapOpen_Buggy</td></tr>
+    <tr><td>Écope de cargaison (SRV)</td><td>ToggleCargoScoop_Buggy</td></tr>
+    <tr><td>Phares (SRV)</td><td>HeadlightsBuggyButton</td></tr>
+    <tr><td>Mode tourelle (SRV)</td><td>ToggleBuggyTurretButton</td></tr>
+    <tr><td>Assistance de conduite (SRV)</td><td>ToggleDriveAssist</td></tr>
+    <tr><td>Frein à main (SRV)</td><td>AutoBreakBuggyButton</td></tr>
+    <tr><td>Rappeler / renvoyer le vaisseau</td><td>RecallDismissShip</td></tr>
+    <tr><td>Caméra extérieure (SRV)</td><td>PhotoCameraToggle_Buggy</td></tr>
+    <tr><td>Groupe de tir suivant (SRV)</td><td>BuggyCycleFireGroupNext</td></tr>
+  </tbody>
+</table>
+
+<h3>À pied</h3>
+<table>
+  <colgroup><col style="width:213pt"><col></colgroup>
+  <thead><tr><th>Fonction</th><th>Commande (fichier .binds)</th></tr></thead>
+  <tbody>
+    <tr><td>Carte de la galaxie (à pied)</td><td>GalaxyMapOpen_Humanoid</td></tr>
+    <tr><td>Carte du système (à pied)</td><td>SystemMapOpen_Humanoid</td></tr>
+    <tr><td>Lampe torche</td><td>HumanoidToggleFlashlightButton</td></tr>
+    <tr><td>Vision nocturne (à pied)</td><td>HumanoidToggleNightVisionButton</td></tr>
+    <tr><td>Caméra extérieure (à pied)</td><td>PhotoCameraToggle_Humanoid</td></tr>
+    <tr><td>Medkit</td><td>HumanoidHealthPack</td></tr>
+    <tr><td>Bouclier personnel</td><td>HumanoidToggleShieldsButton</td></tr>
+    <tr><td>Cellule d’énergie</td><td>HumanoidBattery</td></tr>
+    <tr><td>Ranger l’arme</td><td>HumanoidHideWeaponButton</td></tr>
+    <tr><td>Mode de l’outil</td><td>HumanoidToggleToolModeButton</td></tr>
+    <tr><td>Effacer le niveau d’alerte</td><td>HumanoidClearAuthorityLevel</td></tr>
+    <tr><td>Panneau d’accès (Insight)</td><td>HumanoidOpenAccessPanelButton</td></tr>
+    <tr><td>Grenade à fragmentation</td><td>HumanoidSelectFragGrenade</td></tr>
+    <tr><td>Grenade IEM</td><td>HumanoidSelectEMPGrenade</td></tr>
+    <tr><td>Grenade bouclier</td><td>HumanoidSelectShieldGrenade</td></tr>
+    <tr><td>Émote 1</td><td>HumanoidEmoteSlot1</td></tr>
+    <tr><td>Émote 2</td><td>HumanoidEmoteSlot2</td></tr>
+    <tr><td>Émote 3</td><td>HumanoidEmoteSlot3</td></tr>
+    <tr><td>Émote 4</td><td>HumanoidEmoteSlot4</td></tr>
+    <tr><td>Émote 5</td><td>HumanoidEmoteSlot5</td></tr>
+    <tr><td>Émote 6</td><td>HumanoidEmoteSlot6</td></tr>
+    <tr><td>Émote 7</td><td>HumanoidEmoteSlot7</td></tr>
+    <tr><td>Émote 8</td><td>HumanoidEmoteSlot8</td></tr>
+  </tbody>
+</table>
+
+<h3>Compteurs (touche clavier OU bouton HOTAS)</h3>
+<table>
+  <colgroup><col style="width:303pt"><col></colgroup>
+  <thead><tr><th>Fonction</th><th>Commande (fichier .binds)</th></tr></thead>
+  <tbody>
+    <tr><td>Paillettes (compteur CHAFF)</td><td>FireChaffLauncher</td></tr>
+    <tr><td>Dissipateur thermique (compteur HEAT SINK)</td><td>DeployHeatSink</td></tr>
+    <tr><td>Cellule de bouclier (compteur SHIELD CELL)</td><td>UseShieldCell</td></tr>
+  </tbody>
+</table>
+<p>Si vous ajoutez d’autres fonctions avec <em>Toggle Button</em>, <em>Static Button</em> ou les molettes, la commande choisie doit, elle aussi, avoir une touche clavier. Le BEEPER et les affichages (Info Display, Rhino) n’ont besoin d’aucune touche.</p>
+
+<!-- ===================== 5 ===================== -->
+<h1>5. Les boutons du plugin</h1>
+<p>Dans StreamDock (ou le logiciel Stream Deck), les boutons sont dans la catégorie <strong>ED-DECKLINK</strong> du menu de droite : glissez-en un sur une touche, puis réglez-le dans le panneau du bas. Chaque bouton arrive avec son icône. Les couleurs suivent la même règle partout : <strong>orange</strong> = repos ou inactif, <strong>cyan</strong> = actif, <strong>vert</strong> = bon niveau, <strong>rouge</strong> = alerte ou vide, <strong>violet</strong> = illégal ou recherché.</p>
+
+<h2>5.1 Toggle Button</h2>
+<img class="ico" src="img/btn-toggle.png" alt="Toggle Button">
+<p>Bouton à deux états pour une fonction du jeu, qui suit l’état réel lu dans le jeu (icône orange = éteint, cyan = allumé). Réglages : <strong>Function</strong> et les deux icônes (<em>On Image</em>, <em>Off Image</em>).</p>
+<p>Fonctions : Analysis Mode (HUD combat / analyse), Cargo Scoop, Recall / Dismiss Ship, Flight Assist, External Camera, Galaxy Map, Hardpoints, Landing Gear, Lights, Night Vision, Silent Running, SRV Drive Assist, SRV Handbrake, SRV Turret, Supercruise, System Map, Comms Panel, Nav Panel, Role Panel, Systems Panel.</p>
+<img class="strip clear" src="img/ex-toggle.png" alt="Exemples d’icônes Toggle Button" style="width:326.2pt">
+<ul>
+  <li>La même fonction marche en vaisseau, en SRV et à pied quand le jeu le permet (Lights = phares, phares du SRV ou lampe torche ; Galaxy / System Map ; Night Vision ; External Camera).</li>
+  <li><strong>Lights</strong> : trois icônes (éteint, feux, pleins phares) ; en SRV, la touche suit le cycle du jeu.</li>
+  <li><strong>External Camera</strong> : le jeu n’indique pas si la caméra est active ; l’icône orange / cyan suit vos appuis.</li>
+  <li><strong>System Map</strong> : toutes les secondes, l’icône alterne avec l’<strong>état criminel</strong> du commandant dans le système (jaune = crime non confirmé, rouge = recherché).</li>
+</ul>
+<div class="icons-inline"><img src="img/ex-systemmap-1.png" alt="System Map"><img src="img/ex-systemmap-2.png" alt="System Map, crime non confirmé"><img src="img/ex-systemmap-3.png" alt="System Map, recherché"></div>
+
+<h2>5.2 Static Button</h2>
+<img class="ico" src="img/btn-static.png" alt="Static Button">
+<p>Envoie une commande du jeu à chaque appui, sans état. Réglage : <strong>Function</strong>, à choisir parmi plus de 150 commandes (cibles, ordres d’équipage, émotes, interface, caméra…). L’icône se choisit librement dans StreamDock. Les scènes fournies l’utilisent pour les émotes et dans les raccourcis de la page OPTIONS à pied.</p>
+<img class="strip clear" src="img/ex-emotes.png" alt="Exemples d’icônes d’émotes" style="width:231.7pt">
+
+<h2>5.3 Fire Group Cycle</h2>
+<img class="ico double" src="img/btn-firegroup.png" alt="Fire Group Cycle">
+<p>Groupe de tir suivant ou précédent (réglage <strong>Direction</strong>), avec le numéro du groupe actif affiché sur la touche. En SRV, il change les groupes de tir du SRV. Après une synthèse de munitions premium, la touche passe en cyan avec PREM</p>
+
+<h2 class="clear">5.4 Route Button</h2>
+<img class="ico double" src="img/btn-route.png" alt="Route Button">
+<p>Cible le système suivant de votre route (icône cyan quand une route est tracée). Réglages : icône et couleur pour les états actif et inactif, son facultatif.</p>
+
+<h2 class="clear">5.5 Docking Request</h2>
+<img class="ico" src="img/btn-docking.png" alt="Docking Request">
+<p>Demande d’appontage en un appui (le jeu n’a pas de touche pour cela : le plugin rejoue la séquence du panneau de gauche). La touche affiche un texte par état, avec le nom de la destination en haut :</p>
+<table class="clear">
+  <colgroup><col style="width:127pt"><col style="width:63pt"><col></colgroup>
+  <thead><tr><th>Texte</th><th>Couleur</th><th>Quand</th></tr></thead>
+  <tbody>
+    <tr><td>DEACTIVATED</td><td>rouge</td><td>Pas de station proche, ou demande impossible</td></tr>
+    <tr><td>REQUEST</td><td>orange</td><td>Prête : l’appui lance la demande</td></tr>
+    <tr><td>SEND</td><td>cyan</td><td>Envoi, puis attente de la réponse</td></tr>
+    <tr><td>GRANTED</td><td>vert</td><td>Appontage accordé</td></tr>
+    <tr><td>DENIED</td><td>rouge</td><td>Refusé (hors portée, pas de place…)</td></tr>
+    <tr><td>DOCKED / LANDED</td><td>rouge</td><td>Docké ou posé</td></tr>
+  </tbody>
+</table>
+<p>Réglage : <strong>Sequence</strong> (la séquence de touches, modifiable si votre panneau est différent).</p>
+
+<h2>5.6 Supercruise Assist</h2>
+<img class="ico" src="img/btn-scassist.png" alt="Supercruise Assist">
+<p>Active l’assistant de supercroisière vers la cible, en rejouant la séquence du panneau de gauche. Réglage : <strong>Sequence</strong>.</p>
+
+<h2 class="clear">5.7 Info Display</h2>
+<img class="ico" src="img/btn-info.png" alt="Info Display">
+<p>Affiche une information en direct, choisie dans <strong>Information</strong> : carburant, soute et drones, coque (santé à pied), oxygène, cap, température, altitude, paillettes, dissipateurs, cellules de bouclier, boucliers, alertes (chaleur, danger, interdiction, carburant bas), répartition d’énergie (SYS / ENG / WEP), sauts restants, système actuel, groupe de tir, statut légal.</p>
+<ul class="clear">
+  <li>Sur le Streonor S15, les 3 emplacements de l’écran d’information utilisent ce bouton.</li>
+  <li><strong>Paillettes, dissipateurs, cellules de bouclier</strong> : le jeu ne signale pas leur utilisation. Le plugin part du stock du vaisseau et retire 1 à chaque appui qu’il voit, au clavier <strong>ou sur un HOTAS</strong> (bouton associé directement à la commande, pas dans un groupe de tir). Il retient le vrai plein de chaque vaisseau, compte les synthèses et passe en cyan PREMIUM après une synthèse premium. Le décompte se recale au réarmement ou au changement de vaisseau. Diagnostic HOTAS : fichier <em>hotas.log</em> dans le dossier du plugin.</li>
+</ul>
+
+<h2>5.8 OnFoot Button</h2>
+<p>Boutons à pied à icône dynamique (Odyssey), choisis dans <strong>Kind</strong>. Ils sont assombris quand vous n’êtes pas à pied.</p>
+<div class="pb">
+  <img class="ico" src="img/btn-onfoot.png" alt="OnFoot Button">
+  <img class="strip beside" src="img/ex-onfoot.png" alt="Exemples d’icônes OnFoot" style="width:373.5pt; margin-top:0">
+  <ul style="margin-left:58.5pt">
+    <li><strong>Health (medkit)</strong> : nombre de medkits (« ×N ») ; rouge à 0, orange à 1, vert à 2 et plus. Un appui = un medkit.</li>
+    <li><strong>Battery (energy cell)</strong> : cellules d’énergie du sac (segments + « ×N ») ; rouge à 0, orange à 1–2, vert à 3 et plus.</li>
+    <li><strong>Suit shield</strong> : cyan = actif, rouge = coupé. <strong>Holster / draw</strong> : orange = arme rangée, cyan = arme en main.</li>
+    <li><strong>Tool mode</strong> : icône de l’outil en main ; orange en mode légal, violet en mode illégal.</li>
+    <li><strong>Grenade type</strong> : choisit et affiche le type (frag, IEM, bouclier).</li>
+    <li><strong>Clear authority level</strong> : orange si vous êtes « Clean », violet si recherché ; un appui efface le niveau d’autorité.</li>
+    <li><strong>Options (Insight hub)</strong> : maintient la touche du panneau d’accès ; utilisé dans les raccourcis de la page OPTIONS.</li>
+    <li><strong>Backpack</strong> : ouvre le sac à dos ; violet quand il contient un objet volé ou une cargaison illicite.</li>
+  </ul>
+</div>
+
+<h2 class="clear">5.9 Rhino Button</h2>
+<img class="ico" src="img/btn-rhino.png" alt="Rhino Button">
+<p>Affichages du SRV de minage Rhino, choisis dans <strong>Kind</strong> (« NO RHINO » hors Rhino) :</p>
+<ul style="margin-left:58.5pt">
+  <li><strong>Mining efficiency</strong> : rendement de raffinage de la session (vert ≥ 90 %, jaune ≥ 80 %, orange ≥ 70 %, rouge en dessous).</li>
+  <li><strong>Refined total</strong> : tonnes raffinées de la session ; un appui remet à zéro.</li>
+  <li><strong>Distance from drop</strong> : distance et flèche vers le point de dépôt, relative au cap du Rhino (haut = droit devant).</li>
+  <li><strong>Rhino cargo</strong> : soute en tonnes / 72, barre verte, jaune à 75 %, rouge à 95 %.</li>
+</ul>
+
+<h2 class="clear">5.10 Beeper, Beeper Sound, Beeper Volume</h2>
+<div class="ico-group"><img src="img/btn-beeper.png" alt="Beeper"><img src="img/btn-beeper-sound.png" alt="Beeper Sound"><img src="img/btn-beeper-volume.png" alt="Beeper Volume"></div>
+<ul style="padding-left:0; margin-top:0">
+  <li><strong>Beeper</strong> : état du BEEPER (chapitre 7). Réglage <strong>Press</strong> : <em>BEEPER ON / OFF</em>, ou <em>Open the Elite Beeper scene</em> (ouvre la scène de réglages).</li>
+  <li><strong>Beeper Sound</strong> : un appui passe au son suivant et le joue. Réglage <strong>Alert</strong> : alerte CMDR (joueur inconnu) ou alerte ami. Alerte ami : un <strong>appui long (1,5 s)</strong> coupe le son de l’alerte ami (touche orange <strong>MUTED</strong>) : les amis restent affichés en cyan sur la touche BEEPER, mais aucun son n’est joué. Un nouvel appui, long ou court, rétablit le son.</li>
+  <li><strong>Beeper Volume</strong> : volume de l’alerte choisie, ±10 % par appui, joué à chaque appui. Réglages <strong>Alert</strong> et <strong>Direction</strong>.</li>
+</ul>
+
+<h2 class="clear">5.11 Auto Scene (Elite)</h2>
+<img class="ico" src="img/btn-autoscene.png" alt="Auto Scene (Elite)">
+<p>Ramène à la scène Elite qui correspond à votre situation (vaisseau, mode combat, SRV, Rhino, à pied), même si elle n’a pas changé. Placez-en un dans chaque scène qui n’est pas choisie automatiquement (scène Beeper, vos propres scènes). La scène change au <strong>relâchement</strong> de la touche.</p>
+
+<h2 class="clear">5.12 Dial Button et FireGroup Dial (Stream Deck +)</h2>
+<img class="ico" src="img/btn-dial.png" alt="Dial Button et FireGroup Dial">
+<p>Boutons pour les molettes : <strong>Dial Button</strong> associe une commande à chaque sens de rotation, à l’appui sur la molette, au toucher et au toucher long de l’écran ; <strong>FireGroup Dial</strong> change de groupe de tir en tournant et affiche le groupe actif.</p>
+<div class="clear"></div>
+
+<!-- ===================== 6 ===================== -->
+<h1>6. Scènes et changement automatique</h1>
+<p>Le plugin choisit la scène d’après son <strong>nom</strong>. Les scènes Elite sont, dans l’ordre où elles sont vérifiées :</p>
+<table>
+  <colgroup><col style="width:127pt"><col></colgroup>
+  <thead><tr><th>Scène</th><th>Affichée quand</th></tr></thead>
+  <tbody>
+    <tr><td>Elite InRhino</td><td>Vous êtes dans un SRV Rhino</td></tr>
+    <tr><td>Elite InSRV</td><td>Vous êtes dans un SRV</td></tr>
+    <tr><td>Elite OnFoot</td><td>Vous êtes à pied</td></tr>
+    <tr><td>Elite Main Combat</td><td>Vaisseau en mode combat</td></tr>
+    <tr><td>Elite Main</td><td>Tous les autres cas (scène de base)</td></tr>
+    <tr><td>Elite Beeper</td><td>Jamais automatiquement : ouverte par le bouton Beeper</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li><strong>Ne renommez pas</strong> les scènes Elite. Vous pouvez en changer le contenu librement.</li>
+  <li>Le changement automatique ne se fait que lorsque le jeu est lancé ; le bouton <em>Auto Scene</em> le force à tout moment.</li>
+  <li>Une scène absente est simplement ignorée : seule <em>Elite Main</em> est indispensable.</li>
+  <li>D’autres états du jeu peuvent servir de nom de scène (ex. <em>Elite Hardpoints</em>, <em>Elite Supercruise</em>, <em>Elite Docked</em>) ; le préfixe <em>Inv</em> inverse un état. Liste complète : wiki du projet d’origine streamdeck-elite.</li>
+</ul>
+<p>Les scènes complètes du Streonor S15 sont décrites en annexe A.</p>
+
+<!-- ===================== 7 ===================== -->
+<h1>7. BEEPER</h1>
+<p>Le BEEPER vous prévient quand un autre joueur arrive dans votre instance : un son et l’affichage de la touche BEEPER. Il tourne en permanence, quelle que soit la scène affichée, et il est <strong>actif par défaut</strong>.</p>
+<img class="illustration" src="img/beeper-states.png" alt="États de la touche BEEPER" style="width:334.5pt">
+<table>
+  <colgroup><col style="width:138pt"><col style="width:83pt"><col></colgroup>
+  <thead><tr><th>Affichage</th><th>Couleur</th><th>Quand</th></tr></thead>
+  <tbody>
+    <tr><td>OFF</td><td>orange</td><td>BEEPER éteint</td></tr>
+    <tr><td>CLEAR</td><td>vert</td><td>Personne d’autre dans l’instance</td></tr>
+    <tr><td>x CMDR</td><td>rouge</td><td>Au moins un joueur inconnu</td></tr>
+    <tr><td>nom de l’ami / x FRIENDS</td><td>cyan</td><td>Seulement des amis</td></tr>
+    <tr><td>NO DATA</td><td>rouge</td><td>Historique du jeu introuvable (jeu jamais lancé sur ce compte Windows)</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li><strong>Détection</strong> : le jeu note les joueurs croisés dans son historique ; le BEEPER le surveille. Le compteur repart à zéro à chaque changement d’instance (saut, supercroisière, mort, chargement).</li>
+  <li><strong>Sons</strong> : un seul son en entrant dans une instance déjà occupée, puis un son par nouvel arrivant, 5 s minimum entre deux sons. Alerte <strong>CMDR</strong> (son <em>Coyote</em> par défaut) et alerte <strong>ami</strong> (son <em>Friend</em>), que l’on peut rendre muette par un appui long sur la touche Beeper Sound ami. 13 sons fournis ; tout fichier .wav ou .mp3 copié dans <em>Sounds\Beeper</em> du dossier du plugin apparaît dans la liste.</li>
+  <li><strong>Amis</strong> : votre liste d’amis du jeu est lue automatiquement. Le jeu ne donne que des identifiants dans l’historique : le plugin apprend quel identifiant correspond à quel ami quand vous le <strong>ciblez</strong>, quand il écrit dans le <strong>chat local</strong> ou quand vous volez en <strong>escadrille</strong> avec lui. La case <em>Use my in-game friends list</em> et la liste <em>Detected</em> sont dans les réglages du bouton Beeper.</li>
+  <li><strong>Réglages</strong> enregistrés dans <em>%LOCALAPPDATA%\ED-DECKLINK\Beeper.json</em>.</li>
+  <li><strong>Limites</strong> : l’alerte peut arriver quelques secondes après l’arrivée réelle (moment où le jeu écrit son historique) ; le jeu ne dit pas quand un joueur part ; un ami pas encore relié déclenche l’alerte CMDR.</li>
+</ul>
+
+<!-- ===================== 8 ===================== -->
+<h1>8. Dépannage</h1>
+<table>
+  <colgroup><col style="width:141pt"><col></colgroup>
+  <thead><tr><th>Problème</th><th>Solution</th></tr></thead>
+  <tbody>
+    <tr><td>Un bouton ne fait rien</td><td>La commande n’a pas de touche clavier dans le jeu : ouvrez la page Touches du jeu de l’installeur et ajoutez la touche manquante.</td></tr>
+    <tr><td>Les scènes Elite n’apparaissent pas (StreamDock)</td><td>Ouvrez une fois le clavier dans StreamDock (créez une scène quelconque), puis relancez l’installation.</td></tr>
+    <tr><td>La scène ne change pas toute seule</td><td>Le jeu doit être lancé. Vérifiez le nom des scènes (chapitre 6) ; sous Elgato, que l’assistant a bien déclaré les profils. Le bouton Auto Scene force le changement.</td></tr>
+    <tr><td>Les scènes Elite ne sont pas dans l’ordre</td><td>Rangez-les à la main dans StreamDock.</td></tr>
+    <tr><td>Un compteur de contre-mesures est faux</td><td>Il se recale au réarmement ou au changement de vaisseau ; avec un HOTAS, voir <em>hotas.log</em>.</td></tr>
+    <tr><td>BEEPER : un ami apparaît en rouge</td><td>Son identifiant n’est pas encore appris : ciblez-le une fois quand il est dans votre instance.</td></tr>
+    <tr><td>BEEPER : aucun son</td><td>Vérifiez que le BEEPER est allumé et le volume de l’alerte ; le son sort sur le périphérique audio par défaut de Windows.</td></tr>
+    <tr><td>Journal du plugin</td><td><em>pluginlog.log</em> dans le dossier du plugin (StreamDock : <em>%APPDATA%\HotSpot\StreamDock\plugins\com.conandecklink.elite.sdPlugin</em> ; Elgato : <em>%APPDATA%\Elgato\StreamDeck\Plugins\com.conandecklink.elite.sdPlugin</em>).</td></tr>
+  </tbody>
+</table>
+
+<!-- ===================== 9 ===================== -->
+<h1>9. Limites connues</h1>
+<ul>
+  <li>Version 1.0.1 : les scènes complètes ne sont fournies que pour le Streonor S15 ; les autres decks reçoivent des scènes de base.</li>
+  <li>Le plugin n’envoie que des touches clavier.</li>
+  <li>Le jeu ne publie pas : l’énergie de la combinaison, le niveau d’autorité exact, le mode légal de l’outil, l’état de la caméra. Les boutons concernés suivent vos appuis ou les événements du journal.</li>
+  <li>Les touches DISCORD et OBS des scènes complètes du S15 renvoient vers une scène personnelle de l’auteur : remplacez-les par vos propres raccourcis.</li>
+  <li>Les raccourcis de la page OPTIONS à pied supposent le menu Insight hub standard.</li>
+  <li>La notoriété du vaisseau n’est pas affichée dans cette version : sa mécanique vient d’être modifiée dans le jeu et doit encore être testée.</li>
+</ul>
+
+<!-- ===================== 10 ===================== -->
+<h1>10. Crédits et licence</h1>
+<p>ED-DECKLINK est développé et mis en forme par CMDR Conan Meriadec (licence MIT). Une partie du code provient de streamdeck-elite de mhwlng (licence MIT, mention conservée dans le fichier LICENSE) ; il utilise la bibliothèque Stream Deck Tools de BarRaider et d’autres composants libres listés dans THIRD-PARTY-NOTICES.txt. BEEPER inspiré de Frank’s BeepBeep (CMDR Frank Likes Pie) et d’elite-beepbeep (CMDR-WDX). Les sons fournis sont libres de droits. Elite Dangerous est une marque de Frontier Developments plc ; ce projet est indépendant et n’est ni affilié ni approuvé par Frontier, HotSpot, Streonor, Elgato ou Ulanzi. Fourni sans garantie.</p>
+<p><strong>Remerciements spéciaux</strong> à <strong>CMDR McDust</strong>, testeur d’ED-DECKLINK, pour ses essais et ses retours.</p>
+<p><strong>Historique</strong> : 1.0 — première version universelle (StreamDock tous claviers, Elgato, Ulanzi via Taurilanzi ou OpenDeck, vérification des touches du jeu). Elle succède aux versions réservées au Streonor S15.<br>
+1.0.1 — mentions des licences complétées, 3 sons retirés du BEEPER.</p>
+
+<!-- ===================== Annexe A ===================== -->
+<h1>Annexe A. Scènes du Streonor S15</h1>
+<p>Les grilles reproduisent la fenêtre de StreamDock : 3 lignes de 5 touches. Les 3 emplacements de l’écran d’information sont donnés sous chaque grille. DISCORD / OBS : voir chapitre 9.</p>
+
+<h2>A.1 Elite Main (vaisseau)</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>ROUTE</td><td>BEEPER</td></tr>
+    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SC ASSIST</td><td>DOCKING</td></tr>
+    <tr><td>Ligne 3</td><td>HARDPOINTS</td><td>MODE</td><td>GROUP</td><td>LANDING GEAR</td><td>Info : soute</td></tr>
+  </tbody>
+</table>
+<p>Écran d’information : carburant · heure · alertes.</p>
+<ul>
+  <li><strong>BEEPER</strong> : état du BEEPER (chapitre 7) ; un appui ouvre la scène <em>Elite Beeper</em>.</li>
+  <li><strong>ROUTE</strong> : prochain saut de la route. <strong>SC ASSIST</strong> : assistant de supercroisière. <strong>DOCKING</strong> : demande d’appontage (5.5).</li>
+  <li><strong>SYSTEM / GALAXY</strong> : cartes du système et galactique. <strong>GROUP</strong> : groupe de tir suivant. <strong>MODE</strong> : HUD combat / analyse.</li>
+  <li><strong>CARGO</strong> : collecteur. <strong>LIGHTS</strong> : phares (icône éteint / allumé). <strong>LANDING GEAR</strong> : train.</li>
+</ul>
+
+<h2>A.2 Elite Main Combat (mode combat)</h2>
+<p>Même disposition que <em>Elite Main</em>, en mode combat, avec les compteurs de contre-mesures :</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>ROUTE</td><td>BEEPER</td></tr>
+    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SC ASSIST</td><td>DOCKING</td></tr>
+    <tr><td>Ligne 3</td><td>HARDPOINTS</td><td>MODE</td><td>GROUP</td><td>LANDING GEAR</td><td>Info : alertes</td></tr>
+  </tbody>
+</table>
+<p>Écran d’information : <strong>chaff</strong> · <strong>heat sink</strong> · <strong>cellules de bouclier</strong> (5.7).</p>
+<p>La scène s’affiche toute seule quand vous passez en mode combat à bord du vaisseau, et <em>Elite Main</em> revient en mode analyse.</p>
+
+<h2>A.3 Elite InSRV (buggy)</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>DRIVE ASSIST</td><td>OBS</td></tr>
+    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SHIP</td><td>CAMERA</td></tr>
+    <tr><td>Ligne 3</td><td>MODE</td><td>GROUP</td><td>TURRET</td><td>HANDBRAKE</td><td>Info : soute</td></tr>
+  </tbody>
+</table>
+<p>Écran d’information : carburant · cap · bouclier.</p>
+<ul>
+  <li><strong>CAMERA</strong> : caméra extérieure, 2 icônes orange / cyan. <strong>SHIP</strong> : rappel / renvoi du vaisseau.</li>
+  <li><strong>LIGHTS</strong> : éteint / feux de croisement / pleins phares. <strong>TURRET</strong> : tourelle. <strong>HANDBRAKE</strong> : frein à main.</li>
+</ul>
+
+<h2 class="pb">A.4 Elite OnFoot (à pied) – page principale</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info : température</td><td>AUTHORITY</td></tr>
+    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>FLASHLIGHT</td><td>MEDIC</td><td>CELLS</td><td>SHIELD</td></tr>
+    <tr><td>Ligne 3</td><td>GRENADE</td><td>HOLSTER</td><td>TOOL</td><td>EMOTES → page 2</td><td>OPTIONS → page 3</td></tr>
+  </tbody>
+</table>
+<p>Écran d’information : santé · bouclier · oxygène.</p>
+<h3>Boutons à icône dynamique (couleurs) :</h3>
+<ul>
+  <li><strong>MEDIC</strong> : nombre de medipacks du sac à dos, affiché en « ×N ». Rouge à 0, orange à 1, vert à 2 et plus. Un appui = utiliser un medipack.</li>
+  <li><strong>CELLS</strong> : cellules d’énergie du sac à dos (jusqu’à 3 segments allumés + « ×N »). Rouge à 0, orange à 1–2, vert à 3 et plus. Un appui = utiliser une cellule.</li>
+  <li><strong>SHIELD</strong> : bouclier de combinaison : cyan = actif, rouge = coupé, orange = inconnu.</li>
+  <li><strong>HOLSTER</strong> : orange = arme rangée, cyan = arme en main.</li>
+  <li><strong>GRENADE</strong> : choisit et affiche le type (frag, EMP, bouclier) ; cyan quand une grenade est en main.</li>
+  <li><strong>TOOL</strong> : icône de l’outil en main (analyseur, arc cutter, échantillonneur, energy link…). Orange en mode légal, violet en mode illégal (voir limites).</li>
+  <li><strong>AUTHORITY</strong> : orange si vous êtes « Clean », violet si vous êtes recherché. Un appui efface le niveau d’autorité.</li>
+  <li>Toutes les icônes sont assombries quand vous n’êtes pas à pied.</li>
+</ul>
+
+<h2>A.5 Page ÉMOTES (touche EMOTES)</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>RETOUR</td><td>–</td><td>POINT</td><td>GO</td><td>–</td></tr>
+    <tr><td>Ligne 2</td><td>–</td><td>SALUTE</td><td>WAVE</td><td>AGREE</td><td>DISAGREE</td></tr>
+    <tr><td>Ligne 3</td><td>–</td><td>–</td><td>STOP</td><td>APPLAUD</td><td>–</td></tr>
+  </tbody>
+</table>
+<p>Émotes 1 à 8 du jeu. RETOUR revient à la page principale.</p>
+
+<h2>A.6 Page OPTIONS – raccourcis Insight hub</h2>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>RETOUR</td><td>NAVIGATION</td><td>CODEX</td><td>CMDR</td><td>GALNET</td></tr>
+    <tr><td>Ligne 2</td><td>TRANS&shy;ACTIONS</td><td>SQUADRON</td><td>POWERPLAY</td><td>CONTACTS</td><td>ENGINEER</td></tr>
+    <tr><td>Ligne 3</td><td>SHIP</td><td>APEX</td><td>FLEET</td><td>COMMS</td><td>BACKPACK</td></tr>
+  </tbody>
+</table>
+<p>Chaque touche ouvre le panneau d’accès (touche maintenue), attend, puis navigue dans le menu et valide, en un seul appui. APEX = navette, SHIP = renvoi du vaisseau, FLEET = Fleet Carrier. BACKPACK est violet quand le sac contient un objet volé. RETOUR revient à la page principale.</p>
+
+<h2 class="pb">A.7 Elite InRhino (SRV de minage)</h2>
+<p>Scène activée quand vous êtes dans un SRV Rhino. Les boutons DROP, TOTAL, CARGO (soute) et EFFICIENCY sont des affichages dessinés par le plugin ; hors Rhino ils sont assombris et indiquent NO RHINO.</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info : altitude</td><td>DROP</td></tr>
+    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>CARGO (collecteur)</td><td>LIGHTS</td><td>SHIP</td><td>TURRET</td></tr>
+    <tr><td>Ligne 3</td><td>MODE</td><td>GROUP</td><td>EFFICIENCY</td><td>TOTAL</td><td>CARGO (soute)</td></tr>
+  </tbody>
+</table>
+<p>Écran d’information : carburant · cap · bouclier.</p>
+<ul>
+  <li><strong>DROP</strong> : distance et flèche vers le point de dépôt (5.9).</li>
+  <li><strong>TOTAL</strong> : tonnes raffinées ; un appui remet à zéro.</li>
+  <li><strong>CARGO (soute)</strong> : soute du Rhino en tonnes / capacité, barre verte puis jaune à 75 %, rouge à 95 %.</li>
+  <li><strong>EFFICIENCY</strong> : rendement de raffinage de la session : vert ≥ 90 %, jaune ≥ 80 %, orange ≥ 70 %, rouge en dessous.</li>
+</ul>
+
+<h2>A.8 Elite Beeper (réglages du BEEPER)</h2>
+<p>Scène ouverte par la touche BEEPER des scènes <em>Elite Main</em> et <em>Elite Main Combat</em>.</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>RETOUR</td><td>CAMERA</td><td>BEEPER</td><td>SOUND (CMDR)</td><td>SOUND (ami)</td></tr>
+    <tr><td>Ligne 2</td><td>–</td><td>–</td><td>–</td><td>VOLUME + (CMDR)</td><td>VOLUME + (ami)</td></tr>
+    <tr><td>Ligne 3</td><td>–</td><td>–</td><td>–</td><td>VOLUME − (CMDR)</td><td>VOLUME − (ami)</td></tr>
+  </tbody>
+</table>
+<p>Écran d’information : carburant · heure · alertes.</p>
+<figure>
+  <img src="img/scene-beeper.png" alt="Scène Elite Beeper" style="width:221.2pt">
+  <figcaption>Scène Elite Beeper (aperçu approché)</figcaption>
+</figure>
+<ul>
+  <li><strong>BEEPER</strong> : un appui allume ou éteint le BEEPER (orange OFF quand il est éteint).</li>
+  <li><strong>SOUND</strong> : un appui passe au son suivant et le joue (rouge pour l’alerte CMDR, cyan pour l’alerte ami).</li>
+  <li><strong>VOLUME + / −</strong> : volume de l’alerte par pas de 10 %, joué à chaque appui.</li>
+  <li class="pb"><strong>RETOUR</strong> : revient à la scène Elite qui correspond à votre situation (Main, ou Main Combat en mode combat).</li>
+</ul>
+<p>Tous les réglages sont enregistrés et conservés au redémarrage.</p>
+
+<!-- ===================== Annexe B ===================== -->
+<h1>Annexe B. Charte graphique des icônes</h1>
+<ul>
+  <li>PNG 120 × 120 (ou 144 × 144), fond presque noir, sans texte (le titre est affiché par le logiciel en bas de la touche).</li>
+  <li>Cadre octogonal à coins coupés à 45°, avec une barre en haut et une barre en bas.</li>
+  <li>Pictogramme centré d’environ 54 px, trait d’environ 3 px à extrémités arrondies, légère lueur.</li>
+  <li>Couleurs d’état : orange, cyan, vert, rouge, violet (chapitre 5). Un bouton à deux états a deux icônes de même taille et même position (<em>_OFF</em> orange, <em>_ON</em> cyan).</li>
+  <li>Les icônes du plugin sont dans le dossier <em>Images</em> du plugin : <em>Icones Elite</em>, <em>OnFoot</em>, <em>Beeper</em> et <em>Keys</em> (icônes par défaut des boutons).</li>
+</ul>
+
+</main>
+</body>
+</html>
