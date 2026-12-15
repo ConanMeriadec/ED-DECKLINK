@@ -134,7 +134,7 @@ namespace EDDeckLinkSetup
             // Ulanzi
             { "ul.title", new[] { "Ulanzi Studio (D200 ; D200H, D200X : pas encore)", "Ulanzi Studio (D200; D200H, D200X: not yet)" } },
             { "ul.text", new[] {
-                "Ulanzi Studio n’accepte pas les plugins Stream Deck ou StreamDock. Installez l’un de ces deux logiciels gratuits, qui remplacent Ulanzi Studio (quittez Ulanzi Studio avant de les lancer), puis ajoutez-y le plugin comme indiqué. Ce sont des projets indépendants, ni d’Ulanzi ni de l’auteur. Taurilanzi a été testé avec le D200 ; OpenDeck ne l'a pas encore été.",
+                "Ulanzi Studio n’accepte pas les plugins Stream Deck ou StreamDock. Installez l’un de ces deux logiciels gratuits, qui remplacent Ulanzi Studio (quittez Ulanzi Studio avant de les lancer), puis ajoutez-y le plugin comme indiqué. Ce sont des projets indépendants, ni d’Ulanzi ni de l’auteur. Taurilanzi a été testé avec le D200 ; OpenDeck ne l’a pas encore été.",
                 "Ulanzi Studio does not accept Stream Deck or StreamDock plugins. Install one of these two free programs, which replace Ulanzi Studio (quit Ulanzi Studio before starting them), then add the plugin as shown. They are independent projects, made neither by Ulanzi nor by the author. Taurilanzi has been tested with the D200; OpenDeck has not been yet." } },
             { "ul.tau", new[] {
                 "1.  Installez Taurilanzi (bouton Télécharger) et lancez-le, deck branché.\n" +

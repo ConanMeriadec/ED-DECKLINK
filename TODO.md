@@ -5,7 +5,7 @@
 - [ ] Notoriété des vaisseaux : reprendre quand la mécanique du jeu sera stable.
 - [ ] Scène InRhino : bouton Foreuses non fonctionnel (bit de Flags incorrect) — à vérifier s'il est toujours d'actualité.
 - [ ] Touche DROP (Rhino) : test en jeu de la flèche relative au cap — à vérifier.
-- [x] VSD M18 (ami) : touches vol, auto-switch des scènes, version de VSD Craft — à vérifier. — testée et fonctionnelle (15/12/2026)
+- [x] VSD M18 (ami) : touches vol, auto-switch des scènes, version de VSD Craft — testée et fonctionnelle (15/12/2026).
 - [ ] Tester le plugin sous Elgato Stream Deck.
 - [ ] Tester OpenDeck avec l'Ulanzi D200.
 - [ ] Ulanzi D200H / D200X : étudier la compatibilité.
