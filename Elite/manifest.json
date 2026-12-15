@@ -243,7 +243,7 @@
   "Description": "ED-DECKLINK - Elite Dangerous plugin for StreamDock and Elgato Stream Deck",
   "Name": "ED-DECKLINK",
   "Icon": "Images/pluginIcon",
-  "Version": "1.0",
+  "Version": "1.0.1",
   "CodePath": "com.conandecklink.elite",
   "Category": "ED-DECKLINK",
   "CategoryIcon": "Images/categoryIcon",
