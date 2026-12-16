@@ -13,6 +13,10 @@
 - Manuels FR / EN (source HTML) mis en accord : annexes InSRV et InRhino, § 5.9, limites connues (OBS ne figure plus en InSRV).
 - Touche DISCORD des scènes S15 remplacée par une touche HOME (icône maison et titre HOME, retour à la scène du propriétaire) ; touche RETOUR du Beeper avec l'icône de retour des pages OnFoot ; manuels en version 1.1.0.
 - SHIP et DOCK du Nomad passent en cyan après l'appui (vaisseau renvoyé / appontage demandé), retour à l'orange géré par le jeu ; Sequence Button : état facultatif ; icône DISEMBARK.
+- Pack d'icônes intégré à l'installeur : copié dans %APPDATA%\HotSpot\StreamDock\icons\ (StreamDock et compatibles), retiré par la désinstallation ; fichier .streamDeckIconPack pour Elgato, signalé par l'assistant Elgato.
+- Plugin Elgato v1.1.0 (avec Sequence Button) généré par Build-Package.ps1 depuis la sortie Release et manifest.elgato.json ; l'ancien plugin Elgato v1.0.1 n'est plus versionné.
+- Paquet de publication complet assemblé par Build-Package.ps1 : manuels PDF, plugin Elgato, pack d'icônes, sources (fichiers suivis par git) et zip.
+- Manuels FR / EN : 7 scènes (chapitres 2 et 3.1), pack d'icônes (3.1), nouvelle section 5.13 Sequence Button ; README, ARCHITECTURE, lisez-moi et inspecteur du Sequence Button (en anglais) mis à jour.
 
 ## ED-DECKLINK v1.0.1 (2026-12-15)
 - Mentions et textes des licences tierces complétés (LICENSE, THIRD-PARTY-NOTICES, licenses/).

@@ -21,11 +21,11 @@
         </div>
 
         <div class="sdpi-item" id="dvState">
-            <div class="sdpi-item-label">État affiché</div>
+            <div class="sdpi-item-label">Displayed state</div>
             <select class="sdpi-item-value select sdProperty" id="state" oninput="setSettings()">
-                <option value="none">Aucun</option>
-                <option value="shipDismiss">Vaisseau renvoyé</option>
-                <option value="dockRequest">Appontage demandé</option>
+                <option value="none">None</option>
+                <option value="shipDismiss">Ship dismissed</option>
+                <option value="dockRequest">Docking requested</option>
             </select>
         </div>
         <div class="sdpi-item" id="dvPrimaryImage">
@@ -51,7 +51,7 @@
                A number after a command repeats it (e.g. UI_Down 3). "A+B" holds A while pressing B.<br />
                Example: UIFocus+UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UIFocus<br />
                Runs when the key is released, in any situation. Every command needs a keyboard key in the Elite controls.<br />
-               État affiché: Normal Image (orange) until the sequence has run, then Done Image (cyan). The game resets it (LaunchVessel, DockSRV, SRVDestroyed, Died, LoadGame).</p>
+               Displayed state: Normal Image (orange) until the sequence has run, then Done Image (cyan). The game resets it (LaunchVessel, DockSRV, SRVDestroyed, Died, LoadGame).</p>
         </details>
 
     </div>

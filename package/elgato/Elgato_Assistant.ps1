@@ -44,7 +44,7 @@ New-Item -ItemType Directory -Force -Path $exportDir | Out-Null
 
 if (-not $NoPrompt) {
 Say 'ETAPE 1 - Dans le logiciel Stream Deck, creez vos profils Elite avec EXACTEMENT ces noms :' 'STEP 1 - In the Stream Deck software, create your Elite profiles with EXACTLY these names:'
-foreach ($k in @('Elite Main', 'Elite Main Combat', 'Elite InNomad', 'Elite InSRV', 'Elite InRhino', 'Elite OnFoot', 'Elite Beeper')) { Write-Host ('     ' + $k) -ForegroundColor Yellow }
+foreach ($k in @('Elite Main', 'Elite Main Combat', 'Elite InSRV', 'Elite InRhino', 'Elite InNomad', 'Elite OnFoot', 'Elite Beeper')) { Write-Host ('     ' + $k) -ForegroundColor Yellow }
 Say '   Placez-y les touches ED-DECKLINK de votre choix. Mettez une touche "Auto Scene (Elite)" dans chacun (retour a la bonne scene),' '   Put the ED-DECKLINK keys you want on them. Add an "Auto Scene (Elite)" key to each (back to the right scene),'
 Say '   et la touche BEEPER en mode "ouvrir la scene Beeper" dans Elite Main si vous utilisez Elite Beeper.' '   and the BEEPER key in "open Beeper scene" mode on Elite Main if you use Elite Beeper.'
 Say '   Seul Elite Main est obligatoire ; les autres sont facultatifs. D''autres etats du jeu existent (voir le manuel).' '   Only Elite Main is required; the others are optional. Other game states exist (see the manual).'
@@ -127,5 +127,6 @@ Say '   3. Relancez Stream Deck et acceptez l''installation des profils ED-DECKL
 Say '   Pour un autre modele de Stream Deck, videz le dossier d''export, exportez ses profils et relancez cet assistant.' '   For another Stream Deck model, empty the export folder, export its profiles and run this assistant again.'
 Write-Host ''
 }
+Say 'Galerie d''icones ED-DECKLINK (facultatif) : double-cliquez sur files\elgato\com.conandecklink.elite.icons.streamDeckIconPack.' 'ED-DECKLINK icon gallery (optional): double-click files\elgato\com.conandecklink.elite.icons.streamDeckIconPack.'
 if ($NoPrompt) { Write-Host ('##DONE ' + $sorted.Count) }
 Pause-Close

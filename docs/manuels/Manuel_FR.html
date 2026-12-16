@@ -21,7 +21,7 @@
   <div class="subtitle">Plugin Elite Dangerous pour decks de touches</div>
   <div class="doctype">MANUEL D’UTILISATION</div>
   <div class="version">v1.1.0</div>
-  <div class="edition">Première version universelle distribuée</div>
+  <div class="edition">Version 1.1.0 : Nomad, Sequence Button, pack d’icônes</div>
   <div class="author">par <strong>CMDR Conan Meriadec</strong></div>
   <div class="date">Décembre 2026</div>
 </section>
@@ -51,6 +51,7 @@
   <div class="entry sub"><span>5.10 Beeper, Beeper Sound, Beeper Volume</span><span>10</span></div>
   <div class="entry sub"><span>5.11 Auto Scene (Elite)</span><span>10</span></div>
   <div class="entry sub"><span>5.12 Dial Button et FireGroup Dial (Stream Deck +)</span><span>11</span></div>
+  <div class="entry sub"><span>5.13 Sequence Button</span><span>11</span></div>
   <div class="entry ch"><span>6. Scènes et changement automatique</span><span>12</span></div>
   <div class="entry ch"><span>7. BEEPER</span><span>13</span></div>
   <div class="entry ch"><span>8. Dépannage</span><span>14</span></div>
@@ -82,9 +83,9 @@
   <colgroup><col style="width:202pt"><col style="width:143pt"><col></colgroup>
   <thead><tr><th>Logiciel et matériel</th><th>Prise en charge</th><th>Scènes fournies</th></tr></thead>
   <tbody>
-    <tr><td>Stream Controller (StreamDock) + <strong>Streonor S15</strong></td><td>Complète, testée</td><td>6 scènes complètes</td></tr>
-    <tr><td>Stream Controller (StreamDock) : MiraBox, AJAZZ, TreasLin, génériques</td><td>Plugin complet, testé</td><td>6 scènes de base à compléter</td></tr>
-    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Plugin complet, testé (même dossier que StreamDock)</td><td>6 scènes de base à compléter</td></tr>
+    <tr><td>Stream Controller (StreamDock) + <strong>Streonor S15</strong></td><td>Complète, testée</td><td>7 scènes complètes</td></tr>
+    <tr><td>Stream Controller (StreamDock) : MiraBox, AJAZZ, TreasLin, génériques</td><td>Plugin complet, testé</td><td>7 scènes de base à compléter</td></tr>
+    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Plugin complet, testé (même dossier que StreamDock)</td><td>7 scènes de base à compléter</td></tr>
     <tr><td>Logiciel <strong>Elgato Stream Deck</strong> (MK.2, Mini, XL, +, Neo, Pedal, Mobile)</td><td>Plugin complet, non testé</td><td>Vos profils, déclarés par l’assistant</td></tr>
     <tr><td><strong>Ulanzi D200</strong> via Taurilanzi</td><td>Complet, testé (OpenDeck : possible, non testé)</td><td>Selon le logiciel utilisé</td></tr>
     <tr><td><strong>Ulanzi D200H, D200X</strong></td><td>Pas compatibles pour le moment</td><td>—</td></tr>
@@ -119,14 +120,14 @@
   <li>Cliquez sur <strong>Installer</strong> : la barre de progression et le journal suivent chaque étape.</li>
   <li>Cliquez sur <strong>Touches du jeu</strong> pour lire la vérification de vos contrôles (chapitre 4), puis sur <strong>Terminer</strong>. L’installeur propose de relancer le logiciel du deck.</li>
 </ol>
-<p>L’installeur repère chaque clavier connu de StreamDock et installe pour chacun les 6 scènes Elite : scènes complètes pour le Streonor S15 (annexe A), scènes de base pour les autres claviers (touches <em>Auto Scene</em> et BEEPER, à compléter par glisser-déposer). Les scènes Elite sont rangées dans l’ordre Main, Main Combat, InSRV, InRhino, OnFoot, Beeper, après vos autres scènes. Un clavier doit avoir été ouvert au moins une fois dans StreamDock pour être reconnu ; si vous en ajoutez un plus tard, relancez l’installation.</p>
+<p>L’installeur repère chaque clavier connu de StreamDock et installe pour chacun les 7 scènes Elite : scènes complètes pour le Streonor S15 (annexe A), scènes de base pour les autres claviers (touches <em>Auto Scene</em> et BEEPER, à compléter par glisser-déposer). Les scènes Elite sont rangées dans l’ordre Main, Main Combat, InSRV, InRhino, InNomad, OnFoot, Beeper, après vos autres scènes. Un clavier doit avoir été ouvert au moins une fois dans StreamDock pour être reconnu ; si vous en ajoutez un plus tard, relancez l’installation. Le pack d’icônes ED-DECKLINK est installé avec le plugin (galerie d’icônes de StreamDock et compatibles) ; pour Elgato, double-cliquez sur <em>files\elgato\com.conandecklink.elite.icons.streamDeckIconPack</em>.</p>
 <p>Toute scène remplacée est d’abord copiée dans un dossier <em>elite-backup-…</em> (à côté du dossier <em>profiles</em>), ainsi que la liste des scènes de StreamDock.</p>
 
 <h2>3.2 Elgato Stream Deck</h2>
 <p>Le logiciel Elgato ne laisse un plugin changer de profil que vers des profils installés par le plugin lui-même. Vous créez donc vos profils Elite dans le logiciel Elgato, puis l’installeur les confie au plugin. Choisissez <strong>Elgato Stream Deck</strong> et suivez les 5 étapes de la page :</p>
 <ol>
   <li><strong>Installer le plugin</strong> : le logiciel Stream Deck installe ED-DECKLINK (bouton <em>Actualiser</em> pour voir l’état).</li>
-  <li>Créez vos profils avec exactement ces noms : <em>Elite Main</em> (obligatoire), <em>Elite Main Combat</em>, <em>Elite InSRV</em>, <em>Elite InRhino</em>, <em>Elite OnFoot</em>, <em>Elite Beeper</em>. Placez-y les boutons ED-DECKLINK de votre choix, avec un bouton <em>Auto Scene (Elite)</em> dans chacun.</li>
+  <li>Créez vos profils avec exactement ces noms : <em>Elite Main</em> (obligatoire), <em>Elite Main Combat</em>, <em>Elite InSRV</em>, <em>Elite InRhino</em>, <em>Elite InNomad</em>, <em>Elite OnFoot</em>, <em>Elite Beeper</em>. Placez-y les boutons ED-DECKLINK de votre choix, avec un bouton <em>Auto Scene (Elite)</em> dans chacun.</li>
   <li><strong>Ouvrir le dossier</strong> d’export (sur le Bureau) et exportez-y vos profils (Préférences &gt; Profils &gt; clic droit &gt; Exporter).</li>
   <li>Choisissez votre modèle de Stream Deck et cliquez sur <strong>Déclarer les profils</strong>.</li>
   <li>Dans le logiciel Stream Deck, supprimez les profils exportés, quittez-le complètement, relancez-le et acceptez l’installation des profils ED-DECKLINK. Passez ensuite à <strong>Touches du jeu</strong>.</li>
@@ -354,6 +355,15 @@
 <img class="ico" src="img/btn-dial.png" alt="Dial Button et FireGroup Dial">
 <p>Boutons pour les molettes : <strong>Dial Button</strong> associe une commande à chaque sens de rotation, à l’appui sur la molette, au toucher et au toucher long de l’écran ; <strong>FireGroup Dial</strong> change de groupe de tir en tournant et affiche le groupe actif.</p>
 <div class="clear"></div>
+
+<h2 class="clear">5.13 Sequence Button</h2>
+<p>Rejoue une séquence de commandes du vaisseau au <strong>relâchement</strong> de la touche, avec la même syntaxe que <em>Docking Request</em> (commandes séparées par « ; », « wait N » en millisecondes). Chaque commande doit avoir une touche clavier dans le jeu.</p>
+<ul>
+  <li><strong>Sequence</strong> : la séquence de commandes.</li>
+  <li><strong>Displayed state</strong> : état affiché par la touche. <em>None</em> : la touche garde l’icône de la scène. <em>Ship dismissed</em> : chaque appui alterne vaisseau renvoyé / rappelé. <em>Docking requested</em> : la touche passe en cyan après l’appui.</li>
+  <li><strong>Normal Image</strong> / <strong>Done Image</strong> : icône de l’état normal (orange) et de l’action faite (cyan), pour les deux états. Le jeu remet la touche à l’état normal (lancement ou appontage du Nomad, destruction, mort, chargement d’une partie).</li>
+</ul>
+<p>Exemple : touches SHIP, DOCK et DISEMBARK de la scène Elite InNomad (annexe A, A.9).</p>
 
 <!-- ===================== 6 ===================== -->
 <h1>6. Scènes et changement automatique</h1>

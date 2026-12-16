@@ -62,6 +62,23 @@ if (Test-Path $oldPlugDir) {
     Say 'Ancien plugin "Elite Dangerous" remplace par ED-DECKLINK (compteurs repris, ancienne version sauvegardee).' 'Previous "Elite Dangerous" plugin replaced by ED-DECKLINK (counters kept, old version backed up).'
 }
 
+# 2c. Pack d'icones ED-DECKLINK (galerie d'icones de StreamDock et compatibles : VSD Craft, Soomfon, Mars Gaming)
+#     ED-DECKLINK icon pack (icon gallery of StreamDock and compatible software)
+$srcIcons = Join-Path $root 'iconpack\com.conandecklink.elite.icons.sdIconPack'
+$iconDir = Join-Path $sd 'icons\com.conandecklink.elite.icons.sdIconPack'
+if (Test-Path $srcIcons) {
+    try {
+        if (Test-Path $iconDir) { Remove-Item $iconDir -Recurse -Force }
+        New-Item -ItemType Directory -Force -Path $iconDir | Out-Null
+        Copy-Item -Path (Join-Path $srcIcons '*') -Destination $iconDir -Recurse -Force
+        Say 'Pack d''icones ED-DECKLINK installe (galerie d''icones du logiciel du deck).' 'ED-DECKLINK icon pack installed (icon gallery of the deck software).'
+    } catch {
+        Say ('Pack d''icones non installe (' + $_.Exception.Message + ') : le plugin fonctionne sans.') 'Icon pack not installed: the plugin works without it.'
+    }
+} else {
+    Say 'Pack d''icones introuvable (dossier iconpack) : non installe, le plugin fonctionne sans.' 'Icon pack not found (iconpack folder): not installed, the plugin works without it.'
+}
+
 Step 3
 # 3. Claviers StreamDock branches / StreamDock keyboards
 #    Lus dans config\StreamDockConfig.ini (un clavier = DeviceUUID + numero de serie), modele lu dans vos scenes existantes
@@ -228,7 +245,7 @@ foreach ($prof in Get-ChildItem $profDir -Directory -Filter '*.sdProfile') {
 
 Step 6
 # 5. Ordre des scenes dans StreamDock, pour chaque type de clavier / scene order for each keyboard type
-#    Main, Main Combat, InSRV, InRhino, OnFoot, Beeper (config\DataCache.db, apres vos autres scenes)
+#    Main, Main Combat, InSRV, InRhino, InNomad, OnFoot, Beeper (config\DataCache.db, apres vos autres scenes)
 $db = Join-Path $sd 'config\DataCache.db'
 if ((Test-Path $db) -and $orderByTable.Count -gt 0) {
     try {

@@ -1,5 +1,5 @@
 ﻿ED-DECKLINK v1.1.0 - Plugin Elite Dangerous pour decks de touches / Elite Dangerous plugin for button decks
-Premiere version universelle distribuee / first universal release
+Version 1.1.0 : Nomad (scene Elite InNomad), Sequence Button, pack d'icones / Version 1.1.0: Nomad (Elite InNomad scene), Sequence Button, icon pack
 
 Auteur / Author : CMDR Conan Meriadec
 Remerciements speciaux / special thanks : CMDR McDust, testeur / tester
@@ -48,11 +48,15 @@ ULANZI D200: Ulanzi Studio does not accept this plugin. Use one of these free pr
   ED-DECKLINK Setup.exe   installeur graphique / graphical setup
   files\plugin\           plugin ED-DECKLINK pour StreamDock (et Taurilanzi) / for StreamDock (and Taurilanzi)
   files\elgato\           plugin ED-DECKLINK pour Elgato (et OpenDeck) / for Elgato (and OpenDeck)
+                          + pack d'icones Elgato : double-cliquez sur com.conandecklink.elite.icons.streamDeckIconPack
+                            Elgato icon pack: double-click com.conandecklink.elite.icons.streamDeckIconPack
+  files\iconpack\         pack d'icones ED-DECKLINK, installe avec le plugin (StreamDock et compatibles) / icon pack, installed with the plugin (StreamDock and compatible)
   files\scenes\           scenes Elite StreamDock (full = Streonor S15, base = autres claviers / other keyboards)
   files\*.bat             installation en console (sans l'installeur graphique) / console installation (without the setup)
   source\                 code source complet (MIT) / full source code (MIT)
+  LICENSE, licenses\, THIRD-PARTY-NOTICES.txt   licence et composants tiers / licence and third-party components
 
-Licence : MIT (LICENSE.txt). Une partie du code provient de / part of the code comes from mhwlng/streamdeck-elite (MIT).
+Licence : MIT (LICENSE). Une partie du code provient de / part of the code comes from mhwlng/streamdeck-elite (MIT).
 Composants tiers / third-party components : THIRD-PARTY-NOTICES.txt (BarRaider Stream Deck Tools, NAudio, NLog...).
 BEEPER inspiré de Frank's BeepBeep (CMDR Frank Likes Pie) et d'elite-beepbeep (CMDR-WDX).
 Les sons fournis sont libres de droits.

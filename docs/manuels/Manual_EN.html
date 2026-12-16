@@ -9,7 +9,7 @@
      (cover and contents). build-manuels.ps1 checks it after generating the PDF. */
   @page main {
     @bottom-left { content: "ED-DECKLINK v1.1.0 · User manual"; }
-    @bottom-right { content: "Page " counter(page) " / 20"; }
+    @bottom-right { content: "Page " counter(page) " / 21"; }
   }
 </style>
 </head>
@@ -21,7 +21,7 @@
   <div class="subtitle">Elite Dangerous plugin for button decks</div>
   <div class="doctype">USER MANUAL</div>
   <div class="version">v1.1.0</div>
-  <div class="edition">First universal release</div>
+  <div class="edition">Version 1.1.0: Nomad, Sequence Button, icon pack</div>
   <div class="author">by <strong>CMDR Conan Meriadec</strong></div>
   <div class="date">December 2026</div>
 </section>
@@ -51,22 +51,23 @@
   <div class="entry sub"><span>5.10 Beeper, Beeper Sound, Beeper Volume</span><span>10</span></div>
   <div class="entry sub"><span>5.11 Auto Scene (Elite)</span><span>10</span></div>
   <div class="entry sub"><span>5.12 Dial Button and FireGroup Dial (Stream Deck +)</span><span>10</span></div>
-  <div class="entry ch"><span>6. Scenes and automatic switching</span><span>11</span></div>
-  <div class="entry ch"><span>7. BEEPER</span><span>12</span></div>
-  <div class="entry ch"><span>8. Troubleshooting</span><span>13</span></div>
-  <div class="entry ch"><span>9. Known limits</span><span>14</span></div>
-  <div class="entry ch"><span>10. Credits and licence</span><span>15</span></div>
-  <div class="entry ch"><span>Appendix A. Streonor S15 scenes</span><span>16</span></div>
-  <div class="entry sub"><span>A.1 Elite Main (ship)</span><span>16</span></div>
-  <div class="entry sub"><span>A.2 Elite Main Combat (combat mode)</span><span>16</span></div>
-  <div class="entry sub"><span>A.3 Elite InSRV (buggy)</span><span>16</span></div>
-  <div class="entry sub"><span>A.4 Elite OnFoot – main page</span><span>17</span></div>
-  <div class="entry sub"><span>A.5 EMOTES page (EMOTES key)</span><span>17</span></div>
-  <div class="entry sub"><span>A.6 OPTIONS page – Insight hub shortcuts</span><span>17</span></div>
-  <div class="entry sub"><span>A.7 Elite InRhino (mining SRV)</span><span>18</span></div>
-  <div class="entry sub"><span>A.8 Elite Beeper (BEEPER settings)</span><span>18</span></div>
-  <div class="entry sub"><span>A.9 Elite InNomad (Nomad)</span><span>19</span></div>
-  <div class="entry ch"><span>Appendix B. Icon style guide</span><span>20</span></div>
+  <div class="entry sub"><span>5.13 Sequence Button</span><span>11</span></div>
+  <div class="entry ch"><span>6. Scenes and automatic switching</span><span>12</span></div>
+  <div class="entry ch"><span>7. BEEPER</span><span>13</span></div>
+  <div class="entry ch"><span>8. Troubleshooting</span><span>14</span></div>
+  <div class="entry ch"><span>9. Known limits</span><span>15</span></div>
+  <div class="entry ch"><span>10. Credits and licence</span><span>16</span></div>
+  <div class="entry ch"><span>Appendix A. Streonor S15 scenes</span><span>17</span></div>
+  <div class="entry sub"><span>A.1 Elite Main (ship)</span><span>17</span></div>
+  <div class="entry sub"><span>A.2 Elite Main Combat (combat mode)</span><span>17</span></div>
+  <div class="entry sub"><span>A.3 Elite InSRV (buggy)</span><span>17</span></div>
+  <div class="entry sub"><span>A.4 Elite OnFoot – main page</span><span>18</span></div>
+  <div class="entry sub"><span>A.5 EMOTES page (EMOTES key)</span><span>18</span></div>
+  <div class="entry sub"><span>A.6 OPTIONS page – Insight hub shortcuts</span><span>18</span></div>
+  <div class="entry sub"><span>A.7 Elite InRhino (mining SRV)</span><span>19</span></div>
+  <div class="entry sub"><span>A.8 Elite Beeper (BEEPER settings)</span><span>19</span></div>
+  <div class="entry sub"><span>A.9 Elite InNomad (Nomad)</span><span>20</span></div>
+  <div class="entry ch"><span>Appendix B. Icon style guide</span><span>21</span></div>
 </section>
 
 <main class="main">
@@ -82,9 +83,9 @@
   <colgroup><col style="width:202pt"><col style="width:143pt"><col></colgroup>
   <thead><tr><th>Software and hardware</th><th>Support</th><th>Supplied scenes</th></tr></thead>
   <tbody>
-    <tr><td>Stream Controller (StreamDock) + <strong>Streonor S15</strong></td><td>Full, tested</td><td>6 full scenes</td></tr>
-    <tr><td>Stream Controller (StreamDock): MiraBox, AJAZZ, TreasLin, generic decks</td><td>Full plugin, tested</td><td>6 basic scenes to fill in</td></tr>
-    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Full plugin, tested (same folder as StreamDock)</td><td>6 basic scenes to fill in</td></tr>
+    <tr><td>Stream Controller (StreamDock) + <strong>Streonor S15</strong></td><td>Full, tested</td><td>7 full scenes</td></tr>
+    <tr><td>Stream Controller (StreamDock): MiraBox, AJAZZ, TreasLin, generic decks</td><td>Full plugin, tested</td><td>7 basic scenes to fill in</td></tr>
+    <tr><td>VSD Craft (VSDinside), Soomfon Stream Controller (Soomfon), Mars Gaming MSD Software (Mars Gaming)</td><td>Full plugin, tested (same folder as StreamDock)</td><td>7 basic scenes to fill in</td></tr>
     <tr><td><strong>Elgato Stream Deck</strong> software (MK.2, Mini, XL, +, Neo, Pedal, Mobile)</td><td>Full plugin, untested</td><td>Your profiles, declared by the assistant</td></tr>
     <tr><td><strong>Ulanzi D200</strong> through Taurilanzi</td><td>Full, tested (OpenDeck: possible, untested)</td><td>Depends on the software used</td></tr>
     <tr><td><strong>Ulanzi D200H, D200X</strong></td><td>Not compatible for now</td><td>—</td></tr>
@@ -119,14 +120,15 @@
   <li>Click <strong>Install</strong>: the progress bar and the log follow each step.</li>
   <li>Click <strong>Game keys</strong> to read the check of your controls (chapter 4), then <strong>Finish</strong>. The setup offers to start the deck software again.</li>
 </ol>
-<p>The setup finds every keyboard known to StreamDock and installs the 6 Elite scenes for each one: full scenes for the Streonor S15 (appendix A), basic scenes for the other keyboards (<em>Auto Scene</em> and BEEPER keys, to fill in by drag and drop). The Elite scenes are sorted Main, Main Combat, InSRV, InRhino, OnFoot, Beeper, after your other scenes. A keyboard must have been opened at least once in StreamDock to be found; if you add one later, run the installation again.</p>
+<p>The setup finds every keyboard known to StreamDock and installs the 7 Elite scenes for each one: full scenes for the Streonor S15 (appendix A), basic scenes for the other keyboards (<em>Auto Scene</em> and BEEPER keys, to fill in by drag and drop). The Elite scenes are sorted Main, Main Combat, InSRV, InRhino, InNomad, OnFoot, Beeper, after your other scenes. A keyboard must have been opened at least once in StreamDock to be found; if you add one later, run the installation again.</p>
+<p>The ED-DECKLINK icon pack is installed with the plugin: its icons show up in the icon gallery of StreamDock and compatible software. For Elgato, double-click the <em>files\elgato\com.conandecklink.elite.icons.streamDeckIconPack</em> file of the package.</p>
 <p>Every replaced scene is first copied to an <em>elite-backup-…</em> folder (next to the <em>profiles</em> folder), together with StreamDock’s scene list.</p>
 
 <h2>3.2 Elgato Stream Deck</h2>
 <p>The Elgato software only lets a plugin switch to profiles that the plugin installed itself. So you build your Elite profiles in the Elgato software, and the setup hands them over to the plugin. Pick <strong>Elgato Stream Deck</strong> and follow the 5 steps on the page:</p>
 <ol>
   <li><strong>Install the plugin</strong>: the Stream Deck software installs ED-DECKLINK (<em>Refresh</em> button to see the state).</li>
-  <li>Create your profiles with exactly these names: <em>Elite Main</em> (required), <em>Elite Main Combat</em>, <em>Elite InSRV</em>, <em>Elite InRhino</em>, <em>Elite OnFoot</em>, <em>Elite Beeper</em>. Put the ED-DECKLINK buttons you want on them, with an <em>Auto Scene (Elite)</em> button on each.</li>
+  <li>Create your profiles with exactly these names: <em>Elite Main</em> (required), <em>Elite Main Combat</em>, <em>Elite InSRV</em>, <em>Elite InRhino</em>, <em>Elite InNomad</em>, <em>Elite OnFoot</em>, <em>Elite Beeper</em>. Put the ED-DECKLINK buttons you want on them, with an <em>Auto Scene (Elite)</em> button on each.</li>
   <li><strong>Open the folder</strong> for exports (on the Desktop) and export your profiles into it (Preferences &gt; Profiles &gt; right-click &gt; Export).</li>
   <li>Pick your Stream Deck model and click <strong>Declare the profiles</strong>.</li>
   <li>In the Stream Deck software, delete the exported profiles, quit it completely, start it again and accept the installation of the ED-DECKLINK profiles. Then go on to <strong>Game keys</strong>.</li>
@@ -352,6 +354,15 @@
 <img class="ico" src="img/btn-dial.png" alt="Dial Button and FireGroup Dial">
 <p>Buttons for dials: <strong>Dial Button</strong> binds a command to each turning direction, to the dial press, to a touch and to a long touch on the screen; <strong>FireGroup Dial</strong> cycles fire groups when turned and shows the active group.</p>
 <div class="clear"></div>
+
+<h2 class="clear">5.13 Sequence Button</h2>
+<p>Replays a sequence of ship commands when the key is <strong>released</strong>, with the same syntax as <em>Docking Request</em> (commands separated by “;”, “wait N” in milliseconds). Every command needs a keyboard key in the game.</p>
+<ul>
+  <li><strong>Sequence</strong>: the command sequence.</li>
+  <li><strong>Displayed state</strong>: state shown by the key. <em>None</em>: the key keeps the scene icon. <em>Ship dismissed</em>: each press toggles ship dismissed / recalled. <em>Docking requested</em>: the key turns cyan after the press.</li>
+  <li><strong>Normal Image</strong> / <strong>Done Image</strong>: icon of the normal state (orange) and of the action done (cyan), for both states. The game resets the key to the normal state (Nomad launched or docked, destroyed, death, game loaded).</li>
+</ul>
+<p>Example: SHIP, DOCK and DISEMBARK keys of the Elite InNomad scene (appendix A, A.9).</p>
 
 <!-- ===================== 6 ===================== -->
 <h1>6. Scenes and automatic switching</h1>

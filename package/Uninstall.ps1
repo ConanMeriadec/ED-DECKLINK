@@ -1,4 +1,4 @@
-﻿# ED-DECKLINK - uninstaller v1.0
+﻿# ED-DECKLINK - uninstaller v1.1.0
 param([switch]$Yes)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
@@ -25,6 +25,9 @@ Get-Process | Where-Object { $_.ProcessName -like 'com.mhwlng.elite*' -or $_.Pro
 Start-Sleep -Milliseconds 800
 if (Test-Path $plugDir) { Remove-Item $plugDir -Recurse -Force }
 if (Test-Path $oldPlugDir) { Remove-Item $oldPlugDir -Recurse -Force }
+# Pack d'icones ED-DECKLINK / ED-DECKLINK icon pack
+$iconDir = Join-Path $sd 'icons\com.conandecklink.elite.icons.sdIconPack'
+if (Test-Path $iconDir) { Remove-Item $iconDir -Recurse -Force }
 foreach ($i in $ids) { $d = Join-Path $profDir $i; if (Test-Path $d) { Remove-Item $d -Recurse -Force } }
 # Scenes Elite des autres claviers (installees par le plugin) / Elite scenes of the other keyboards
 foreach ($m in Get-ChildItem $profDir -Directory -Filter '*.sdProfile') {
