@@ -10,3 +10,4 @@
 - [ ] Tester OpenDeck avec l'Ulanzi D200.
 - [ ] Ulanzi D200H / D200X : étudier la compatibilité.
 - [ ] Beeper : ne rien afficher ni biper quand un ailier n'est pas dans la même instance.
+- [ ] Pack d'icônes : l'intégrer au paquet (copie dans %APPDATA%\HotSpot\StreamDock\icons par Install.ps1, .streamDeckIconPack pour Elgato) après la scène Nomad.

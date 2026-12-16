@@ -1,0 +1,787 @@
+[
+    {
+        "path":  "beeper_Beeper_glyph.png",
+        "name":  "Beeper glyph",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Beeper"
+                 ]
+    },
+    {
+        "path":  "beeper_Beeper_OFF_sans_texte.png",
+        "name":  "Beeper OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Beeper",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Battery_OFF_sans_texte.png",
+        "name":  "Battery OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Camera_OFF_sans_texte.png",
+        "name":  "Camera OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Camera_ON_sans_texte.png",
+        "name":  "Camera ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Cargo_Scoop_OFF_sans_texte.png",
+        "name":  "Cargo Scoop OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Cargo_Scoop_ON_sans_texte.png",
+        "name":  "Cargo Scoop ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Crime_UCB_sans_texte.png",
+        "name":  "Crime UCB",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau"
+                 ]
+    },
+    {
+        "path":  "elite_Crime_Wanted_sans_texte.png",
+        "name":  "Crime Wanted",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau"
+                 ]
+    },
+    {
+        "path":  "elite_Discord_OFF_sans_texte.png",
+        "name":  "Discord OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Galaxy_Map_OFF_sans_texte.png",
+        "name":  "Galaxy Map OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Galaxy_Map_ON_sans_texte.png",
+        "name":  "Galaxy Map ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Hardpoints_OFF_sans_texte.png",
+        "name":  "Hardpoints OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Hardpoints_ON_sans_texte.png",
+        "name":  "Hardpoints ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Health_Pack_OFF_sans_texte.png",
+        "name":  "Health Pack OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Heat_OFF_visible.png",
+        "name":  "Heat OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Heat_ROUGE_visible.png",
+        "name":  "Heat ROUGE",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau"
+                 ]
+    },
+    {
+        "path":  "elite_Highest_Threat_OFF_sans_texte.png",
+        "name":  "Highest Threat OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Highest_Threat_ON_rouge_sans_texte.png",
+        "name":  "Highest Threat ON rouge",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Landing_Gear_OFF_sans_texte.png",
+        "name":  "Landing Gear OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Landing_Gear_ON_sans_texte.png",
+        "name":  "Landing Gear ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Lights_FULL_sans_texte.png",
+        "name":  "Lights FULL",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau"
+                 ]
+    },
+    {
+        "path":  "elite_Lights_OFF_sans_texte.png",
+        "name":  "Lights OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Lights_ON_sans_texte.png",
+        "name":  "Lights ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Mode_Analysis_ON_sans_texte.png",
+        "name":  "Mode Analysis ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Mode_Combat_OFF_sans_texte.png",
+        "name":  "Mode Combat OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Next_Group_OFF_sans_texte.png",
+        "name":  "Next Group OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Next_Group_ON_sans_texte.png",
+        "name":  "Next Group ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Night_Vision_OFF_sans_texte.png",
+        "name":  "Night Vision OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Night_Vision_ON_sans_texte.png",
+        "name":  "Night Vision ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Notoriety_sans_texte.png",
+        "name":  "Notoriety",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau"
+                 ]
+    },
+    {
+        "path":  "elite_OBS_OFF_sans_texte.png",
+        "name":  "OBS OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Planet_Toggle_OFF_visible.png",
+        "name":  "Planet Toggle OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Recall_Ship_OFF_sans_texte.png",
+        "name":  "Recall Ship OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Recall_Ship_ON_sans_texte.png",
+        "name":  "Recall Ship ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Retour_Elite_OFF_sans_texte.png",
+        "name":  "Retour Elite OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Retour_Elite_ON_sans_texte.png",
+        "name":  "Retour Elite ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Retour_Scenes_OFF_sans_texte.png",
+        "name":  "Retour Scenes OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Retour_Scenes_ON_sans_texte.png",
+        "name":  "Retour Scenes ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Route_OFF_sans_texte.png",
+        "name":  "Route OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Route_ON_sans_texte.png",
+        "name":  "Route ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Scene_Discord.png",
+        "name":  "Scene Discord",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau"
+                 ]
+    },
+    {
+        "path":  "elite_Scene_OBS.png",
+        "name":  "Scene OBS",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau"
+                 ]
+    },
+    {
+        "path":  "elite_SRV_Drive_Assist_OFF_sans_texte.png",
+        "name":  "SRV Drive Assist OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "SRV",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_SRV_Drive_Assist_ON_sans_texte.png",
+        "name":  "SRV Drive Assist ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "SRV",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_SRV_Handbrake_OFF_sans_texte.png",
+        "name":  "SRV Handbrake OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "SRV",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_SRV_Handbrake_ON_sans_texte.png",
+        "name":  "SRV Handbrake ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "SRV",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_SRV_Turret_OFF_sans_texte.png",
+        "name":  "SRV Turret OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "SRV",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_SRV_Turret_ON_sans_texte.png",
+        "name":  "SRV Turret ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "SRV",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Suit_Shield_OFF_sans_texte.png",
+        "name":  "Suit Shield OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_System_Map_OFF_sans_texte.png",
+        "name":  "System Map OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_System_Map_ON_sans_texte.png",
+        "name":  "System Map ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "elite_Torch_OFF_sans_texte.png",
+        "name":  "Torch OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "elite_Torch_ON_sans_texte.png",
+        "name":  "Torch ON",
+        "tags":  [
+                     "Elite Dangerous",
+                     "Vaisseau",
+                     "ON"
+                 ]
+    },
+    {
+        "path":  "onfoot_authority.png",
+        "name":  "authority",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Battery_OFF_sans_texte.png",
+        "name":  "Battery OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote.png",
+        "name":  "emote",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_agree.png",
+        "name":  "emote agree",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_applaud.png",
+        "name":  "emote applaud",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_disagree.png",
+        "name":  "emote disagree",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_go.png",
+        "name":  "emote go",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_point.png",
+        "name":  "emote point",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_salute.png",
+        "name":  "emote salute",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_stop.png",
+        "name":  "emote stop",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_emote_wave.png",
+        "name":  "emote wave",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_grenade_emp.png",
+        "name":  "grenade emp",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_grenade_frag.png",
+        "name":  "grenade frag",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_grenade_shield.png",
+        "name":  "grenade shield",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Health_Pack_OFF_sans_texte.png",
+        "name":  "Health Pack OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "onfoot_holster.png",
+        "name":  "holster",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Apex.png",
+        "name":  "Option Apex",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Backpack.png",
+        "name":  "Option Backpack",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Cmdr.png",
+        "name":  "Option Cmdr",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Codex.png",
+        "name":  "Option Codex",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Comms.png",
+        "name":  "Option Comms",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Contacts.png",
+        "name":  "Option Contacts",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Engineer.png",
+        "name":  "Option Engineer",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Fleet.png",
+        "name":  "Option Fleet",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Galnet.png",
+        "name":  "Option Galnet",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Navigation.png",
+        "name":  "Option Navigation",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Powerplay.png",
+        "name":  "Option Powerplay",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Ship.png",
+        "name":  "Option Ship",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Squadron.png",
+        "name":  "Option Squadron",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Option_Transactions.png",
+        "name":  "Option Transactions",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Retour_Page.png",
+        "name":  "Retour Page",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_Suit_Shield_OFF_sans_texte.png",
+        "name":  "Suit Shield OFF",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied",
+                     "OFF"
+                 ]
+    },
+    {
+        "path":  "onfoot_tool_analyser.png",
+        "name":  "tool analyser",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_tool_arc.png",
+        "name":  "tool arc",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_tool_energylink.png",
+        "name":  "tool energylink",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_tool_generic.png",
+        "name":  "tool generic",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_tool_sampler.png",
+        "name":  "tool sampler",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    },
+    {
+        "path":  "onfoot_wheel.png",
+        "name":  "wheel",
+        "tags":  [
+                     "Elite Dangerous",
+                     "A pied"
+                 ]
+    }
+]

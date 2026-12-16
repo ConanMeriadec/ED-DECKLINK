@@ -1,0 +1,8 @@
+{
+  "Name": "ED-DECKLINK — Elite Dangerous",
+  "Author": "CMDR Conan Meriadec",
+  "Version": "1.0.0",
+  "Icon": "icon.png",
+  "Description": "Icônes des touches ED-DECKLINK (vaisseau, SRV, à pied, Beeper).",
+  "License": "license.txt"
+}
