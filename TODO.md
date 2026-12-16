@@ -13,3 +13,4 @@
 - [ ] Pack d'icônes : l'intégrer au paquet (copie dans %APPDATA%\HotSpot\StreamDock\icons par Install.ps1, .streamDeckIconPack pour Elgato) après la scène Nomad.
 - [ ] Regénérer PDF des manuels, paquet Release Package et plugin installé après la scène Nomad.
 - [ ] Tester DROP en jeu (Scarab ou Scorpion : distance et flèche ; NO SRV hors SRV ; Rhino inchangé).
+- [ ] Chaff, heatsink, cellules de bouclier : ne pas décrémenter le compteur au clic quand l'utilisation est impossible (stock vide, module absent, rechargement, mode inadapté…).
