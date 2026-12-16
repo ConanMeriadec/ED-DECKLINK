@@ -6,6 +6,7 @@
 - Scènes du Streonor S15 (scènes du 16/12) : Elite InSRV, DROP remplace OBS et l'Info Display (altitude) remplace DRIVE ASSIST ; Elite InRhino, TURRET et EFFICIENCY permutés (TURRET au même emplacement qu'en InSRV).
 - Source des scènes du paquet désormais versionnée dans scenes/ (full et base).
 - Manuels FR / EN (source HTML) mis en accord : annexes InSRV et InRhino, § 5.9, limites connues (OBS ne figure plus en InSRV).
+- Touche DISCORD des scènes S15 remplacée par une touche HOME (icône maison et titre HOME, retour à la scène du propriétaire) ; touche RETOUR du Beeper avec l'icône de retour des pages OnFoot ; manuels en version 1.0.2.
 
 ## ED-DECKLINK v1.0.1 (2026-12-15)
 - Mentions et textes des licences tierces complétés (LICENSE, THIRD-PARTY-NOTICES, licenses/).
