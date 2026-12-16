@@ -46,6 +46,21 @@
       "PropertyInspectorPath": "PropertyInspector/Elite/DockingRequest.html"
     },
     {
+      "Icon": "Images/Keys/static",
+      "Name": "Sequence Button",
+      "States": [
+        {
+          "Image": "Images/Keys/static",
+          "TitleAlignment": "bottom",
+          "FontSize": "8"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Elite Dangerous Sequence Button: replays a sequence of ship commands when the key is released",
+      "UUID": "com.conandecklink.elite.sequence",
+      "PropertyInspectorPath": "PropertyInspector/Elite/SequenceButton.html"
+    },
+    {
       "Icon": "Images/Keys/beeper",
       "Name": "Beeper",
       "States": [
@@ -243,7 +258,7 @@
   "Description": "ED-DECKLINK - Elite Dangerous plugin for StreamDock and Elgato Stream Deck",
   "Name": "ED-DECKLINK",
   "Icon": "Images/pluginIcon",
-  "Version": "1.0.1",
+  "Version": "1.1.0",
   "CodePath": "com.conandecklink.elite",
   "Category": "ED-DECKLINK",
   "CategoryIcon": "Images/categoryIcon",
@@ -267,6 +282,12 @@
     },
     {
       "Name": "Elite InRhino",
+      "DeviceType": "StreamDeckClassic",
+      "ReadOnly": false,
+      "DontAutoSwitchWhenInstalled": true
+    },
+    {
+      "Name": "Elite InNomad",
       "DeviceType": "StreamDeckClassic",
       "ReadOnly": false,
       "DontAutoSwitchWhenInstalled": true

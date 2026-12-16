@@ -43,6 +43,8 @@ namespace Elite
             InvInSRV,
             InRhino,
             InvInRhino,
+            InNomad,
+            InvInNomad,
 
             OnFoot,
             InvOnFoot,
@@ -308,6 +310,15 @@ namespace Elite
             else if (name.Contains("inrhino"))
             {
                 profiles.Add(ProfileType.InRhino);
+            }
+
+            if (name.Contains("invinnomad"))
+            {
+                profiles.Add(ProfileType.InvInNomad);
+            }
+            else if (name.Contains("innomad"))
+            {
+                profiles.Add(ProfileType.InNomad);
             }
 
             if (name.Contains("invonfoot"))

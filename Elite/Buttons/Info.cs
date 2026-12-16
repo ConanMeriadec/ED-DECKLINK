@@ -264,7 +264,7 @@ namespace Elite.Buttons
 
                 case "heading":
                 {
-                    v.Label = status.InSRV ? "SRV HEADING" : "HEADING";
+                    v.Label = status.InNomad ? "NOMAD HEADING" : status.InSRV ? "SRV HEADING" : "HEADING";
                     v.Value = status.HasLatLong ? ((int) Math.Round(status.Heading)) + "\u00B0" : "-";
                     v.Sub = status.HasLatLong ? Compass((int) Math.Round(status.Heading)) : "";
                     v.Accent = Cyan;
@@ -333,7 +333,7 @@ namespace Elite.Buttons
 
                 case "altitude":
                 {
-                    v.Label = status.InSRV ? "SRV ALTITUDE" : "ALTITUDE";
+                    v.Label = status.InNomad ? "NOMAD ALTITUDE" : status.InSRV ? "SRV ALTITUDE" : "ALTITUDE";
 
                     if (!status.HasLatLong)
                     {
@@ -363,7 +363,7 @@ namespace Elite.Buttons
                         break;
                     }
 
-                    v.Label = status.InSRV ? "SRV SHIELD" : "SHIELDS";
+                    v.Label = status.InNomad ? "NOMAD SHIELD" : status.InSRV ? "SRV SHIELD" : "SHIELDS";
                     v.Value = status.ShieldsUp ? "UP" : "DOWN";
                     v.Accent = status.ShieldsUp ? LevelGreen : Red;
                     break;
@@ -472,13 +472,17 @@ namespace Elite.Buttons
                         if (_fuelRhino != status.InRhino) { _fuelRhino = status.InRhino; _srvFuelMax = 0; }
                         var srvCapacity = status.InRhino ? EliteData.RhinoFuelCapacity : SrvFuelCapacity;
                         if (_srvFuelMax < srvCapacity) _srvFuelMax = srvCapacity;
-                        if (srv > _srvFuelMax) _srvFuelMax = srv;
+                        if (srv > _srvFuelMax && !status.InNomad) _srvFuelMax = srv;
 
-                        v.Label = status.InRhino ? "RHINO FUEL" : "SRV FUEL";
+                        // Nomad : capacité inconnue, le maximum est la plus forte valeur vue depuis le LaunchVessel
+                        var fuelMax = _srvFuelMax;
+                        if (status.InNomad) fuelMax = Math.Max(EliteData.NomadFuelMax, srv);
 
-                        if (_srvFuelMax > 0)
+                        v.Label = status.InNomad ? "NOMAD FUEL" : status.InRhino ? "RHINO FUEL" : "SRV FUEL";
+
+                        if (fuelMax > 0)
                         {
-                            var level = Clamp01(srv / _srvFuelMax);
+                            var level = Clamp01(srv / fuelMax);
 
                             v.Value = F(level * 100, "0") + "%";
                             v.Sub = F(srv, "0.00") + " t";

@@ -26,6 +26,12 @@ namespace Elite
         public static readonly System.Collections.Generic.HashSet<long> CarrierSystems = new System.Collections.Generic.HashSet<long>();   // systèmes où un Fleet Carrier est présent (FSSSignalDiscovered, CarrierJump, CarrierLocation)
         // Rhino (SRV de minage) : détecté par le journal (LaunchSRV, SRVType "mev_rhino")
         public static volatile bool RhinoLaunched;
+        // Nomad (lander01) : détecté par le journal (LaunchVessel). Status.json le signale comme un SRV (bit InSRV),
+        // mais le jeu attend les touches du vaisseau
+        public static volatile bool NomadLaunched;
+        public static double NomadFuelMax;                    // plus forte valeur de carburant vue depuis le LaunchVessel (capacité inconnue)
+        // Touches SRV (_Buggy) seulement dans un vrai SRV ; le Nomad reçoit les touches du vaisseau
+        public static bool UseSrvBindings { get { return StatusData.InSRV && !StatusData.InNomad; } }
         public static string SrvName = "";                   // SCARAB / SCORPION / RHINO (vide si inconnu)
         public static int SrvCargoCapacity;                   // tonnes (0 = inconnu)
         // Point de largage (position du vaisseau à la sortie de tout SRV)
@@ -168,6 +174,7 @@ namespace Elite
             public bool InFighter { get; set; }
             public bool InSRV { get; set; }
             public bool InRhino { get; set; }
+            public bool InNomad { get; set; }
             public bool RhinoRigsDeployed { get; set; }
             public bool HudInAnalysisMode { get; set; }
             public bool NightVision { get; set; }
@@ -440,6 +447,12 @@ namespace Elite
 
             // Rhino : en SRV, le bit « cargo scoop » du Status.json signale les foreuses déployées
             StatusData.InRhino = StatusData.InSRV && RhinoLaunched;
+            StatusData.InNomad = StatusData.InSRV && NomadLaunched;
+            if (StatusData.InNomad && evt.Fuel != null)
+            {
+                var nomadFuel = evt.Fuel.FuelReservoir > 0 ? evt.Fuel.FuelReservoir : evt.Fuel.FuelMain;
+                if (nomadFuel > NomadFuelMax) NomadFuelMax = nomadFuel;
+            }
             if (StatusData.InRhino && evt.Cargo >= RhinoCargoCapacity - 0.5) RhinoFullSerial = RhinoBurstSerial;
             StatusData.RhinoRigsDeployed = StatusData.InRhino && (evt.Flags & StatusFlags.CargoScoopDeployed) != 0;
 
@@ -656,7 +669,24 @@ namespace Elite
                     EliteData.SuitShieldState = ((ShieldStateEvent.ShieldStateEventArgs)e).ShieldsUp ? 1 : 0;
                     break;
 
+                case "LaunchVessel":
+                    // Nomad (VesselType "lander01") : SRV pour Status.json, mais piloté avec les touches du vaisseau
+                    var vesselType = ((JournalEventArgs) e).OriginalEvent.Value<string>("VesselType") ?? "";
+                    if (vesselType.StartsWith("lander", StringComparison.OrdinalIgnoreCase))
+                    {
+                        EliteData.NomadLaunched = true;
+                        EliteData.RhinoLaunched = false;
+                        EliteData.SrvName = "NOMAD";
+                        EliteData.SrvCargoCapacity = 0;
+                        EliteData.DropValid = false;
+                        EliteData.NomadFuelMax = 0;
+                        StatusData.InNomad = StatusData.InSRV;
+                    }
+                    break;
+
                 case "LaunchSRV":
+                    EliteData.NomadLaunched = false;
+                    StatusData.InNomad = false;
                     var srvType = ((JournalEventArgs) e).OriginalEvent.Value<string>("SRVType") ?? "";
                     EliteData.RhinoLaunched = srvType.IndexOf("rhino", StringComparison.OrdinalIgnoreCase) >= 0;
 
@@ -677,6 +707,8 @@ namespace Elite
                 case "DockSRV":
                 case "SRVDestroyed":
                     EliteData.RhinoLaunched = false;
+                    EliteData.NomadLaunched = false;
+                    StatusData.InNomad = false;
                     EliteData.DropValid = false;
                     break;
 
@@ -893,6 +925,13 @@ namespace Elite
 
                 case "LoadGame":
                 case "Commander":
+                    if (evt == "LoadGame")
+                    {
+                        // Nouvelle session de jeu : un Nomad lancé avant n'est plus connu (pas de LaunchVessel rejoué)
+                        EliteData.NomadLaunched = false;
+                        StatusData.InNomad = false;
+                    }
+
                     // Commandant actif (plusieurs comptes peuvent jouer sur le même PC)
                     var fid = ((JournalEventArgs) e).OriginalEvent.Value<string>("FID");
                     if (!string.IsNullOrEmpty(fid) && fid != EliteData.CommanderFid)
@@ -937,6 +976,8 @@ namespace Elite
 
                     EliteData.LimpetCount = 0;
                     EliteData.RhinoLaunched = false;
+                    EliteData.NomadLaunched = false;
+                    StatusData.InNomad = false;
 
                     lock (EliteData.StolenItems) EliteData.StolenItems.Clear();   // le sac à dos est perdu à la mort
 

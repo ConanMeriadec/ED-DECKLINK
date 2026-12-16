@@ -306,6 +306,7 @@
     <Compile Include="Events\WingLeaveEvent.cs" />
     <Compile Include="Events\LaunchFighterEvent.cs" />
     <Compile Include="Events\LaunchSRVEvent.cs" />
+    <Compile Include="Events\LaunchVesselEvent.cs" />
     <Compile Include="Events\PromotionEvent.cs" />
     <Compile Include="Events\CockpitBreachedEvent.cs" />
     <Compile Include="Events\SelfDestructEvent.cs" />

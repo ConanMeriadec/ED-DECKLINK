@@ -111,21 +111,21 @@ namespace Elite.Buttons
                 switch (settings.Function)
                 {
                     case "SYS":
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].IncreaseSystemsPower_Buggy, repeatCount);
                         else
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].IncreaseSystemsPower, repeatCount);
                         EliteData.StatusData.Pips[0] = 8;
                         break;
                     case "ENG":
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].IncreaseEnginesPower_Buggy, repeatCount);
                         else
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].IncreaseEnginesPower, repeatCount);
                         EliteData.StatusData.Pips[1] = 8;
                         break;
                     case "WEP":
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].IncreaseWeaponsPower_Buggy, repeatCount);
                         else
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].IncreaseWeaponsPower, repeatCount);
@@ -296,28 +296,28 @@ namespace Elite.Buttons
             switch (settings.Function)
             {
                 case "SYS":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].IncreaseSystemsPower_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].IncreaseSystemsPower);
                     AdjustPips(0);
                     break;
                 case "ENG":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].IncreaseEnginesPower_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].IncreaseEnginesPower);
                     AdjustPips(1);
                     break;
                 case "WEP":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].IncreaseWeaponsPower_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].IncreaseWeaponsPower);
                     AdjustPips(2);
                     break;
                 case "RST":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].ResetPowerDistribution_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].ResetPowerDistribution);

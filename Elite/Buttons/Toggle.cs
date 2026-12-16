@@ -336,7 +336,7 @@ namespace Elite.Buttons
             switch (settings.Function)
             {
                 case "FocusCommsPanel":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusCommsPanel_Buggy);
                     else if (EliteData.StatusData.OnFoot)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.OnFoot].FocusCommsPanel_Humanoid);
@@ -344,26 +344,26 @@ namespace Elite.Buttons
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].FocusCommsPanel);
                     break;
                 case "FocusLeftPanel":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusLeftPanel_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].FocusLeftPanel);
                     break;
                 case "FocusRadarPanel":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusRadarPanel_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].FocusRadarPanel);
                     break;
                 case "FocusRightPanel":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusRightPanel_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].FocusRightPanel);
                     break;
 
                 case "GalaxyMap":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].GalaxyMapOpen_Buggy);
                     else
                     if (EliteData.StatusData.OnFoot)
@@ -379,7 +379,7 @@ namespace Elite.Buttons
                         break;
                     }
 
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].SystemMapOpen_Buggy);
                     else
                     if (EliteData.StatusData.OnFoot)
@@ -389,7 +389,7 @@ namespace Elite.Buttons
                     break;
 
                 case "ToggleCargoScoop":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].ToggleCargoScoop_Buggy);
                     else
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].ToggleCargoScoop);
@@ -403,7 +403,7 @@ namespace Elite.Buttons
                     break;
 
                 case "ShipSpotLightToggle":
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].HeadlightsBuggyButton);
                     else
                     if (EliteData.StatusData.OnFoot)

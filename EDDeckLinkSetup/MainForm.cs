@@ -572,7 +572,7 @@ namespace EDDeckLinkSetup
 
         // ------------------------------------------------------------ Elgato
 
-        private static readonly string[] ProfileNames = { "Elite Main", "Elite Main Combat", "Elite InSRV", "Elite InRhino", "Elite OnFoot", "Elite Beeper" };
+        private static readonly string[] ProfileNames = { "Elite Main", "Elite Main Combat", "Elite InSRV", "Elite InRhino", "Elite InNomad", "Elite OnFoot", "Elite Beeper" };
 
         private static readonly KeyValuePair<int, string>[] Models =
         {

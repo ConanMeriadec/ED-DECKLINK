@@ -50,13 +50,13 @@ namespace EDDeckLinkSetup
             { "w.manual", new[] { "Manuel", "Manual" } },
             { "w.uninstall", new[] { "Désinstaller", "Uninstall" } },
             { "w.keys", new[] { "Vérifier les touches", "Check game keys" } },
-            { "w.alpha", new[] { "Version 1.0.1 · CMDR Conan Meriadec", "Version 1.0.1 · CMDR Conan Meriadec" } },
+            { "w.alpha", new[] { "Version 1.1.0 · CMDR Conan Meriadec", "Version 1.1.0 · CMDR Conan Meriadec" } },
 
             // StreamDock
             { "sd.title", new[] { "Installation StreamDock et compatibles", "StreamDock and compatible installation" } },
             { "sd.text", new[] {
-                "Pour Stream Controller (StreamDock), VSD Craft, Soomfon Stream Controller et Mars Gaming MSD Software. Le plugin et les 6 scènes Elite sont installés pour chaque clavier connu du logiciel : scènes complètes pour le Streonor S15, scènes de base (Auto Scene et BEEPER) pour les autres. Les scènes remplacées sont sauvegardées dans un dossier elite-backup-….",
-                "For Stream Controller (StreamDock), VSD Craft, Soomfon Stream Controller and Mars Gaming MSD Software. The plugin and the 6 Elite scenes are installed for every keyboard known to the software: full scenes for the Streonor S15, basic scenes (Auto Scene and BEEPER) for the others. Replaced scenes are backed up in an elite-backup-… folder." } },
+                "Pour Stream Controller (StreamDock), VSD Craft, Soomfon Stream Controller et Mars Gaming MSD Software. Le plugin et les 7 scènes Elite sont installés pour chaque clavier connu du logiciel : scènes complètes pour le Streonor S15, scènes de base (Auto Scene et BEEPER) pour les autres. Les scènes remplacées sont sauvegardées dans un dossier elite-backup-….",
+                "For Stream Controller (StreamDock), VSD Craft, Soomfon Stream Controller and Mars Gaming MSD Software. The plugin and the 7 Elite scenes are installed for every keyboard known to the software: full scenes for the Streonor S15, basic scenes (Auto Scene and BEEPER) for the others. Replaced scenes are backed up in an elite-backup-… folder." } },
             { "sd.keyboards", new[] { "Claviers trouvés", "Keyboards found" } },
             { "sd.none", new[] { "Aucun clavier trouvé : branchez-le et ouvrez une fois le logiciel du deck, puis revenez ici.", "No keyboard found: plug it in and open the deck software once, then come back." } },
             { "sd.full", new[] { "scènes complètes", "full scenes" } },

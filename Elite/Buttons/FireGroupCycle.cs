@@ -106,7 +106,7 @@ namespace Elite.Buttons
 
             if (!IsDisabled())
             {
-                var inSrv = EliteData.StatusData.InSRV;
+                var inSrv = EliteData.UseSrvBindings;
 
                 if (settings.Direction == "previous")
                 {

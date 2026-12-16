@@ -2,13 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>ED-DECKLINK v1.0.1 · Manuel d’utilisation</title>
+<title>ED-DECKLINK v1.1.0 · Manuel d’utilisation</title>
 <link rel="stylesheet" href="style.css">
 <style>
   /* Pied de page propre à ce manuel. Le total (après « / ») = nombre de pages du PDF - 2
      (couverture et sommaire). build-manuels.ps1 le vérifie après génération. */
   @page main {
-    @bottom-left { content: "ED-DECKLINK v1.0.1 · Manuel d’utilisation"; }
+    @bottom-left { content: "ED-DECKLINK v1.1.0 · Manuel d’utilisation"; }
     @bottom-right { content: "Page " counter(page) " / 21"; }
   }
 </style>
@@ -20,7 +20,7 @@
   <img class="logo" src="img/logo.png" alt="ED-DECKLINK">
   <div class="subtitle">Plugin Elite Dangerous pour decks de touches</div>
   <div class="doctype">MANUEL D’UTILISATION</div>
-  <div class="version">v1.0.1</div>
+  <div class="version">v1.1.0</div>
   <div class="edition">Première version universelle distribuée</div>
   <div class="author">par <strong>CMDR Conan Meriadec</strong></div>
   <div class="date">Décembre 2026</div>
@@ -65,6 +65,7 @@
   <div class="entry sub"><span>A.6 Page OPTIONS – raccourcis Insight hub</span><span>18</span></div>
   <div class="entry sub"><span>A.7 Elite InRhino (SRV de minage)</span><span>19</span></div>
   <div class="entry sub"><span>A.8 Elite Beeper (réglages du BEEPER)</span><span>19</span></div>
+  <div class="entry sub"><span>A.9 Elite InNomad (Nomad)</span><span>20</span></div>
   <div class="entry ch"><span>Annexe B. Charte graphique des icônes</span><span>21</span></div>
 </section>
 
@@ -361,6 +362,7 @@
   <colgroup><col style="width:127pt"><col></colgroup>
   <thead><tr><th>Scène</th><th>Affichée quand</th></tr></thead>
   <tbody>
+    <tr><td>Elite InNomad</td><td>Vous pilotez le Nomad</td></tr>
     <tr><td>Elite InRhino</td><td>Vous êtes dans un SRV Rhino</td></tr>
     <tr><td>Elite InSRV</td><td>Vous êtes dans un SRV</td></tr>
     <tr><td>Elite OnFoot</td><td>Vous êtes à pied</td></tr>
@@ -420,11 +422,12 @@
 <!-- ===================== 9 ===================== -->
 <h1>9. Limites connues</h1>
 <ul>
-  <li>Version 1.0.2 : les scènes complètes ne sont fournies que pour le Streonor S15 ; les autres decks reçoivent des scènes de base.</li>
+  <li>Version 1.1.0 : les scènes complètes ne sont fournies que pour le Streonor S15 ; les autres decks reçoivent des scènes de base.</li>
   <li>Le plugin n’envoie que des touches clavier.</li>
   <li>Le jeu ne publie pas : l’énergie de la combinaison, le niveau d’autorité exact, le mode légal de l’outil, l’état de la caméra. Les boutons concernés suivent vos appuis ou les événements du journal.</li>
   <li>La touche HOME des scènes complètes du S15 renvoie vers une scène de l’auteur (scène Conan Deck v1, page 4) : dans StreamDock, réglez son Scene Shift vers votre propre scène d’accueil.</li>
   <li>Les raccourcis de la page OPTIONS à pied supposent le menu Insight hub standard.</li>
+  <li>Jeu relancé alors que vous êtes dans le Nomad : son lancement n’est pas dans la session de jeu, le plugin ne le reconnaît pas et affiche la scène <em>Elite InSRV</em> (touches du SRV) jusqu’au prochain lancement du Nomad.</li>
   <li>La notoriété du vaisseau n’est pas affichée dans cette version : sa mécanique vient d’être modifiée dans le jeu et doit encore être testée.</li>
 </ul>
 
@@ -433,7 +436,8 @@
 <p>ED-DECKLINK est développé et mis en forme par CMDR Conan Meriadec (licence MIT). Une partie du code provient de streamdeck-elite de mhwlng (licence MIT, mention conservée dans le fichier LICENSE) ; il utilise la bibliothèque Stream Deck Tools de BarRaider et d’autres composants libres listés dans THIRD-PARTY-NOTICES.txt. BEEPER inspiré de Frank’s BeepBeep (CMDR Frank Likes Pie) et d’elite-beepbeep (CMDR-WDX). Les sons fournis sont libres de droits. Elite Dangerous est une marque de Frontier Developments plc ; ce projet est indépendant et n’est ni affilié ni approuvé par Frontier, HotSpot, Streonor, Elgato ou Ulanzi. Fourni sans garantie.</p>
 <p><strong>Remerciements spéciaux</strong> à <strong>CMDR McDust</strong>, testeur d’ED-DECKLINK, pour ses essais et ses retours.</p>
 <p><strong>Historique</strong> : 1.0 — première version universelle (StreamDock tous claviers, Elgato, Ulanzi via Taurilanzi ou OpenDeck, vérification des touches du jeu). Elle succède aux versions réservées au Streonor S15.<br>
-1.0.1 — mentions des licences complétées, 3 sons retirés du BEEPER ; compatibilité mise à jour.</p>
+1.0.1 — mentions des licences complétées, 3 sons retirés du BEEPER ; compatibilité mise à jour.<br>
+1.1.0 — Nomad reconnu : touches du vaisseau et scène automatique <em>Elite InNomad</em> ; nouveau bouton <em>Sequence Button</em>.</p>
 
 <!-- ===================== Annexe A ===================== -->
 <h1>Annexe A. Scènes du Streonor S15</h1>
@@ -577,6 +581,23 @@
   <li class="pb"><strong>RETOUR</strong> : revient à la scène Elite qui correspond à votre situation (Main, ou Main Combat en mode combat).</li>
 </ul>
 <p>Tous les réglages sont enregistrés et conservés au redémarrage.</p>
+
+<h2>A.9 Elite InNomad (Nomad)</h2>
+<p>Scène activée quand vous pilotez le Nomad, reconnu à son lancement grâce au journal du jeu. Le Nomad reçoit les touches du vaisseau.</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Ligne 1</td><td>HOME</td><td>GALAXY</td><td>SYSTEM</td><td>Info : altitude</td><td>BEEPER</td></tr>
+    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>LIGHTS</td><td>SHIP</td><td>DOCK</td><td>DISEMBARK</td></tr>
+    <tr><td>Ligne 3</td><td>MODE</td><td>GROUP</td><td>LANDING GEAR</td><td>CAMERA</td><td>Info : alertes</td></tr>
+  </tbody>
+</table>
+<p>Écran d’information : carburant · cap · bouclier (NOMAD FUEL, NOMAD HEADING, NOMAD SHIELD).</p>
+<ul>
+  <li><strong>SHIP</strong> : rappel / renvoi du vaisseau. <strong>DOCK</strong> : demande d’appontage au vaisseau. <strong>DISEMBARK</strong> : débarquer. Ces trois touches sont des <em>Sequence Button</em> : elles parcourent le panneau du bas avec les touches du vaisseau ; la séquence se règle dans l’inspecteur.</li>
+  <li><strong>NOMAD FUEL</strong> : le jeu ne donne pas la capacité du réservoir du Nomad ; le pourcentage est calculé sur le plus haut niveau vu depuis son lancement.</li>
+</ul>
 
 <!-- ===================== Annexe B ===================== -->
 <h1>Annexe B. Charte graphique des icônes</h1>

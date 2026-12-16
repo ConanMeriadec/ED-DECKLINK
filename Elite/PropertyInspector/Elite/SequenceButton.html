@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,minimal-ui,viewport-fit=cover">
+    <meta name=apple-mobile-web-app-capable content=yes>
+    <meta name=apple-mobile-web-app-status-bar-style content=black>
+    <title>ED-DECKLINK</title>
+    <link rel="stylesheet" href="../sdpi.css">
+    <link rel="stylesheet" href="../jquery.highlight-within-textarea.css">
+    <script src="../sdtools.common.js"></script>
+    <script src="../jquery-3.3.1.min.js"></script>
+    <script src="../jquery.highlight-within-textarea.js"></script>
+</head>
+<body>
+    <div class="sdpi-wrapper">
+
+        <div class="sdpi-item" id="dvTextArea">
+            <div class="sdpi-item-label">Sequence</div>
+            <textarea class="sdpi-item-value sdProperty" id="sequence" rows="5" oninput="setSettings()"></textarea>
+        </div>
+
+        <details class="message info">
+            <summary>Format</summary>
+            <p>Elite commands (ship keys) separated by ";" and "wait N" (milliseconds).<br />
+               A number after a command repeats it (e.g. UI_Down 3). "A+B" holds A while pressing B.<br />
+               Example: UIFocus+UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UIFocus<br />
+               Runs when the key is released, in any situation. Every command needs a keyboard key in the Elite controls.</p>
+        </details>
+
+    </div>
+</body>
+</html>

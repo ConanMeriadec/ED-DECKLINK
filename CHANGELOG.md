@@ -1,12 +1,17 @@
 # ED-DECKLINK — CHANGELOG
 
-## ED-DECKLINK v1.0.2 (2026-12-16)
+## ED-DECKLINK v1.1.0 (2026-12-16)
+- Nomad reconnu grâce à l'événement de journal LaunchVessel (VesselType « lander… ») et distingué d'un vrai SRV : il reçoit les touches du vaisseau (cartes, panneaux, phares, caméra, groupes de tir, répartition d'énergie) au lieu des touches SRV.
+- Nouvelle scène automatique Elite InNomad (choisie avant Elite InSRV) : scène complète pour le Streonor S15 et scène de base pour les autres claviers ; l'installeur annonce 7 scènes Elite.
+- Nouveau bouton générique Sequence Button : rejoue une séquence de commandes du vaisseau au relâchement, même syntaxe que Docking Request ; utilisé pour les touches SHIP, DOCK et DISEMBARK de la scène Elite InNomad. Docking Request garde son comportement (séquences regroupées dans un code commun).
+- Info Display en Nomad : NOMAD FUEL, NOMAD HEADING, NOMAD SHIELD et NOMAD ALTITUDE ; carburant du Nomad rapporté à la plus forte valeur vue depuis son lancement (capacité inconnue).
+- Limite connue : jeu relancé alors que l'on est dans le Nomad, pas de LaunchVessel dans la session, scène Elite InSRV.
 - Touche DROP utilisable dans tout SRV : point de largage enregistré au lancement de n'importe quel SRV ; distance et flèche affichées dès qu'on est en SRV, « NO SRV » hors SRV. EFFICIENCY, TOTAL et CARGO (soute) restent réservés au Rhino (« NO RHINO »).
 - Inspecteur du Rhino Button : libellé « Distance from drop (any SRV, arrow to the drop point) ».
 - Scènes du Streonor S15 (scènes du 16/12) : Elite InSRV, DROP remplace OBS et l'Info Display (altitude) remplace DRIVE ASSIST ; Elite InRhino, TURRET et EFFICIENCY permutés (TURRET au même emplacement qu'en InSRV).
 - Source des scènes du paquet désormais versionnée dans scenes/ (full et base).
 - Manuels FR / EN (source HTML) mis en accord : annexes InSRV et InRhino, § 5.9, limites connues (OBS ne figure plus en InSRV).
-- Touche DISCORD des scènes S15 remplacée par une touche HOME (icône maison et titre HOME, retour à la scène du propriétaire) ; touche RETOUR du Beeper avec l'icône de retour des pages OnFoot ; manuels en version 1.0.2.
+- Touche DISCORD des scènes S15 remplacée par une touche HOME (icône maison et titre HOME, retour à la scène du propriétaire) ; touche RETOUR du Beeper avec l'icône de retour des pages OnFoot ; manuels en version 1.1.0.
 
 ## ED-DECKLINK v1.0.1 (2026-12-15)
 - Mentions et textes des licences tierces complétés (LICENSE, THIRD-PARTY-NOTICES, licenses/).

@@ -111,6 +111,12 @@ namespace Elite.Buttons
                 case Profile.ProfileType.InvInRhino:
                     state = !EliteData.StatusData.InRhino;
                     break;
+                case Profile.ProfileType.InNomad:
+                    state = EliteData.StatusData.InNomad;
+                    break;
+                case Profile.ProfileType.InvInNomad:
+                    state = !EliteData.StatusData.InNomad;
+                    break;
                 case Profile.ProfileType.OnFoot:
                     state = EliteData.StatusData.OnFoot;
                     break;

@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>ED-DECKLINK v1.0.1 · User manual</title>
+<title>ED-DECKLINK v1.1.0 · User manual</title>
 <link rel="stylesheet" href="style.css">
 <style>
   /* Footer for this manual. The total (after "/") = number of PDF pages - 2
      (cover and contents). build-manuels.ps1 checks it after generating the PDF. */
   @page main {
-    @bottom-left { content: "ED-DECKLINK v1.0.1 · User manual"; }
-    @bottom-right { content: "Page " counter(page) " / 19"; }
+    @bottom-left { content: "ED-DECKLINK v1.1.0 · User manual"; }
+    @bottom-right { content: "Page " counter(page) " / 20"; }
   }
 </style>
 </head>
@@ -20,7 +20,7 @@
   <img class="logo" src="img/logo.png" alt="ED-DECKLINK">
   <div class="subtitle">Elite Dangerous plugin for button decks</div>
   <div class="doctype">USER MANUAL</div>
-  <div class="version">v1.0.1</div>
+  <div class="version">v1.1.0</div>
   <div class="edition">First universal release</div>
   <div class="author">by <strong>CMDR Conan Meriadec</strong></div>
   <div class="date">December 2026</div>
@@ -65,7 +65,8 @@
   <div class="entry sub"><span>A.6 OPTIONS page – Insight hub shortcuts</span><span>17</span></div>
   <div class="entry sub"><span>A.7 Elite InRhino (mining SRV)</span><span>18</span></div>
   <div class="entry sub"><span>A.8 Elite Beeper (BEEPER settings)</span><span>18</span></div>
-  <div class="entry ch"><span>Appendix B. Icon style guide</span><span>19</span></div>
+  <div class="entry sub"><span>A.9 Elite InNomad (Nomad)</span><span>19</span></div>
+  <div class="entry ch"><span>Appendix B. Icon style guide</span><span>20</span></div>
 </section>
 
 <main class="main">
@@ -359,6 +360,7 @@
   <colgroup><col style="width:136pt"><col></colgroup>
   <thead><tr><th>Scene</th><th>Shown when</th></tr></thead>
   <tbody>
+    <tr><td>Elite InNomad</td><td>You are flying the Nomad</td></tr>
     <tr><td>Elite InRhino</td><td>You are in a Rhino SRV</td></tr>
     <tr><td>Elite InSRV</td><td>You are in an SRV</td></tr>
     <tr><td>Elite OnFoot</td><td>You are on foot</td></tr>
@@ -418,11 +420,12 @@
 <!-- ===================== 9 ===================== -->
 <h1>9. Known limits</h1>
 <ul>
-  <li>Version 1.0.2: full scenes are only supplied for the Streonor S15; other decks get basic scenes.</li>
+  <li>Version 1.1.0: full scenes are only supplied for the Streonor S15; other decks get basic scenes.</li>
   <li>The plugin only sends keyboard keys.</li>
   <li>The game does not publish: suit energy, exact authority level, the tool’s legal mode, camera state. The buttons concerned follow your presses or the journal events.</li>
   <li>The HOME key of the S15 full scenes goes to one of the author’s scenes (Conan Deck v1, page 4): in StreamDock, point its Scene Shift to your own home scene.</li>
   <li>The on-foot OPTIONS page shortcuts assume the standard Insight hub menu.</li>
+  <li>Game restarted while you are in the Nomad: its launch is not in the game session, so the plugin does not recognise it and shows the <em>Elite InSRV</em> scene (SRV keys) until the next Nomad launch.</li>
   <li>Ship notoriety is not shown in this version: its mechanics were just changed in the game and still need testing.</li>
 </ul>
 
@@ -431,7 +434,8 @@
 <p>ED-DECKLINK is developed and laid out by CMDR Conan Meriadec (MIT licence). Part of the code comes from streamdeck-elite by mhwlng (MIT licence, notice kept in the LICENSE file); it uses BarRaider’s Stream Deck Tools library and other open-source components listed in THIRD-PARTY-NOTICES.txt. BEEPER inspired by Frank’s BeepBeep (CMDR Frank Likes Pie) and elite-beepbeep (CMDR-WDX). The bundled sounds are royalty-free. Elite Dangerous is a trademark of Frontier Developments plc; this project is independent and is not affiliated with or endorsed by Frontier, HotSpot, Streonor, Elgato or Ulanzi. Provided without warranty.</p>
 <p><strong>Special thanks</strong> to <strong>CMDR McDust</strong>, ED-DECKLINK tester, for the trials and feedback.</p>
 <p><strong>History</strong>: 1.0 — first universal release (StreamDock all keyboards, Elgato, Ulanzi through Taurilanzi or OpenDeck, game key check). It follows the versions made for the Streonor S15 only.<br>
-1.0.1 — third-party licence notices completed, 3 sounds removed from the BEEPER; compatibility updated.</p>
+1.0.1 — third-party licence notices completed, 3 sounds removed from the BEEPER; compatibility updated.<br>
+1.1.0 — Nomad recognised: ship keys and automatic <em>Elite InNomad</em> scene; new <em>Sequence Button</em>.</p>
 
 <!-- ===================== Appendix A ===================== -->
 <h1>Appendix A. Streonor S15 scenes</h1>
@@ -575,6 +579,23 @@
   <li><strong>RETOUR</strong>: goes back to the Elite scene matching your situation (Main, or Main Combat in combat mode).</li>
 </ul>
 <p>All settings are saved and kept across restarts.</p>
+
+<h2 class="pb">A.9 Elite InNomad (Nomad)</h2>
+<p>Scene shown when you fly the Nomad, recognised at launch through the game journal. The Nomad receives the ship keys.</p>
+<table class="grid">
+  <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
+  <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
+  <tbody>
+    <tr><td>Row 1</td><td>HOME</td><td>GALAXY</td><td>SYSTEM</td><td>Info: altitude</td><td>BEEPER</td></tr>
+    <tr><td>Row 2</td><td>NIGHT VISION</td><td>LIGHTS</td><td>SHIP</td><td>DOCK</td><td>DISEMBARK</td></tr>
+    <tr><td>Row 3</td><td>MODE</td><td>GROUP</td><td>LANDING GEAR</td><td>CAMERA</td><td>Info: alerts</td></tr>
+  </tbody>
+</table>
+<p>Info screen: fuel · heading · shield (NOMAD FUEL, NOMAD HEADING, NOMAD SHIELD).</p>
+<ul>
+  <li><strong>SHIP</strong>: recall / dismiss ship. <strong>DOCK</strong>: request docking with the ship. <strong>DISEMBARK</strong>: disembark. These three keys are <em>Sequence Button</em> keys: they go through the bottom panel with the ship keys; the sequence is set in the property inspector.</li>
+  <li><strong>NOMAD FUEL</strong>: the game does not give the Nomad tank capacity; the percentage is based on the highest level seen since launch.</li>
+</ul>
 
 <!-- ===================== Appendix B ===================== -->
 <h1>Appendix B. Icon style guide</h1>

@@ -186,6 +186,8 @@
     <Compile Include="Buttons\FireGroupCycle.cs" />
     <Compile Include="Buttons\SupercruiseAssist.cs" />
     <Compile Include="Buttons\DockingRequest.cs" />
+    <Compile Include="Buttons\KeySequence.cs" />
+    <Compile Include="Buttons\SequenceButton.cs" />
     <Compile Include="Buttons\BeeperButton.cs" />
     <Compile Include="Buttons\BeeperSound.cs" />
     <Compile Include="Buttons\BeeperVolume.cs" />
@@ -359,6 +361,9 @@
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="PropertyInspector\Elite\DockingRequest.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="PropertyInspector\Elite\SequenceButton.html">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Include="PropertyInspector\Elite\Beeper.html">

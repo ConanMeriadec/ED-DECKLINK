@@ -682,7 +682,7 @@ namespace Elite.Buttons
 
                     if (!isPrimary)
                     {
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusCommsPanel_Buggy);
                         else if (EliteData.StatusData.OnFoot)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.OnFoot].FocusCommsPanel_Humanoid);
@@ -700,7 +700,7 @@ namespace Elite.Buttons
 
                     if (!isPrimary)
                     {
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusLeftPanel_Buggy);
                         else
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].FocusLeftPanel);
@@ -716,7 +716,7 @@ namespace Elite.Buttons
 
                     if (!isPrimary)
                     {
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusRadarPanel_Buggy);
                         else
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].FocusRadarPanel);
@@ -732,7 +732,7 @@ namespace Elite.Buttons
 
                     if (!isPrimary)
                     {
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].FocusRightPanel_Buggy);
                         else
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Ship].FocusRightPanel);
@@ -748,7 +748,7 @@ namespace Elite.Buttons
 
                     if (!isPrimary)
                     {
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].GalaxyMapOpen_Buggy);
                         else if (EliteData.StatusData.OnFoot)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.OnFoot].GalaxyMapOpen_Humanoid);
@@ -766,7 +766,7 @@ namespace Elite.Buttons
 
                     if (!isPrimary)
                     {
-                        if (EliteData.StatusData.InSRV)
+                        if (EliteData.UseSrvBindings)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].SystemMapOpen_Buggy);
                         else if (EliteData.StatusData.OnFoot)
                             StreamDeckCommon.SendKeypress(Program.Binding[BindingType.OnFoot].SystemMapOpen_Humanoid);
@@ -919,7 +919,7 @@ namespace Elite.Buttons
                     break;
 
                 case "ExternalCamera": // caméra extérieure : lit le binding du joueur selon le véhicule (SRV, à pied, vaisseau)
-                    if (EliteData.StatusData.InSRV)
+                    if (EliteData.UseSrvBindings)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.Srv].PhotoCameraToggle_Buggy);
                     else if (EliteData.StatusData.OnFoot)
                         StreamDeckCommon.SendKeypress(Program.Binding[BindingType.OnFoot].PhotoCameraToggle_Humanoid);
