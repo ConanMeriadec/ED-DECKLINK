@@ -1,0 +1,450 @@
+[
+ {
+  "cmd": "LandingGearToggle",
+  "cat": 1,
+  "fr": "Train d'atterrissage",
+  "en": "Landing gear",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "DeployHardpointToggle",
+  "cat": 1,
+  "fr": "Points d'emport (armes)",
+  "en": "Hardpoints",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "ToggleCargoScoop",
+  "cat": 1,
+  "fr": "Écope de cargaison",
+  "en": "Cargo scoop",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "ShipSpotLightToggle",
+  "cat": 1,
+  "fr": "Phares",
+  "en": "Ship lights",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "NightVisionToggle",
+  "cat": 1,
+  "fr": "Vision nocturne",
+  "en": "Night vision",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "PlayerHUDModeToggle",
+  "cat": 1,
+  "fr": "Mode du HUD (combat / analyse)",
+  "en": "HUD mode (combat / analysis)",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "GalaxyMapOpen",
+  "cat": 1,
+  "fr": "Carte de la galaxie",
+  "en": "Galaxy map",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "SystemMapOpen",
+  "cat": 1,
+  "fr": "Carte du système",
+  "en": "System map",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "CycleFireGroupNext",
+  "cat": 1,
+  "fr": "Groupe de tir suivant",
+  "en": "Next fire group",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "TargetNextRouteSystem",
+  "cat": 1,
+  "fr": "Cibler le système suivant de la route",
+  "en": "Target next system in route",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "UIFocus",
+  "cat": 1,
+  "fr": "Focus de l'interface (UI Focus)",
+  "en": "UI focus",
+  "where": "ship",
+  "required": true
+ },
+ {
+  "cmd": "UI_Left",
+  "cat": 0,
+  "fr": "Interface : gauche",
+  "en": "UI left",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "UI_Right",
+  "cat": 0,
+  "fr": "Interface : droite",
+  "en": "UI right",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "UI_Up",
+  "cat": 0,
+  "fr": "Interface : haut",
+  "en": "UI up",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "UI_Down",
+  "cat": 0,
+  "fr": "Interface : bas",
+  "en": "UI down",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "UI_Select",
+  "cat": 0,
+  "fr": "Interface : valider",
+  "en": "UI select",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "UI_Back",
+  "cat": 0,
+  "fr": "Interface : retour",
+  "en": "UI back",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "CycleNextPanel",
+  "cat": 0,
+  "fr": "Onglet suivant",
+  "en": "Next panel tab",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "CyclePreviousPanel",
+  "cat": 0,
+  "fr": "Onglet précédent",
+  "en": "Previous panel tab",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "PhotoCameraToggle",
+  "cat": 0,
+  "fr": "Caméra extérieure (vaisseau)",
+  "en": "External camera (ship)",
+  "where": "general",
+  "required": true
+ },
+ {
+  "cmd": "GalaxyMapOpen_Buggy",
+  "cat": 2,
+  "fr": "Carte de la galaxie (SRV)",
+  "en": "Galaxy map (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "SystemMapOpen_Buggy",
+  "cat": 2,
+  "fr": "Carte du système (SRV)",
+  "en": "System map (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "ToggleCargoScoop_Buggy",
+  "cat": 2,
+  "fr": "Écope de cargaison (SRV)",
+  "en": "Cargo scoop (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "HeadlightsBuggyButton",
+  "cat": 2,
+  "fr": "Phares (SRV)",
+  "en": "Headlights (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "ToggleBuggyTurretButton",
+  "cat": 2,
+  "fr": "Mode tourelle (SRV)",
+  "en": "Turret mode (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "ToggleDriveAssist",
+  "cat": 2,
+  "fr": "Assistance de conduite (SRV)",
+  "en": "Drive assist (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "AutoBreakBuggyButton",
+  "cat": 2,
+  "fr": "Frein à main (SRV)",
+  "en": "Handbrake (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "RecallDismissShip",
+  "cat": 2,
+  "fr": "Rappeler / renvoyer le vaisseau",
+  "en": "Recall / dismiss ship",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "PhotoCameraToggle_Buggy",
+  "cat": 2,
+  "fr": "Caméra extérieure (SRV)",
+  "en": "External camera (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "BuggyCycleFireGroupNext",
+  "cat": 2,
+  "fr": "Groupe de tir suivant (SRV)",
+  "en": "Next fire group (SRV)",
+  "where": "srv",
+  "required": true
+ },
+ {
+  "cmd": "GalaxyMapOpen_Humanoid",
+  "cat": 3,
+  "fr": "Carte de la galaxie (à pied)",
+  "en": "Galaxy map (on foot)",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "SystemMapOpen_Humanoid",
+  "cat": 3,
+  "fr": "Carte du système (à pied)",
+  "en": "System map (on foot)",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidToggleFlashlightButton",
+  "cat": 3,
+  "fr": "Lampe torche",
+  "en": "Flashlight",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidToggleNightVisionButton",
+  "cat": 3,
+  "fr": "Vision nocturne (à pied)",
+  "en": "Night vision (on foot)",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "PhotoCameraToggle_Humanoid",
+  "cat": 3,
+  "fr": "Caméra extérieure (à pied)",
+  "en": "External camera (on foot)",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidHealthPack",
+  "cat": 3,
+  "fr": "Medkit",
+  "en": "Medkit",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidToggleShieldsButton",
+  "cat": 3,
+  "fr": "Bouclier personnel",
+  "en": "Personal shield",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidBattery",
+  "cat": 3,
+  "fr": "Cellule d'énergie",
+  "en": "Energy cell",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidHideWeaponButton",
+  "cat": 3,
+  "fr": "Ranger l'arme",
+  "en": "Holster weapon",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidToggleToolModeButton",
+  "cat": 3,
+  "fr": "Mode de l'outil",
+  "en": "Tool mode",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidClearAuthorityLevel",
+  "cat": 3,
+  "fr": "Effacer le niveau d'alerte",
+  "en": "Clear authority level",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidOpenAccessPanelButton",
+  "cat": 3,
+  "fr": "Panneau d'accès (Insight)",
+  "en": "Access panel (Insight)",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidSelectFragGrenade",
+  "cat": 3,
+  "fr": "Grenade à fragmentation",
+  "en": "Frag grenade",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidSelectEMPGrenade",
+  "cat": 3,
+  "fr": "Grenade IEM",
+  "en": "EMP grenade",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidSelectShieldGrenade",
+  "cat": 3,
+  "fr": "Grenade bouclier",
+  "en": "Shield grenade",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot1",
+  "cat": 3,
+  "fr": "Émote 1",
+  "en": "Emote 1",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot2",
+  "cat": 3,
+  "fr": "Émote 2",
+  "en": "Emote 2",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot3",
+  "cat": 3,
+  "fr": "Émote 3",
+  "en": "Emote 3",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot4",
+  "cat": 3,
+  "fr": "Émote 4",
+  "en": "Emote 4",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot5",
+  "cat": 3,
+  "fr": "Émote 5",
+  "en": "Emote 5",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot6",
+  "cat": 3,
+  "fr": "Émote 6",
+  "en": "Emote 6",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot7",
+  "cat": 3,
+  "fr": "Émote 7",
+  "en": "Emote 7",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "HumanoidEmoteSlot8",
+  "cat": 3,
+  "fr": "Émote 8",
+  "en": "Emote 8",
+  "where": "onfoot",
+  "required": true
+ },
+ {
+  "cmd": "FireChaffLauncher",
+  "cat": 1,
+  "fr": "Paillettes (compteur CHAFF)",
+  "en": "Chaff (CHAFF counter)",
+  "where": "counters",
+  "required": false
+ },
+ {
+  "cmd": "DeployHeatSink",
+  "cat": 1,
+  "fr": "Dissipateur thermique (compteur HEAT SINK)",
+  "en": "Heat sink (HEAT SINK counter)",
+  "where": "counters",
+  "required": false
+ },
+ {
+  "cmd": "UseShieldCell",
+  "cat": 1,
+  "fr": "Cellule de bouclier (compteur SHIELD CELL)",
+  "en": "Shield cell (SHIELD CELL counter)",
+  "where": "counters",
+  "required": false
+ }
+]
