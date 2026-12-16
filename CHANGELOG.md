@@ -12,6 +12,7 @@
 - Source des scènes du paquet désormais versionnée dans scenes/ (full et base).
 - Manuels FR / EN (source HTML) mis en accord : annexes InSRV et InRhino, § 5.9, limites connues (OBS ne figure plus en InSRV).
 - Touche DISCORD des scènes S15 remplacée par une touche HOME (icône maison et titre HOME, retour à la scène du propriétaire) ; touche RETOUR du Beeper avec l'icône de retour des pages OnFoot ; manuels en version 1.1.0.
+- SHIP et DOCK du Nomad passent en cyan après l'appui (vaisseau renvoyé / appontage demandé), retour à l'orange géré par le jeu ; Sequence Button : état facultatif ; icône DISEMBARK.
 
 ## ED-DECKLINK v1.0.1 (2026-12-15)
 - Mentions et textes des licences tierces complétés (LICENSE, THIRD-PARTY-NOTICES, licenses/).

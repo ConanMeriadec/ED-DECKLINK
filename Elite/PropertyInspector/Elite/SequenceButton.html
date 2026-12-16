@@ -20,12 +20,38 @@
             <textarea class="sdpi-item-value sdProperty" id="sequence" rows="5" oninput="setSettings()"></textarea>
         </div>
 
+        <div class="sdpi-item" id="dvState">
+            <div class="sdpi-item-label">État affiché</div>
+            <select class="sdpi-item-value select sdProperty" id="state" oninput="setSettings()">
+                <option value="none">Aucun</option>
+                <option value="shipDismiss">Vaisseau renvoyé</option>
+                <option value="dockRequest">Appontage demandé</option>
+            </select>
+        </div>
+        <div class="sdpi-item" id="dvPrimaryImage">
+            <div class="sdpi-item-label" onclick="clearFileName('primaryImage');">Normal Image</div>
+            <div class="sdpi-item-group file" id="filepickergroup1">
+                <input class="sdpi-item-value sdProperty sdFile" type="file" id="primaryImage" accept=".jpg, .jpeg, .png, .ico, .gif, .bmp, .tiff" oninput="setSettings()">
+                <label class="sdpi-file-info " for="primaryImage" id="primaryImageFilename">No file...</label>
+                <label class="sdpi-file-label" for="primaryImage">Choose file...</label>
+            </div>
+        </div>
+        <div class="sdpi-item" id="dvSecondaryImage">
+            <div class="sdpi-item-label" onclick="clearFileName('secondaryImage');">Done Image</div>
+            <div class="sdpi-item-group file" id="filepickergroup2">
+                <input class="sdpi-item-value sdProperty sdFile" type="file" id="secondaryImage" accept=".jpg, .jpeg, .png, .ico, .gif, .bmp, .tiff" oninput="setSettings()">
+                <label class="sdpi-file-info " for="secondaryImage" id="secondaryImageFilename">No file...</label>
+                <label class="sdpi-file-label" for="secondaryImage">Choose file...</label>
+            </div>
+        </div>
+
         <details class="message info">
             <summary>Format</summary>
             <p>Elite commands (ship keys) separated by ";" and "wait N" (milliseconds).<br />
                A number after a command repeats it (e.g. UI_Down 3). "A+B" holds A while pressing B.<br />
                Example: UIFocus+UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UIFocus<br />
-               Runs when the key is released, in any situation. Every command needs a keyboard key in the Elite controls.</p>
+               Runs when the key is released, in any situation. Every command needs a keyboard key in the Elite controls.<br />
+               État affiché: Normal Image (orange) until the sequence has run, then Done Image (cyan). The game resets it (LaunchVessel, DockSRV, SRVDestroyed, Died, LoadGame).</p>
         </details>
 
     </div>

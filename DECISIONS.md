@@ -15,4 +15,5 @@ Décisions validées par l'utilisateur uniquement.
 | 2026-12-12 | Release nommée « ED-DECKLINK v1.0 » (sans « Alpha »). |
 | 2026-12-15 | Licences : option A (conformité sans réécriture), mhwlng crédité dans LICENSE et THIRD-PARTY-NOTICES ; 57 images héritées inutilisées retirées ; 3 extraits sonores protégés retirés du Beeper, les 13 autres sons déclarés libres de droits. |
 | 2026-12-16 | Pack d'icônes pour la galerie (id com.conandecklink.elite.icons) ; icônes propriété de CMDR Conan Meriadec, license.txt « Tous droits réservés ». |
+| 2026-12-16 | Scène Elite InNomad (Nomad = lander01, touches vaisseau), Sequence Button, version 1.1.0. |
 | — | Crédit auteur : « CMDR Conan Meriadec » (manuels, manifests). |

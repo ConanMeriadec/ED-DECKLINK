@@ -29,6 +29,11 @@ namespace Elite
         // Nomad (lander01) : détecté par le journal (LaunchVessel). Status.json le signale comme un SRV (bit InSRV),
         // mais le jeu attend les touches du vaisseau
         public static volatile bool NomadLaunched;
+        // Touches SHIP / DOCK du Nomad (Sequence Button à état) : le jeu ne journalise ni le renvoi / rappel du vaisseau,
+        // ni l'acceptation de l'appontage. L'état suit l'appui et revient à false sur LaunchVessel, DockSRV, SRVDestroyed, Died, LoadGame.
+        public static volatile bool NomadShipDismissed;
+        public static volatile bool NomadDockRequested;
+        public static void ResetNomadKeys() { NomadShipDismissed = false; NomadDockRequested = false; }
         public static double NomadFuelMax;                    // plus forte valeur de carburant vue depuis le LaunchVessel (capacité inconnue)
         // Touches SRV (_Buggy) seulement dans un vrai SRV ; le Nomad reçoit les touches du vaisseau
         public static bool UseSrvBindings { get { return StatusData.InSRV && !StatusData.InNomad; } }
@@ -670,6 +675,7 @@ namespace Elite
                     break;
 
                 case "LaunchVessel":
+                    EliteData.ResetNomadKeys();
                     // Nomad (VesselType "lander01") : SRV pour Status.json, mais piloté avec les touches du vaisseau
                     var vesselType = ((JournalEventArgs) e).OriginalEvent.Value<string>("VesselType") ?? "";
                     if (vesselType.StartsWith("lander", StringComparison.OrdinalIgnoreCase))
@@ -706,6 +712,7 @@ namespace Elite
 
                 case "DockSRV":
                 case "SRVDestroyed":
+                    EliteData.ResetNomadKeys();
                     EliteData.RhinoLaunched = false;
                     EliteData.NomadLaunched = false;
                     StatusData.InNomad = false;
@@ -930,6 +937,7 @@ namespace Elite
                         // Nouvelle session de jeu : un Nomad lancé avant n'est plus connu (pas de LaunchVessel rejoué)
                         EliteData.NomadLaunched = false;
                         StatusData.InNomad = false;
+                        EliteData.ResetNomadKeys();
                     }
 
                     // Commandant actif (plusieurs comptes peuvent jouer sur le même PC)
@@ -971,6 +979,7 @@ namespace Elite
 
                 case "Died":
                     EliteData.UnconfirmedCrime = false;
+                    EliteData.ResetNomadKeys();
 
                     //var diedInfo = (DiedEvent.DiedEventArgs)e;
 

@@ -84,7 +84,8 @@
    "Controller": "Keypad",
    "Name": "Sequence Button",
    "Settings": {
-    "sequence": "UIFocus+UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UIFocus"
+    "sequence": "UIFocus+UI_Down; wait 120; UI_Left; wait 120; UI_Up; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UIFocus",
+    "state": "none"
    },
    "SoftwareSettings": {},
    "State": 0,
@@ -94,7 +95,7 @@
      "FontSize": 12,
      "FontStyle": "",
      "FontUnderline": false,
-     "Image": "NOMADDISEMBARK0A1B2C3D4E5F6.png",
+     "Image": "NOMADDISEMBARKV2B2C3D4E5F6G.png",
      "ShowTitle": true,
      "Title": "DISEMBARK",
      "TitleAlignment": "bottom",
@@ -177,7 +178,10 @@
    "Controller": "Keypad",
    "Name": "Sequence Button",
    "Settings": {
-    "sequence": "UIFocus+UI_Down; wait 120; UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UI_Left; wait 120; UI_Up; wait 120; UIFocus"
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Recall_Ship_OFF_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Recall_Ship_ON_sans_texte.png",
+    "sequence": "UIFocus+UI_Down; wait 120; UI_Left; wait 120; UI_Up; wait 120; UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UI_Left; wait 120; UI_Up; wait 120; UIFocus",
+    "state": "shipDismiss"
    },
    "SoftwareSettings": {},
    "State": 0,
@@ -299,7 +303,10 @@
    "Controller": "Keypad",
    "Name": "Sequence Button",
    "Settings": {
-    "sequence": "UIFocus+UI_Down; wait 120; UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UI_Up; wait 120; UIFocus"
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Retour_Elite_OFF_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Retour_Elite_ON_sans_texte.png",
+    "sequence": "UIFocus+UI_Down; wait 120; UI_Left; wait 120; UI_Up; wait 120; UI_Down; wait 120; UI_Down; wait 120; UI_Right; wait 120; UI_Select; wait 120; UI_Left; wait 120; UI_Up; wait 120; UIFocus",
+    "state": "dockRequest"
    },
    "SoftwareSettings": {},
    "State": 0,
