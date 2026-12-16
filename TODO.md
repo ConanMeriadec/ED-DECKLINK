@@ -9,3 +9,4 @@
 - [ ] Tester le plugin sous Elgato Stream Deck.
 - [ ] Tester OpenDeck avec l'Ulanzi D200.
 - [ ] Ulanzi D200H / D200X : étudier la compatibilité.
+- [ ] Beeper : ne rien afficher ni biper quand un ailier n'est pas dans la même instance.
