@@ -28,7 +28,7 @@ namespace Elite
         public static volatile bool RhinoLaunched;
         public static string SrvName = "";                   // SCARAB / SCORPION / RHINO (vide si inconnu)
         public static int SrvCargoCapacity;                   // tonnes (0 = inconnu)
-        // Point de largage du Rhino (position du vaisseau à la sortie du SRV)
+        // Point de largage (position du vaisseau à la sortie de tout SRV)
         public static bool DropValid;
         public static double DropLat, DropLon, DropRadius;
 
@@ -665,13 +665,11 @@ namespace Elite
                     else if (srvLower.Contains("testbuggy")) { EliteData.SrvName = "SCARAB"; EliteData.SrvCargoCapacity = 2; }
                     else if (srvLower.Contains("combat_multicrew")) { EliteData.SrvName = "SCORPION"; EliteData.SrvCargoCapacity = 4; }
                     else { EliteData.SrvName = ""; EliteData.SrvCargoCapacity = 0; }
-                    if (EliteData.RhinoLaunched)
-                    {
-                        EliteData.DropValid = StatusData.HasLatLong;
-                        EliteData.DropLat = StatusData.Latitude;
-                        EliteData.DropLon = StatusData.Longitude;
-                        EliteData.DropRadius = StatusData.PlanetRadius;
-                    }
+                    // Point de largage enregistré pour tout SRV (touche DROP utilisable dans n'importe quel SRV)
+                    EliteData.DropValid = StatusData.HasLatLong;
+                    EliteData.DropLat = StatusData.Latitude;
+                    EliteData.DropLon = StatusData.Longitude;
+                    EliteData.DropRadius = StatusData.PlanetRadius;
 
                     if (EliteData.RhinoLaunched) { EliteData.RhinoBurst = 0; EliteData.RhinoPrevBurst = 0; EliteData.RhinoBurstSum = 0; EliteData.RhinoBurstCount = 0; EliteData.RhinoBurstSerial = 0; EliteData.RhinoFullSerial = -1; EliteData.RhinoLastRefinedUtc = DateTime.MinValue; }
                     break;

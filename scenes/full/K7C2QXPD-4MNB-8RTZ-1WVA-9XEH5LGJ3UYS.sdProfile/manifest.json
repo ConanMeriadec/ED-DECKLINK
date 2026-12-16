@@ -1,0 +1,457 @@
+{
+ "Actions": {
+  "0,0": {
+   "ActionID": "29326ml64lg2tjf8cz2ka7edcmpb3u2m",
+   "Controller": "Keypad",
+   "Name": "Beeper",
+   "Settings": {
+    "mode": "open",
+    "useGameFriends": true
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "BEEPER",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beeper"
+  },
+  "0,1": {
+   "ActionID": "520522gqt5ztf12nob205r6hqbnp43s1",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "LandingGearToggle",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Landing_Gear_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Landing_Gear_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 10,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "LANDING\nGEAR",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "0,2": {
+   "ActionID": "d20gqwoc903tjqq2a3an0z4c3w1ub5v2",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "ToggleCargoScoop",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Cargo_Scoop_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Cargo_Scoop_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "CARGO",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "1,0": {
+   "ActionID": "vl09icx0mu4bijjtjw62v9z4l1gq3i4e",
+   "Controller": "Keypad",
+   "Name": "Docking Request",
+   "Settings": {
+    "sequence": "UIFocus+UI_Left; wait 120; CycleNextPanel; wait 120; CycleNextPanel; wait 120; UI_Left; wait 120; UI_Right; wait 120; UI_Select; wait 120; CyclePreviousPanel; wait 120; CyclePreviousPanel; wait 120; UIFocus"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "DOCKING",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.dockreq"
+  },
+  "1,1": {
+   "ActionID": "451k8f31lbqpj0j4gy6nn378wcqtodj5",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "SystemMap",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\System_Map_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\System_Map_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "SYSTEM",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "1,2": {
+   "ActionID": "wu6go0p70uctx28y1q2ztw41rqy2dp6g",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "PlayerHUDModeToggle",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Mode_Analysis_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Mode_Combat_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "MODE",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "2,0": {
+   "ActionID": "lqsaj08xui6d39zzzzg4zdmen2khvdga",
+   "Controller": "Keypad",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "alerts"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  },
+  "2,1": {
+   "ActionID": "rin2278qx8736h242qkwzt0i400b8yr5",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "ShipSpotLightToggle",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Lights_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Lights_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "LIGHTS",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "2,2": {
+   "ActionID": "u4lfbc930wac932544n60n0y03fy7og7",
+   "Controller": "Keypad",
+   "Name": "Scene Shift",
+   "Settings": {
+    "DeviceUUID": "",
+    "PageIndex": 4,
+    "ProfileUUID": "QN0ADN4S-WH3X-UO5V-TR03-XGA4I592JC56"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "3WOJH5U8V2436Z19DT0WJ6C0W78.png",
+     "ShowTitle": true,
+     "Title": "",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.profile.rotate"
+  },
+  "3,0": {
+   "ActionID": "i00wy2116j46228jenott03cv0dj4947",
+   "Controller": "Keypad",
+   "Name": "Route Button",
+   "Settings": {
+    "clickSound": "",
+    "errorSound": "",
+    "primaryColor": "#fcfcfc",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Route_ON_sans_texte.png",
+    "tertiaryColor": "#ffffff",
+    "tertiaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Route_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "ROUTE",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.route"
+  },
+  "3,1": {
+   "ActionID": "yg57eg93m2sw3kjsdvu7psgu4sdz0131",
+   "Controller": "Keypad",
+   "Name": "Fire Group Cycle",
+   "Settings": {
+    "direction": "next"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "GROUP",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.firegroupcycle"
+  },
+  "3,2": {
+   "ActionID": "bm3355152o3iv981v3891ks7x956g292",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "NightVisionToggle",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Night_Vision_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Night_Vision_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 10,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "NIGHT\nVISION",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "4,0": {
+   "ActionID": "ss328191t4tg9j525ck0c4u39y4yoz4a",
+   "Controller": "Keypad",
+   "Name": "Supercruise Assist",
+   "Settings": {
+    "sequence": "UIFocus+UI_Left; wait 120; UI_Select; wait 120; UI_Right; wait 120; UI_Select; wait 120; UIFocus"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "SC ASSIST",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.scassist"
+  },
+  "4,1": {
+   "ActionID": "b1hf8b84411r78i3nhp0n8st4mn37o39",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "GalaxyMap",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Galaxy_Map_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Galaxy_Map_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "GALAXY",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "4,2": {
+   "ActionID": "airs88o49y29y7b41ly463174kew16ls",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "DeployHardpointToggle",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Hardpoints_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Hardpoints_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "HARDPOINTS",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "5,0": {
+   "ActionID": "ujzde8gxd6ncf10epf91dhodzdoc9is0",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "chaff"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  },
+  "5,1": {
+   "ActionID": "j8ht9lgmxg9edn581u33xtplpft75v2s",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "heatsink"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  },
+  "5,2": {
+   "ActionID": "eh60kvj50ce9uvw53efr4edt2sywb3wk",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "shieldcell"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  }
+ },
+ "DeviceModel": "@@DEVICEMODEL@@",
+ "DeviceSerialNumber": "@@SERIAL@@",
+ "DeviceUUID": "@@DEVICEUUID@@",
+ "InstalledByPluginUUID": "com.conandecklink.elite.sdPlugin",
+ "Name": "Elite Main Combat",
+ "Pages": {
+  "Current": "K7C2QXPD-4MNB-8RTZ-1WVA-9XEH5LGJ3UYS.sdProfile",
+  "Pages": [
+   "K7C2QXPD-4MNB-8RTZ-1WVA-9XEH5LGJ3UYS.sdProfile"
+  ]
+ },
+ "PreconfiguredName": "Elite Main Combat",
+ "Version": "1.0"
+}

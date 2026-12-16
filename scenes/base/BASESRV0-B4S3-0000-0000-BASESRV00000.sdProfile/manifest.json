@@ -1,0 +1,57 @@
+{
+ "Actions": {
+  "0,0": {
+   "ActionID": "6l6gt6mjxk87au5bhxtpdpff5e8ii49k",
+   "Controller": "Keypad",
+   "Name": "Auto Scene (Elite)",
+   "Settings": {},
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "EDDLAUTOSCENE0A1B2C3D4E5F6G.png",
+     "ShowTitle": false,
+     "Title": "",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.autoscene"
+  },
+  "1,0": {
+   "ActionID": "q71n8mtzx272hpoevb9ooaedoecve6pr",
+   "Controller": "Keypad",
+   "Name": "Beeper",
+   "Settings": {
+    "mode": "open"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beeper"
+  }
+ },
+ "DeviceModel": "@@DEVICEMODEL@@",
+ "DeviceSerialNumber": "@@SERIAL@@",
+ "DeviceUUID": "@@DEVICEUUID@@",
+ "InstalledByPluginUUID": "com.conandecklink.elite.sdPlugin",
+ "Name": "Elite InSRV",
+ "Pages": {
+  "Current": "BASESRV0-B4S3-0000-0000-BASESRV00000.sdProfile",
+  "Pages": [
+   "BASESRV0-B4S3-0000-0000-BASESRV00000.sdProfile"
+  ]
+ },
+ "PreconfiguredName": "Elite InSRV",
+ "Version": "1.0"
+}

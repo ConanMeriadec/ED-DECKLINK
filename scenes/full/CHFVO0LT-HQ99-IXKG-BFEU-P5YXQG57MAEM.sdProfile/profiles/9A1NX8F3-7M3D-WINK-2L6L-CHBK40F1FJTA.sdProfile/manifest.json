@@ -1,0 +1,2147 @@
+{
+ "Actions": {
+  "0,0": {
+   "ActionID": "plj3lcuyx1h0jqygxw77t2frzs2h24l7",
+   "Actions": [
+    {
+     "ActionID": "gxjozfbihd86n9lqxjlk7bwp25nwy3nu",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "bgaezwdoy0yobqbq1pownu1rt5nk4rit",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "sfva5pku2ndnxc2l1itbhjaitj6wgk3z",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Right"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "f0vzvcpmaci6o1gbduehh5i71alo8j86",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "h7w5ewnoerlaqrecm6d09xrauc38s9v0",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "rz1u80yjyy0jap6qypmhfcdz9u29u3a4",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "46v8ypywez7rue8oqq4w74oje7x7n7kx",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "FWX1W89JVOQ4CT939RX77RIQA94.png",
+     "ShowTitle": true,
+     "Title": "GALNET",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "0,1": {
+   "ActionID": "crlqei72v49cokmjwbqklvddk0i9hif1",
+   "Actions": [
+    {
+     "ActionID": "nwg8o7rzmp70vitdyftfoj32lpajyp2f",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "wxnwaci1dm89vlrgkt4pvo56ue0x7xev",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "ehkzt61jlmi90wyhsdn907aohdb29pf3",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "lh4zorizdmypwimy090bckt5wn7zv430",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "1w0n25d4rvn5cuoryd1xxhywldqyobm4",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "COMMSHUB0A1B2C3D4E5F6G7H8I9.png",
+     "ShowTitle": true,
+     "Title": "COMMS",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "0,2": {
+   "ActionID": "bnuub5zvld0cfv5zq3abuud0vkfbjnj7",
+   "Actions": [
+    {
+     "ActionID": "ibbzjsxl7kgtuylwuoxi9xqpdcgzdn51",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "5ktfjoki2zfc24mnxac61jsed60ve2al",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "kysa2wm4f8u7318jzfdvt0x4itv7bmo2",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Right"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "fjx90x7p2zqholm9hoqgm7q5o93o8h6f",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "0e2i696h6g3z8km4fixdzpdxcan3thi1",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "fmhwkxvaqhpx67w5cwgw9uhcpqwm2b2h",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "b5heqlj9syjq8r2abvj564ccelz4k2zo",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "7exv7nticnkx3v3ywuav4vobp3cjjryr",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "e6qw7ic9gm1gxspjetvx6pw9zvdvu46x",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "ppwjina3z2ztkejttq9vemfltw3w1e5u",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "lrq8bkrpbndz2ms6gmpdidfeviamr8au",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "3XSK9ECA35FVQG515M8UAWFSQPF.png",
+     "ShowTitle": true,
+     "Title": "SQUADRON",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "1,0": {
+   "ActionID": "5r88hu3pk8c6qxmsz9nip86pgagd5nof",
+   "Actions": [
+    {
+     "ActionID": "f75fmi1sxc2yxcs01qwpyimxenvef2yz",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "705bg33104le2z5i6aomz8cs9vy3hfoe",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "ag5fn3dmv4d90i0djuvm7al8r7qfuyqt",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Right"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "9z60dttpy18qtmidn8x35jxvm39dua8e",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "0ucro2smn3z2nndl1hdie5la9k5osn8k",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "jn7g3gmfd0oq21jdick2sou9jtqu9njo",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "zcuyjso8fm3jl1vzhcwhn77es5wb5fm5",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "rt8fmi4rotcgawmjtdlvw24pvxlhte93",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "g9hkz3ccc6g0i0wexkxkfva4tjqggphj",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "JAIX57PX7VYQB9MAQDLT8RUQPQ2.png",
+     "ShowTitle": true,
+     "Title": "ENGINEER",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "1,1": {
+   "ActionID": "n1abdq5t8t81771y3wcw2ae7og0x6z9j",
+   "Actions": [
+    {
+     "ActionID": "ibpfolkgtq9bbgmqb37p2gwglcrh356r",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "hhhzi8ooj3zkby07czdxvzpv1uz9du7j",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "wp1axg7leu1m6boi0z3cccrr8cgqh7a1",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Right"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "pcshtwkhd6rf38j2h6is0srpf8s3oym9",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "x39t44tbpvom68yzawkpu9u5rsnsdbk9",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "ew2d7y2wg7oj0vwimr7g4ri0ga09h5zj",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "0rhy23swswz79yua5y2tl8tj1yofvupu",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "RPLXCKXAW727EHWPUYDSG526B78.png",
+     "ShowTitle": true,
+     "Title": "CODEX",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "1,2": {
+   "ActionID": "43b07luay5gcq8nkm7wg38n46bx7v03n",
+   "Actions": [
+    {
+     "ActionID": "j2gejrzqad9w275pkacd8bzlpkdga9mj",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "0m760l6tetd48ay13f2logqochvqdr91",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "7qsnf6akqpmkumyvpy8447ab1otnzekj",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Left"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "cbhgkwjbbcicecexm8eygpnnhccfs4gi",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "gnsuv1qbwqsdxu64sb0b17gw4d8nfsk1",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "a7msdaw5g5l5w6qksno5khf59guwgzzf",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "1bxntq186kyo3i8cwu7j29uk32qoiv3p",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "6mrtjjpu7wkpumqgkgmyjjtt1rmggrny",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "3caz1o6s3bjqzap10oolh31uqg0pzkq1",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "6XDI5OCBDAWTG7W8O0TINX4KIAP.png",
+     "ShowTitle": true,
+     "Title": "APEX",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "2,0": {
+   "ActionID": "7bn7xj8b7tfq7xkwo886vompzom75wbb",
+   "Controller": "Keypad",
+   "Name": "OnFoot Button",
+   "Settings": {
+    "holdMs": 700,
+    "kind": "backpack"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "BACKPACK",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.onfoot"
+  },
+  "2,1": {
+   "ActionID": "wtijpvh91kj3znhsax5ncdrtmht2hku2",
+   "Actions": [
+    {
+     "ActionID": "m0ldgwc0aat9atzgabml59r86jm0hjk7",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "6gbgek7531daujpwrkcrgewm2ybdozc2",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "dppocklua3t0q5epyo0tz5bpflkwylas",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Right"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "z9xhv8yvzeh1w9pym3swp1crbvjpifmr",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "8i923pkxwnzynt46no2iq2x8pz6nih6f",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "8rybjtayfloumge9x6tmetfosizswz3i",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "rlbxw0b3pzwglshroczck1mtjyc9tlo5",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "7q1wahscdphcunwf0zor7fw12v626dn1",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "6i5mc9ql8kp8qpdkww0fmtii54ppa62i",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "M05Z2V7FKXUXET6LHSV60K7S6N6.png",
+     "ShowTitle": true,
+     "Title": "POWERPLAY",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "2,2": {
+   "ActionID": "6xjvr8ftutlfjt4kdf8zcpwq30jdc5vn",
+   "Controller": "Keypad",
+   "Name": "Go to page",
+   "Settings": {
+    "PageIndex": 1
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "BT0M4623BWZU4XXD20UECI0CNCL.png",
+     "ShowTitle": true,
+     "Title": "RETOUR",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.page.goto"
+  },
+  "3,0": {
+   "ActionID": "lil7olmff5rlnimtmae70d7wvs5fa04i",
+   "Actions": [
+    {
+     "ActionID": "n5nqr1g2iqcvmlyfbdc9x35ezhfquof6",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "zl2kxpolcqwd9bdq64dgjuamt2g4uxqy",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "hx4yk2pja3mckoexi2gybe2vuo4hxjvo",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Right"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "dl29j2jr00pjbrsvkq5gu34hj6dn94sh",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "qmx1qppgys0kdsjb26v6i2a7slx1c0nr",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "NMFLSXWZ7JPC5XGX3FJUBWR7BGC.png",
+     "ShowTitle": true,
+     "Title": "CMDR",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "3,1": {
+   "ActionID": "zy60odx8vqe4i133mvmhzksme7b2mmqm",
+   "Actions": [
+    {
+     "ActionID": "lau00cfpj6kjwinmovea4c57veemdx0f",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "wk55iqtd3k1y6t8heqopm39p5dzzvyzf",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "ov1tat5bh400t3jv8nfwz3csvfrl208p",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Right"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "hncylyrvjxkowzt5u6mkz7aalgp3qwg9",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "6yiq0e6v2rsxty7d55xbdh9y2t6j3cu4",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "iarjm6czlrps8b090fy5xruk5d8wim7d",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "kt7ktdtyxlrt4mu2zgqxzuy4rhn260ku",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "cjr8490erzxz7shq2ac8twxqpe9g0htk",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "lhzzvzz5vwlj870sinve0e6ap1znrijo",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "p6hscysiyre6rnotgxfxb7ehuna3i2r6",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "d29cc83h4osvv7on9ns8bolb6r1xerfh",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "KJQB1Z7HSHFNOP6DPEVGCNLTVF3.png",
+     "ShowTitle": true,
+     "Title": "FLEET",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "3,2": {
+   "ActionID": "tdbm50fqo1xo5cv0xzmas6en5mtmo3oq",
+   "Actions": [
+    {
+     "ActionID": "7jyu5jsjc616i76bofbcixgy29db8p5q",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "delay": 1000,
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "a3e68f7e4qeqpno35ye4scmejvqtia4d",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "5rgn5s7s333h9mtf4bs3e62rynnefj7q",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Left"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "xi6rhxo55zbka52ztj0wyuhvauvzhmas",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "qxezyex1rdrgdsjpr16umx1bz99nfd02",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "is5d9ik40vstqqzpt49zhkken659o2v2",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "1i9mpflv9fupxqmb0y07nyrvd5rxi67n",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "frpyz21tbic145aez732pgojj7g3f9ca",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "ioctiq71hget7myqoaa8t3rup47p9pb0",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 10,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "TNWLAVYF4R6MP6AFQFJZCZBTTOF.png",
+     "ShowTitle": true,
+     "Title": "TRANSACTIONS",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "4,0": {
+   "ActionID": "x297gq8zxqyxjxvf2olds7qtuacojs10",
+   "Actions": [
+    {
+     "ActionID": "73ctyxv2kgafrfw0h9nywt1fd4mx82mu",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "delay": 1000,
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "x4b0pzcyc3edqmevxrvcqurtaebog43y",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "q15i5latjpuu3xf6mzkp0ec498uk1geq",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Left"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "fng052loi03p8hssrrxqqm2plppjsmue",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "zqp67og3cga4o2xcsohdmmex6l2qagwn",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "cxvjcnqcnau0xltenc594e0gz9j8fkzr",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "0st0dtw00bxmzzna1k1hfzx3kiad9jzf",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "x6kjwsk7kegy5mtic4udyfkozm4lncz7",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "kywhjpmc9cuhy39t0tp1yx262lba53p2",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "3l4zgeiw1xf266ccifu6fd6yibehmi5s",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "koewqkur3jq64nq6puxcmlzkruykqh7d",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "delay": 1000,
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "SG5LO50DJZDNBJ0DDLZ2UHFKVML.png",
+     "ShowTitle": true,
+     "Title": "CONTACTS",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "4,1": {
+   "ActionID": "mizwdiaeq1kdfy6spsc3lkr2aqxv9upc",
+   "Actions": [
+    {
+     "ActionID": "vfz3zfkkibj3j4wj99ibag7i1mnbqns6",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "puq80idw3706i8j76b2lajlj4h9du779",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "4g9dpmrcg629be2u66mr26846p7q9m2i",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Left"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "0hz2uep1enthjxjqi3ogz5kok16zv0mw",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "ufxbv932byv7s6ehogfqrclri1qzj865",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Down"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "ufrdl1erbfqfoeqh3av90ric7phkqdlm",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "tt7ns26lrwbqcab69m64p2g158z6tnov",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "R4QMW2WXFOGO4MVN4A4WFHYM4L1.png",
+     "ShowTitle": true,
+     "Title": "NAVIGATION",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "4,2": {
+   "ActionID": "8f895ymotdz3nqay38f8weoz7q7u46mm",
+   "Actions": [
+    {
+     "ActionID": "iem49ojw03s9i4woryq1l4arwptu451f",
+     "Controller": "",
+     "Name": "OnFoot Button",
+     "Settings": {
+      "holdMs": 700,
+      "kind": "options"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.onfoot"
+    },
+    {
+     "ActionID": "xjtydfui7waanesqgjol2wjnz8kf9tm5",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 200
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "n7f2h9hq0oi459d43j5p5k8aku35s3x1",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Left"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "0elxbbcvg645jcn0ivgxv479ns1v1q9d",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "ssw5zv6r6wn5hvmutifcz9z8dztgacm4",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Up"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "d68yjfnc3lglc0gaxit9qtl0cub1d57c",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 120
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "h0z2eayj409gf4nja1aahfnhi4brp2ld",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Select"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    },
+    {
+     "ActionID": "xjfs953qdcadafyttk5dux24kjhxk04y",
+     "Controller": "",
+     "Name": "Delay",
+     "Settings": {
+      "delay": 300
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.hotspot.streamdock.multiactions.delay"
+    },
+    {
+     "ActionID": "2rvsrdvajt1pyyyo2sauqr1kcsjjr95w",
+     "Controller": "",
+     "Name": "Static Button",
+     "Settings": {
+      "function": "UI_Back"
+     },
+     "State": 0,
+     "States": [
+      {
+       "Image": "Images/Default"
+      }
+     ],
+     "UUID": "com.conandecklink.elite.static"
+    }
+   ],
+   "Controller": "Keypad",
+   "Name": "Multi Action",
+   "Settings": {
+    "cycleDelay": 120,
+    "cycleMode": 0,
+    "cycleNumber": 1,
+    "enablingCycle": 0
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 11,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "LZ6HWDQRYZDAE00WQGOTZ7OZ3NK.png",
+     "ShowTitle": true,
+     "Title": "SHIP",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.hotspot.streamdock.multiactions.routine"
+  },
+  "5,0": {
+   "ActionID": "lv1b4g61omc4g1bfbdw53rz8em6x7ock",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "hull"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  },
+  "5,1": {
+   "ActionID": "l9nrwtd88f7mx24ph842y03gxkh5os6u",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "shield"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  },
+  "5,2": {
+   "ActionID": "qv4xuobcb9pb1fn1o5ptvphv55lz40jl",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "battery"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  }
+ },
+ "DeviceModel": "@@DEVICEMODEL@@",
+ "DeviceUUID": "@@DEVICEUUID@@",
+ "Name": "",
+ "Version": "1.0"
+}

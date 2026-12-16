@@ -16,6 +16,9 @@ namespace Elite.Buttons
     /// Types (kind) :
     ///   rigs  : foreuses déployées / rétractées (bit « cargo scoop » du Status.json en SRV)
     ///   cargo : soute du Rhino (tonnes / 72) et tonnes raffinées depuis la sortie
+    ///   total : total raffiné (appui = remise à zéro)
+    ///   drop  : distance et flèche vers le point de largage, dans n'importe quel SRV
+    ///           (hors SRV : « NO SRV ») ; rigs, cargo et total restent réservés au Rhino (« NO RHINO »)
     /// Ces boutons sont des indicateurs : appuyer dessus ne fait rien.
     /// </summary>
     [PluginActionId("com.conandecklink.elite.rhino")]
@@ -222,7 +225,14 @@ namespace Elite.Buttons
                     value = EliteData.RhinoRefined + " t";
                     accent = EliteData.RhinoRefined >= 1 ? Green : Orange;
                 }
-                else if (!s.InRhino)
+                else if (settings.Kind == "drop" && !s.InSRV)
+                {
+                    label = "DROP";
+                    value = "-";
+                    sub = "NO SRV";
+                    accent = Scale(Orange, 0.6);
+                }
+                else if (settings.Kind != "drop" && !s.InRhino)
                 {
                     label = settings.Kind == "cargo" ? "CARGO" : settings.Kind == "total" ? "TOTAL" : settings.Kind == "drop" ? "DROP" : "EFFICIENCY";
                     value = "-";
@@ -238,7 +248,7 @@ namespace Elite.Buttons
                     if (EliteData.TryGetDrop(out dist, out bearing))
                     {
                         value = dist < 1000 ? Math.Round(dist).ToString("0") + " m" : (dist / 1000.0).ToString("0.0") + " km";
-                        // Flèche relative au cap du Rhino : 0° = droit devant, 90° = à droite.
+                        // Flèche relative au cap du SRV : 0° = droit devant, 90° = à droite.
                         // (avant : relèvement géographique, 0° = nord, faux dès que le Rhino ne regarde pas au nord)
                         var relative = (bearing - s.Heading + 360.0) % 360.0;
                         arrow = Math.Round(relative / 5.0) * 5.0;

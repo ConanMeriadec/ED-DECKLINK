@@ -1,0 +1,57 @@
+{
+ "Actions": {
+  "0,0": {
+   "ActionID": "rsnvnq65qdf1rcaviqk2919ahej8cx9j",
+   "Controller": "Keypad",
+   "Name": "Auto Scene (Elite)",
+   "Settings": {},
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "BEEPERHOME0A1B2C3D4E5F6G7H8.png",
+     "ShowTitle": true,
+     "Title": "RETOUR",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.autoscene"
+  },
+  "1,0": {
+   "ActionID": "1ictxcwnpgw90jpkl0blv0prkgyc4om3",
+   "Controller": "Keypad",
+   "Name": "Beeper",
+   "Settings": {
+    "mode": "toggle"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beeper"
+  }
+ },
+ "DeviceModel": "@@DEVICEMODEL@@",
+ "DeviceSerialNumber": "@@SERIAL@@",
+ "DeviceUUID": "@@DEVICEUUID@@",
+ "InstalledByPluginUUID": "com.conandecklink.elite.sdPlugin",
+ "Name": "Elite Beeper",
+ "Pages": {
+  "Current": "BASEBEEP-B4S3-0000-0000-BASEBEEP0000.sdProfile",
+  "Pages": [
+   "BASEBEEP-B4S3-0000-0000-BASEBEEP0000.sdProfile"
+  ]
+ },
+ "PreconfiguredName": "Elite Beeper",
+ "Version": "1.0"
+}

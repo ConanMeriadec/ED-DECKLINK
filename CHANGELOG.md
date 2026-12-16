@@ -1,5 +1,12 @@
 # ED-DECKLINK — CHANGELOG
 
+## ED-DECKLINK v1.0.2 (2026-12-16)
+- Touche DROP utilisable dans tout SRV : point de largage enregistré au lancement de n'importe quel SRV ; distance et flèche affichées dès qu'on est en SRV, « NO SRV » hors SRV. EFFICIENCY, TOTAL et CARGO (soute) restent réservés au Rhino (« NO RHINO »).
+- Inspecteur du Rhino Button : libellé « Distance from drop (any SRV, arrow to the drop point) ».
+- Scènes du Streonor S15 (scènes du 16/12) : Elite InSRV, DROP remplace OBS et l'Info Display (altitude) remplace DRIVE ASSIST ; Elite InRhino, TURRET et EFFICIENCY permutés (TURRET au même emplacement qu'en InSRV).
+- Source des scènes du paquet désormais versionnée dans scenes/ (full et base).
+- Manuels FR / EN (source HTML) mis en accord : annexes InSRV et InRhino, § 5.9, limites connues (OBS ne figure plus en InSRV).
+
 ## ED-DECKLINK v1.0.1 (2026-12-15)
 - Mentions et textes des licences tierces complétés (LICENSE, THIRD-PARTY-NOTICES, licenses/).
 - Retrait des images héritées inutilisées et de 3 extraits sonores protégés du Beeper.

@@ -1,0 +1,57 @@
+{
+ "Actions": {
+  "0,0": {
+   "ActionID": "5n8i4p40mgg1w103dgdzvgpmm82i1lr3",
+   "Controller": "Keypad",
+   "Name": "Auto Scene (Elite)",
+   "Settings": {},
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "EDDLAUTOSCENE0A1B2C3D4E5F6G.png",
+     "ShowTitle": false,
+     "Title": "",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.autoscene"
+  },
+  "1,0": {
+   "ActionID": "pe29gd8afpk054nzdkyayq3s195jmsnd",
+   "Controller": "Keypad",
+   "Name": "Beeper",
+   "Settings": {
+    "mode": "open"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beeper"
+  }
+ },
+ "DeviceModel": "@@DEVICEMODEL@@",
+ "DeviceSerialNumber": "@@SERIAL@@",
+ "DeviceUUID": "@@DEVICEUUID@@",
+ "InstalledByPluginUUID": "com.conandecklink.elite.sdPlugin",
+ "Name": "Elite InRhino",
+ "Pages": {
+  "Current": "BASERHNO-B4S3-0000-0000-BASERHNO0000.sdProfile",
+  "Pages": [
+   "BASERHNO-B4S3-0000-0000-BASERHNO0000.sdProfile"
+  ]
+ },
+ "PreconfiguredName": "Elite InRhino",
+ "Version": "1.0"
+}

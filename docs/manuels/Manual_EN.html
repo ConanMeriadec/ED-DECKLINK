@@ -327,11 +327,11 @@
 
 <h2>5.9 Rhino Button</h2>
 <img class="ico" src="img/btn-rhino.png" alt="Rhino Button">
-<p>Displays for the Rhino mining SRV, picked in <strong>Kind</strong> (“NO RHINO” outside a Rhino):</p>
+<p>Displays for the Rhino mining SRV, picked in <strong>Kind</strong> (“NO RHINO” outside a Rhino; Distance from drop works in any SRV, “NO SRV” outside an SRV):</p>
 <ul style="margin-left:58.5pt">
   <li><strong>Mining efficiency</strong>: refining yield of the session (green ≥ 90 %, yellow ≥ 80 %, orange ≥ 70 %, red below).</li>
   <li><strong>Refined total</strong>: tonnes refined this session; a press resets it to 0.</li>
-  <li><strong>Distance from drop</strong>: distance and arrow to the drop point, relative to the Rhino’s heading (up = straight ahead).</li>
+  <li><strong>Distance from drop</strong>: distance and arrow to the drop point (ship position when the SRV was deployed), relative to the SRV’s heading (up = straight ahead). Works in any SRV, not only the Rhino.</li>
   <li><strong>Rhino cargo</strong>: hold in tonnes / 72, green bar, yellow at 75 %, red at 95 %.</li>
 </ul>
 
@@ -421,7 +421,7 @@
   <li>Version 1.0.1: full scenes are only supplied for the Streonor S15; other decks get basic scenes.</li>
   <li>The plugin only sends keyboard keys.</li>
   <li>The game does not publish: suit energy, exact authority level, the tool’s legal mode, camera state. The buttons concerned follow your presses or the journal events.</li>
-  <li>The DISCORD and OBS keys of the full S15 scenes lead to one of the author’s personal scenes: replace them with your own shortcuts.</li>
+  <li>The DISCORD key of the full S15 scenes leads to one of the author’s personal scenes: replace them with your own shortcuts.</li>
   <li>The on-foot OPTIONS page shortcuts assume the standard Insight hub menu.</li>
   <li>Ship notoriety is not shown in this version: its mechanics were just changed in the game and still need testing.</li>
 </ul>
@@ -435,7 +435,7 @@
 
 <!-- ===================== Appendix A ===================== -->
 <h1>Appendix A. Streonor S15 scenes</h1>
-<p>The grids mirror the StreamDock window: 3 rows of 5 keys. The 3 info screen slots are given under each grid. DISCORD / OBS: see chapter 9.</p>
+<p>The grids mirror the StreamDock window: 3 rows of 5 keys. The 3 info screen slots are given under each grid. DISCORD: see chapter 9.</p>
 
 <h2>A.1 Elite Main (ship)</h2>
 <table class="grid">
@@ -474,7 +474,7 @@
   <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
   <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
   <tbody>
-    <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>DRIVE ASSIST</td><td>OBS</td></tr>
+    <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info: altitude</td><td>DROP</td></tr>
     <tr><td>Row 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SHIP</td><td>CAMERA</td></tr>
     <tr><td>Row 3</td><td>MODE</td><td>GROUP</td><td>TURRET</td><td>HANDBRAKE</td><td>Info: cargo</td></tr>
   </tbody>
@@ -482,6 +482,7 @@
 <p>Info screen: fuel · heading · shield.</p>
 <ul>
   <li><strong>CAMERA</strong>: external camera, 2 orange / cyan icons. <strong>SHIP</strong>: recall / dismiss ship.</li>
+  <li><strong>DROP</strong>: distance and arrow to the drop point, in any SRV (5.9).</li>
   <li><strong>LIGHTS</strong>: off / low beam / high beam. <strong>TURRET</strong>: turret. <strong>HANDBRAKE</strong>: handbrake.</li>
 </ul>
 
@@ -533,19 +534,19 @@
 <p>Each key opens the access panel (held key), waits, then navigates the menu and confirms, in a single press. APEX = shuttle, SHIP = dismiss ship, FLEET = Fleet Carrier. BACKPACK is purple when the backpack holds a stolen item. RETOUR goes back to the main page.</p>
 
 <h2 class="pb">A.7 Elite InRhino (mining SRV)</h2>
-<p>Scene used when you are in a Rhino SRV. The DROP, TOTAL, CARGO (hold) and EFFICIENCY buttons are displays drawn by the plugin; outside a Rhino they are dimmed and show NO RHINO.</p>
+<p>Scene used when you are in a Rhino SRV. The DROP, TOTAL, CARGO (hold) and EFFICIENCY buttons are displays drawn by the plugin; outside a Rhino, TOTAL, CARGO (hold) and EFFICIENCY are dimmed and show NO RHINO. DROP works in any SRV (also on Elite InSRV) and shows NO SRV outside an SRV.</p>
 <table class="grid">
   <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
   <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
   <tbody>
     <tr><td>Row 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info: altitude</td><td>DROP</td></tr>
-    <tr><td>Row 2</td><td>NIGHT VISION</td><td>CARGO (scoop)</td><td>LIGHTS</td><td>SHIP</td><td>TURRET</td></tr>
-    <tr><td>Row 3</td><td>MODE</td><td>GROUP</td><td>EFFICIENCY</td><td>TOTAL</td><td>CARGO (hold)</td></tr>
+    <tr><td>Row 2</td><td>NIGHT VISION</td><td>CARGO (scoop)</td><td>LIGHTS</td><td>SHIP</td><td>EFFICIENCY</td></tr>
+    <tr><td>Row 3</td><td>MODE</td><td>GROUP</td><td>TURRET</td><td>TOTAL</td><td>CARGO (hold)</td></tr>
   </tbody>
 </table>
 <p>Info screen: fuel · heading · shield.</p>
 <ul>
-  <li><strong>DROP</strong>: distance and arrow to the drop point (5.9).</li>
+  <li><strong>DROP</strong>: distance and arrow to the drop point, in any SRV (5.9).</li>
   <li><strong>TOTAL</strong>: refined tonnes; a press resets it.</li>
   <li><strong>CARGO (hold)</strong>: Rhino hold in tonnes / capacity, bar green, then yellow at 75%, red at 95%.</li>
   <li><strong>EFFICIENCY</strong>: session refining yield: green ≥ 90%, yellow ≥ 80%, orange ≥ 70%, red below.</li>

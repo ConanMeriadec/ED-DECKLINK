@@ -1,0 +1,57 @@
+{
+ "Actions": {
+  "0,0": {
+   "ActionID": "rek8pk3yr9oudocuzrenun5z3jqip98q",
+   "Controller": "Keypad",
+   "Name": "Auto Scene (Elite)",
+   "Settings": {},
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "EDDLAUTOSCENE0A1B2C3D4E5F6G.png",
+     "ShowTitle": false,
+     "Title": "",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.autoscene"
+  },
+  "1,0": {
+   "ActionID": "1zxoi65fdhjk1eyy37q9ah8rvhs1k3aq",
+   "Controller": "Keypad",
+   "Name": "Beeper",
+   "Settings": {
+    "mode": "open"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beeper"
+  }
+ },
+ "DeviceModel": "@@DEVICEMODEL@@",
+ "DeviceSerialNumber": "@@SERIAL@@",
+ "DeviceUUID": "@@DEVICEUUID@@",
+ "InstalledByPluginUUID": "com.conandecklink.elite.sdPlugin",
+ "Name": "Elite Main Combat",
+ "Pages": {
+  "Current": "BASECMBT-B4S3-0000-0000-BASECMBT0000.sdProfile",
+  "Pages": [
+   "BASECMBT-B4S3-0000-0000-BASECMBT0000.sdProfile"
+  ]
+ },
+ "PreconfiguredName": "Elite Main Combat",
+ "Version": "1.0"
+}

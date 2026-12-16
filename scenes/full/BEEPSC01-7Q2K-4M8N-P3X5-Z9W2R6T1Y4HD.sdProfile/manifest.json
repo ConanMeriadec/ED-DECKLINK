@@ -1,0 +1,299 @@
+{
+ "Actions": {
+  "0,0": {
+   "ActionID": "j8b7tfq7xkwo886vompzom75wbbr4qmw",
+   "Controller": "Keypad",
+   "Name": "Beeper Sound",
+   "Settings": {
+    "target": "friend"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "SOUND",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beepersound"
+  },
+  "0,1": {
+   "ActionID": "lqsaj08xui6d39zzzzg4zdmen2khvdga",
+   "Controller": "Keypad",
+   "Name": "Beeper Volume",
+   "Settings": {
+    "direction": "down",
+    "target": "cmdr"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "VOLUME",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beepervolume"
+  },
+  "1,0": {
+   "ActionID": "j3j4wj99ibag7i1mnbqns6puq80idw37",
+   "Controller": "Keypad",
+   "Name": "Beeper Volume",
+   "Settings": {
+    "direction": "up",
+    "target": "friend"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "VOLUME",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beepervolume"
+  },
+  "1,1": {
+   "ActionID": "eh60kvj50ce9uvw53efr4edt2sywb3wk",
+   "Controller": "Keypad",
+   "Name": "Beeper",
+   "Settings": {
+    "mode": "toggle",
+    "useGameFriends": true
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "BEEPER",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beeper"
+  },
+  "2,0": {
+   "ActionID": "2wxfogo4mvn4a4wfhym4l1vfz3zfkkib",
+   "Controller": "Keypad",
+   "Name": "Beeper Volume",
+   "Settings": {
+    "direction": "down",
+    "target": "friend"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "VOLUME",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beepervolume"
+  },
+  "2,2": {
+   "ActionID": "06i8j76b2lajlj4h9du7794g9dpmrcg6",
+   "Controller": "Keypad",
+   "Name": "Auto Scene (Elite)",
+   "Settings": {},
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "BEEPERHOME0A1B2C3D4E5F6G7H8.png",
+     "ShowTitle": true,
+     "Title": "RETOUR",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.autoscene"
+  },
+  "3,0": {
+   "ActionID": "h5dnsipzz5fk2z9ri19r0wyojfljooa5",
+   "Controller": "Keypad",
+   "Name": "Beeper Sound",
+   "Settings": {
+    "target": "cmdr"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "SOUND",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beepersound"
+  },
+  "4,0": {
+   "ActionID": "j8gxbenyjqwx4hh5344tfjgvq4k7bn7x",
+   "Controller": "Keypad",
+   "Name": "Beeper Volume",
+   "Settings": {
+    "direction": "up",
+    "target": "cmdr"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "VOLUME",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.beepervolume"
+  },
+  "4,1": {
+   "ActionID": "j8ht9lgmxg9edn581u33xtplpft75v2s",
+   "Controller": "Keypad",
+   "Name": "Toggle Button",
+   "Settings": {
+    "clickSound": "",
+    "function": "ExternalCamera",
+    "primaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Camera_ON_sans_texte.png",
+    "secondaryImage": "@@PLUGINDIR@@Images\\Icones Elite\\Camera_OFF_sans_texte.png"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontFamily": "HarmonyOS Sans",
+     "FontSize": 12,
+     "FontStyle": "",
+     "FontUnderline": false,
+     "Image": "Images/Default",
+     "ShowTitle": true,
+     "Title": "CAMERA",
+     "TitleAlignment": "bottom",
+     "TitleColor": "#ffffff"
+    }
+   ],
+   "UUID": "com.conandecklink.elite"
+  },
+  "5,0": {
+   "ActionID": "29be2u66mr26846p7q9m2i0hz2uep1en",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "fuel"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  },
+  "5,1": {
+   "ActionID": "thjxjqi3ogz5kok16zv0mwufxbv932by",
+   "Controller": "Information",
+   "Name": "World Time",
+   "Settings": {
+    "amplify": true,
+    "isBackgroundHidden": false,
+    "select": "1",
+    "theme": "theme2",
+    "title": "",
+    "zone": "system"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "10",
+     "FontStyle": "Bold",
+     "Image": "images/index.png",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.mirabox.streamdock.time.action1"
+  },
+  "5,2": {
+   "ActionID": "v7s6ehogfqrclri1qzj865ufrdl1erbf",
+   "Controller": "Information",
+   "Name": "Info Display",
+   "Settings": {
+    "metric": "alerts"
+   },
+   "SoftwareSettings": {},
+   "State": 0,
+   "States": [
+    {
+     "FontSize": "8",
+     "Image": "Images/Default",
+     "TitleAlignment": "bottom"
+    }
+   ],
+   "UUID": "com.conandecklink.elite.info"
+  }
+ },
+ "DeviceModel": "@@DEVICEMODEL@@",
+ "DeviceSerialNumber": "@@SERIAL@@",
+ "DeviceUUID": "@@DEVICEUUID@@",
+ "InstalledByPluginUUID": "com.conandecklink.elite.sdPlugin",
+ "Name": "Elite Beeper",
+ "Pages": {
+  "Current": "BEEPSC01-7Q2K-4M8N-P3X5-Z9W2R6T1Y4HD.sdProfile",
+  "Pages": [
+   "BEEPSC01-7Q2K-4M8N-P3X5-Z9W2R6T1Y4HD.sdProfile"
+  ]
+ },
+ "PreconfiguredName": "Elite Beeper",
+ "Version": "1.0"
+}

@@ -329,11 +329,11 @@
 
 <h2 class="clear">5.9 Rhino Button</h2>
 <img class="ico" src="img/btn-rhino.png" alt="Rhino Button">
-<p>Affichages du SRV de minage Rhino, choisis dans <strong>Kind</strong> (« NO RHINO » hors Rhino) :</p>
+<p>Affichages du SRV de minage Rhino, choisis dans <strong>Kind</strong> (« NO RHINO » hors Rhino ; Distance from drop fonctionne dans tout SRV, « NO SRV » hors SRV) :</p>
 <ul style="margin-left:58.5pt">
   <li><strong>Mining efficiency</strong> : rendement de raffinage de la session (vert ≥ 90 %, jaune ≥ 80 %, orange ≥ 70 %, rouge en dessous).</li>
   <li><strong>Refined total</strong> : tonnes raffinées de la session ; un appui remet à zéro.</li>
-  <li><strong>Distance from drop</strong> : distance et flèche vers le point de dépôt, relative au cap du Rhino (haut = droit devant).</li>
+  <li><strong>Distance from drop</strong> : distance et flèche vers le point de dépôt (position du vaisseau à la sortie du SRV), relative au cap du SRV (haut = droit devant). Fonctionne dans n’importe quel SRV, pas seulement le Rhino.</li>
   <li><strong>Rhino cargo</strong> : soute en tonnes / 72, barre verte, jaune à 75 %, rouge à 95 %.</li>
 </ul>
 
@@ -423,7 +423,7 @@
   <li>Version 1.0.1 : les scènes complètes ne sont fournies que pour le Streonor S15 ; les autres decks reçoivent des scènes de base.</li>
   <li>Le plugin n’envoie que des touches clavier.</li>
   <li>Le jeu ne publie pas : l’énergie de la combinaison, le niveau d’autorité exact, le mode légal de l’outil, l’état de la caméra. Les boutons concernés suivent vos appuis ou les événements du journal.</li>
-  <li>Les touches DISCORD et OBS des scènes complètes du S15 renvoient vers une scène personnelle de l’auteur : remplacez-les par vos propres raccourcis.</li>
+  <li>La touche DISCORD des scènes complètes du S15 renvoie vers une scène personnelle de l’auteur : remplacez-les par vos propres raccourcis.</li>
   <li>Les raccourcis de la page OPTIONS à pied supposent le menu Insight hub standard.</li>
   <li>La notoriété du vaisseau n’est pas affichée dans cette version : sa mécanique vient d’être modifiée dans le jeu et doit encore être testée.</li>
 </ul>
@@ -437,7 +437,7 @@
 
 <!-- ===================== Annexe A ===================== -->
 <h1>Annexe A. Scènes du Streonor S15</h1>
-<p>Les grilles reproduisent la fenêtre de StreamDock : 3 lignes de 5 touches. Les 3 emplacements de l’écran d’information sont donnés sous chaque grille. DISCORD / OBS : voir chapitre 9.</p>
+<p>Les grilles reproduisent la fenêtre de StreamDock : 3 lignes de 5 touches. Les 3 emplacements de l’écran d’information sont donnés sous chaque grille. DISCORD : voir chapitre 9.</p>
 
 <h2>A.1 Elite Main (vaisseau)</h2>
 <table class="grid">
@@ -476,7 +476,7 @@
   <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
   <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
   <tbody>
-    <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>DRIVE ASSIST</td><td>OBS</td></tr>
+    <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info : altitude</td><td>DROP</td></tr>
     <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>CARGO</td><td>LIGHTS</td><td>SHIP</td><td>CAMERA</td></tr>
     <tr><td>Ligne 3</td><td>MODE</td><td>GROUP</td><td>TURRET</td><td>HANDBRAKE</td><td>Info : soute</td></tr>
   </tbody>
@@ -484,6 +484,7 @@
 <p>Écran d’information : carburant · cap · bouclier.</p>
 <ul>
   <li><strong>CAMERA</strong> : caméra extérieure, 2 icônes orange / cyan. <strong>SHIP</strong> : rappel / renvoi du vaisseau.</li>
+  <li><strong>DROP</strong> : distance et flèche vers le point de dépôt, dans tout SRV (5.9).</li>
   <li><strong>LIGHTS</strong> : éteint / feux de croisement / pleins phares. <strong>TURRET</strong> : tourelle. <strong>HANDBRAKE</strong> : frein à main.</li>
 </ul>
 
@@ -535,19 +536,19 @@
 <p>Chaque touche ouvre le panneau d’accès (touche maintenue), attend, puis navigue dans le menu et valide, en un seul appui. APEX = navette, SHIP = renvoi du vaisseau, FLEET = Fleet Carrier. BACKPACK est violet quand le sac contient un objet volé. RETOUR revient à la page principale.</p>
 
 <h2 class="pb">A.7 Elite InRhino (SRV de minage)</h2>
-<p>Scène activée quand vous êtes dans un SRV Rhino. Les boutons DROP, TOTAL, CARGO (soute) et EFFICIENCY sont des affichages dessinés par le plugin ; hors Rhino ils sont assombris et indiquent NO RHINO.</p>
+<p>Scène activée quand vous êtes dans un SRV Rhino. Les boutons DROP, TOTAL, CARGO (soute) et EFFICIENCY sont des affichages dessinés par le plugin ; hors Rhino, TOTAL, CARGO (soute) et EFFICIENCY sont assombris et indiquent NO RHINO. DROP fonctionne dans tout SRV (aussi présent dans Elite InSRV) et indique NO SRV hors SRV.</p>
 <table class="grid">
   <colgroup><col style="width:55pt"><col style="width:87pt"><col style="width:86pt"><col style="width:86pt"><col style="width:86pt"><col></colgroup>
   <thead><tr><th></th><th>Col. 1</th><th>Col. 2</th><th>Col. 3</th><th>Col. 4</th><th>Col. 5</th></tr></thead>
   <tbody>
     <tr><td>Ligne 1</td><td>DISCORD</td><td>GALAXY</td><td>SYSTEM</td><td>Info : altitude</td><td>DROP</td></tr>
-    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>CARGO (collecteur)</td><td>LIGHTS</td><td>SHIP</td><td>TURRET</td></tr>
-    <tr><td>Ligne 3</td><td>MODE</td><td>GROUP</td><td>EFFICIENCY</td><td>TOTAL</td><td>CARGO (soute)</td></tr>
+    <tr><td>Ligne 2</td><td>NIGHT VISION</td><td>CARGO (collecteur)</td><td>LIGHTS</td><td>SHIP</td><td>EFFICIENCY</td></tr>
+    <tr><td>Ligne 3</td><td>MODE</td><td>GROUP</td><td>TURRET</td><td>TOTAL</td><td>CARGO (soute)</td></tr>
   </tbody>
 </table>
 <p>Écran d’information : carburant · cap · bouclier.</p>
 <ul>
-  <li><strong>DROP</strong> : distance et flèche vers le point de dépôt (5.9).</li>
+  <li><strong>DROP</strong> : distance et flèche vers le point de dépôt, dans tout SRV (5.9).</li>
   <li><strong>TOTAL</strong> : tonnes raffinées ; un appui remet à zéro.</li>
   <li><strong>CARGO (soute)</strong> : soute du Rhino en tonnes / capacité, barre verte puis jaune à 75 %, rouge à 95 %.</li>
   <li><strong>EFFICIENCY</strong> : rendement de raffinage de la session : vert ≥ 90 %, jaune ≥ 80 %, orange ≥ 70 %, rouge en dessous.</li>
