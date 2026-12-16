@@ -364,22 +364,6 @@
                  ]
     },
     {
-        "path":  "elite_Scene_Discord.png",
-        "name":  "Scene Discord",
-        "tags":  [
-                     "Elite Dangerous",
-                     "Vaisseau"
-                 ]
-    },
-    {
-        "path":  "elite_Scene_OBS.png",
-        "name":  "Scene OBS",
-        "tags":  [
-                     "Elite Dangerous",
-                     "Vaisseau"
-                 ]
-    },
-    {
         "path":  "elite_SRV_Drive_Assist_OFF_sans_texte.png",
         "name":  "SRV Drive Assist OFF",
         "tags":  [
