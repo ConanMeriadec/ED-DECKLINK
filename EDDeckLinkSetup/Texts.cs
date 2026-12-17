@@ -50,7 +50,7 @@ namespace EDDeckLinkSetup
             { "w.manual", new[] { "Manuel", "Manual" } },
             { "w.uninstall", new[] { "Désinstaller", "Uninstall" } },
             { "w.keys", new[] { "Vérifier les touches", "Check game keys" } },
-            { "w.alpha", new[] { "Version 1.1.0 · CMDR Conan Meriadec", "Version 1.1.0 · CMDR Conan Meriadec" } },
+            { "w.alpha", new[] { "Version 1.1.1 · CMDR Conan Meriadec", "Version 1.1.1 · CMDR Conan Meriadec" } },
 
             // StreamDock
             { "sd.title", new[] { "Installation StreamDock et compatibles", "StreamDock and compatible installation" } },

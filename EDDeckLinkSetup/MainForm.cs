@@ -17,6 +17,9 @@ namespace EDDeckLinkSetup
         private const int SideWidth = 232;
         private const int Pad = 34;
 
+        // Version affichée (« v1.1.1 »), lue dans l'AssemblyVersion sans le dernier nombre.
+        private static readonly string AppVersion = "v" + typeof(MainForm).Assembly.GetName().Version.ToString(3);
+
         private readonly Panel _side = new Panel();
         private readonly Panel _content = new Panel();
         private readonly ScriptRunner _runner;
@@ -38,7 +41,7 @@ namespace EDDeckLinkSetup
         {
             _runner = new ScriptRunner(this);
 
-            Text = "ED-DECKLINK v1.0 — Setup";
+            Text = "ED-DECKLINK " + AppVersion + " — Setup";
             AutoScaleMode = AutoScaleMode.None;
             ClientSize = new Size(980, 660);
             FormBorderStyle = FormBorderStyle.FixedSingle;
@@ -91,7 +94,7 @@ namespace EDDeckLinkSetup
             if (_emblem != null) g.DrawImage(_emblem, (SideWidth - 112) / 2, 28, 112, 112);
             TextRenderer.DrawText(g, "ED-DECKLINK", Theme.Heading, new Rectangle(0, 150, SideWidth, 26), Theme.Text, TextFormatFlags.HorizontalCenter);
             TextRenderer.DrawText(g, "ELITE DANGEROUS PLUGIN", Theme.Small, new Rectangle(0, 176, SideWidth, 18), Theme.Cyan, TextFormatFlags.HorizontalCenter);
-            TextRenderer.DrawText(g, "v1.0", Theme.Small, new Rectangle(0, 196, SideWidth, 18), Theme.OrangeLight, TextFormatFlags.HorizontalCenter);
+            TextRenderer.DrawText(g, AppVersion, Theme.Small, new Rectangle(0, 196, SideWidth, 18), Theme.OrangeLight, TextFormatFlags.HorizontalCenter);
 
             // étapes
             var steps = new[] { "side.welcome", "side.install", "side.keys", "side.done" };

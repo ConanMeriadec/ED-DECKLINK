@@ -1,4 +1,4 @@
-﻿# ED-DECKLINK - Elite Dangerous plugin for StreamDock (Streonor S15) - installer v1.1.0 (universal)
+﻿# ED-DECKLINK - Elite Dangerous plugin for StreamDock (Streonor S15) - installer v1.1.1 (universal)
 # Installe le plugin ED-DECKLINK et les 7 scenes Elite / Installs the ED-DECKLINK plugin and the 7 Elite scenes
 param([switch]$NoPrompt)
 $ErrorActionPreference = 'Stop'
@@ -17,7 +17,7 @@ function Say($fr, $en) {
 function Step($n) { if ($NoPrompt) { Write-Host ('##STEP ' + $n) } }
 
 Write-Host ''
-Write-Host '=== ED-DECKLINK v1.1.0 - Elite Dangerous pour StreamDock / for StreamDock ===' -ForegroundColor Cyan
+Write-Host '=== ED-DECKLINK v1.1.1 - Elite Dangerous pour StreamDock / for StreamDock ===' -ForegroundColor Cyan
 Write-Host ''
 
 if (-not (Test-Path $srcPlug) -or -not (Test-Path $srcScenes)) {

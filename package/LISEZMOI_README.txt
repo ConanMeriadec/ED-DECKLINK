@@ -1,5 +1,5 @@
-﻿ED-DECKLINK v1.1.0 - Plugin Elite Dangerous pour decks de touches / Elite Dangerous plugin for button decks
-Version 1.1.0 : Nomad (scene Elite InNomad), Sequence Button, pack d'icones / Version 1.1.0: Nomad (Elite InNomad scene), Sequence Button, icon pack
+﻿ED-DECKLINK v1.1.1 - Plugin Elite Dangerous pour decks de touches / Elite Dangerous plugin for button decks
+Version 1.1.1 : claviers VSD Craft reconnus, scènes toujours installées / Version 1.1.1: VSD Craft keyboards recognised, scenes always installed
 
 Auteur / Author : CMDR Conan Meriadec
 Remerciements speciaux / special thanks : CMDR McDust, testeur / tester

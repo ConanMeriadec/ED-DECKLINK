@@ -1,9 +1,9 @@
-# ED-DECKLINK - paquet de publication v1.1.0
-# Assembles dist\ED-DECKLINK_v1.1.0\ and dist\ED-DECKLINK_v1.1.0.zip from the Release build, scenes\, iconpack\, docs\manuels\ and package\.
+# ED-DECKLINK - paquet de publication v1.1.1
+# Assembles dist\ED-DECKLINK_v1.1.1\ and dist\ED-DECKLINK_v1.1.1.zip from the Release build, scenes\, iconpack\, docs\manuels\ and package\.
 # Prerequis : Elite.sln compile en Release (Elite et EDDeckLinkSetup), Google Chrome ou Microsoft Edge (PDF des manuels), git.
 # Ecrit uniquement dans <projet>\dist\ (et docs\manuels\out\ par build-manuels.ps1). Le depot git n'est que lu.
 $ErrorActionPreference = 'Stop'
-$version = '1.1.0'
+$version = '1.1.1'
 
 $pkg = $PSScriptRoot
 $proj = Split-Path -Parent $pkg
@@ -159,7 +159,7 @@ foreach ($rel in ($tracked -split "`0")) {
 
 Remove-Item -LiteralPath $tmpFull -Recurse -Force
 
-# Zip du paquet : dossier ED-DECKLINK_v1.1.0\ a la racine
+# Zip du paquet : dossier ED-DECKLINK_v1.1.1\ a la racine
 New-ZipOfFolder $outFull $zipFull
 
 $count = @(Get-ChildItem -LiteralPath $outFull -Recurse -File).Count

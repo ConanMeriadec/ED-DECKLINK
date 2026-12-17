@@ -1,6 +1,6 @@
 # ED-DECKLINK — CHANGELOG
 
-## Non publié
+## ED-DECKLINK v1.1.1 (2026-12-17)
 - Install.ps1 : liste `$fullModels` des modèles qui reçoivent les scènes complètes (`20GBA9901`, Streonor S15 ; VSD 293 V3 (VSD Craft) : même code 20GBA9901 que le S15), utilisée pour le choix full / base, le clavier principal et le repli par les scènes.
 - Clavier de modèle non reconnu (aucune scène existante, cas d'un VSD 293 sous VSD Craft) : il n'est plus ignoré ; il reçoit les scènes complètes avec le modèle S15 supposé (`20GBA9901`), un message FR / EN conseille de créer une scène vide sur ce clavier puis de relancer si elles n'apparaissent pas ; ligne `##WARN unknown-model <uuid>` en mode -NoPrompt.
 - Aucun clavier détecté : l'avertissement indique le chemin de StreamDockConfig.ini lu et conseille de créer une scène vide sur le clavier, de quitter le logiciel du deck puis de relancer ; ligne `##WARN no-keyboard`.

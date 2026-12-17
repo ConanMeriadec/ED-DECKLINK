@@ -24,4 +24,4 @@ Elgato : assistant qui déclare les profils exportés par l'utilisateur.
 ## Distribution
 Installeur graphique `ED-DECKLINK Setup.exe`, manuels FR / EN.
 `package/` : scripts du paquet (Install, Uninstall, Check-Binds, assistant Elgato, lisez-moi).
-`package/Build-Package.ps1` : assemble `dist/ED-DECKLINK_v1.1.0/` et `dist/ED-DECKLINK_v1.1.0.zip` (installeur, plugin StreamDock, plugin Elgato généré depuis la sortie Release avec `manifest.elgato.json`, pack d’icônes et `.streamDeckIconPack`, scènes, manuels PDF, sources suivies par git) ; il n’écrit que sous `dist/` (et `docs/manuels/out/` par `build-manuels.ps1`).
+`package/Build-Package.ps1` : assemble `dist/ED-DECKLINK_v1.1.1/` et `dist/ED-DECKLINK_v1.1.1.zip` (installeur, plugin StreamDock, plugin Elgato généré depuis la sortie Release avec `manifest.elgato.json`, pack d’icônes et `.streamDeckIconPack`, scènes, manuels PDF, sources suivies par git) ; il n’écrit que sous `dist/` (et `docs/manuels/out/` par `build-manuels.ps1`).

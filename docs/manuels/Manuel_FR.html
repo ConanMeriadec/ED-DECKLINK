@@ -2,13 +2,13 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>ED-DECKLINK v1.1.0 · Manuel d’utilisation</title>
+<title>ED-DECKLINK v1.1.1 · Manuel d’utilisation</title>
 <link rel="stylesheet" href="style.css">
 <style>
   /* Pied de page propre à ce manuel. Le total (après « / ») = nombre de pages du PDF - 2
      (couverture et sommaire). build-manuels.ps1 le vérifie après génération. */
   @page main {
-    @bottom-left { content: "ED-DECKLINK v1.1.0 · Manuel d’utilisation"; }
+    @bottom-left { content: "ED-DECKLINK v1.1.1 · Manuel d’utilisation"; }
     @bottom-right { content: "Page " counter(page) " / 21"; }
   }
 </style>
@@ -20,8 +20,8 @@
   <img class="logo" src="img/logo.png" alt="ED-DECKLINK">
   <div class="subtitle">Plugin Elite Dangerous pour decks de touches</div>
   <div class="doctype">MANUEL D’UTILISATION</div>
-  <div class="version">v1.1.0</div>
-  <div class="edition">Version 1.1.0 : Nomad, Sequence Button, pack d’icônes</div>
+  <div class="version">v1.1.1</div>
+  <div class="edition">Version 1.1.1 : claviers VSD Craft reconnus</div>
   <div class="author">par <strong>CMDR Conan Meriadec</strong></div>
   <div class="date">Décembre 2026</div>
 </section>
@@ -432,7 +432,7 @@
 <!-- ===================== 9 ===================== -->
 <h1>9. Limites connues</h1>
 <ul>
-  <li>Version 1.1.0 : les scènes complètes ne sont fournies que pour le Streonor S15 ; les autres decks reçoivent des scènes de base.</li>
+  <li>Version 1.1.1 : scènes complètes pour le Streonor S15 et le VSD 293 V3 (même matériel) ; les autres decks reçoivent des scènes de base.</li>
   <li>Le plugin n’envoie que des touches clavier.</li>
   <li>Le jeu ne publie pas : l’énergie de la combinaison, le niveau d’autorité exact, le mode légal de l’outil, l’état de la caméra. Les boutons concernés suivent vos appuis ou les événements du journal.</li>
   <li>La touche HOME des scènes complètes du S15 renvoie vers une scène de l’auteur (scène Conan Deck v1, page 4) : dans StreamDock, réglez son Scene Shift vers votre propre scène d’accueil.</li>
@@ -447,7 +447,8 @@
 <p><strong>Remerciements spéciaux</strong> à <strong>CMDR McDust</strong>, testeur d’ED-DECKLINK, pour ses essais et ses retours.</p>
 <p><strong>Historique</strong> : 1.0 — première version universelle (StreamDock tous claviers, Elgato, Ulanzi via Taurilanzi ou OpenDeck, vérification des touches du jeu). Elle succède aux versions réservées au Streonor S15.<br>
 1.0.1 — mentions des licences complétées, 3 sons retirés du BEEPER ; compatibilité mise à jour.<br>
-1.1.0 — Nomad reconnu : touches du vaisseau et scène automatique <em>Elite InNomad</em> ; nouveau bouton <em>Sequence Button</em>.</p>
+1.1.0 — Nomad reconnu : touches du vaisseau et scène automatique <em>Elite InNomad</em> ; nouveau bouton <em>Sequence Button</em>.<br>
+1.1.1 — claviers VSD Craft (VSD 293 V3) reconnus ; scènes complètes installées même sans scène existante ; message clair si aucune scène.</p>
 
 <!-- ===================== Annexe A ===================== -->
 <h1>Annexe A. Scènes du Streonor S15</h1>

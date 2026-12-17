@@ -1,4 +1,4 @@
-﻿# ED-DECKLINK - uninstaller v1.1.0
+﻿# ED-DECKLINK - uninstaller v1.1.1
 param([switch]$Yes)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
