@@ -285,7 +285,7 @@ namespace EDDeckLinkSetup
             foreach (var k in kbs)
             {
                 var what = string.IsNullOrEmpty(k.Model) ? Texts.S("sd.unknown") : k.Full ? Texts.S("sd.full") : Texts.S("sd.base");
-                var color = string.IsNullOrEmpty(k.Model) ? Theme.TextDim : k.Full ? Theme.Cyan : Theme.Green;
+                var color = string.IsNullOrEmpty(k.Model) ? Theme.Yellow : k.Full ? Theme.Cyan : Theme.Green;
                 var l = Ui.Label("▸  " + k.Uuid + "  (" + Detect.ShortSerial(k.Serial) + ")  —  " + what, Theme.Body, color, Pad + 12, y, Width2 - 12, 22);
                 _content.Controls.Add(l);
                 y += 22;
@@ -381,6 +381,8 @@ namespace EDDeckLinkSetup
             if (line.StartsWith("##FR ")) { if (Texts.French) AddLog(line.Substring(5), Theme.Text); return; }
             if (line.StartsWith("##EN ")) { if (!Texts.French) AddLog(line.Substring(5), Theme.Text); return; }
             if (line.StartsWith("##STDERR ")) { AddLog(line.Substring(9), Theme.Red); return; }
+            if (line.StartsWith("##WARN unknown-model ")) { AddLog("⚠  " + string.Format(Texts.S("sd.warn.unknown"), line.Substring(21).Trim()), Theme.Yellow); return; }
+            if (line.StartsWith("##WARN no-keyboard")) { AddLog("⚠  " + Texts.S("sd.warn.nokb"), Theme.Yellow); return; }
             if (line.StartsWith("##")) return;
             if (!string.IsNullOrWhiteSpace(line)) AddLog(line.Trim(), Theme.TextDim);
         }
@@ -413,6 +415,12 @@ namespace EDDeckLinkSetup
                         _installDone = true;
                         SetProgress(100);
                         SetStatus("✔  " + Texts.S("sd.ok"), Theme.Green);
+                    }
+                    else if (code == 4)
+                    {
+                        _installDone = true;
+                        SetProgress(100);
+                        SetStatus("⚠  " + Texts.S("sd.noscene"), Theme.Yellow);
                     }
                     else
                     {

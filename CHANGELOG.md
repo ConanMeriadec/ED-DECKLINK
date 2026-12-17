@@ -1,5 +1,14 @@
 # ED-DECKLINK — CHANGELOG
 
+## Non publié
+- Install.ps1 : liste `$fullModels` des modèles qui reçoivent les scènes complètes (`20GBA9901`, Streonor S15 ; VSD 293 V3 (VSD Craft) : même code 20GBA9901 que le S15), utilisée pour le choix full / base, le clavier principal et le repli par les scènes.
+- Clavier de modèle non reconnu (aucune scène existante, cas d'un VSD 293 sous VSD Craft) : il n'est plus ignoré ; il reçoit les scènes complètes avec le modèle S15 supposé (`20GBA9901`), un message FR / EN conseille de créer une scène vide sur ce clavier puis de relancer si elles n'apparaissent pas ; ligne `##WARN unknown-model <uuid>` en mode -NoPrompt.
+- Aucun clavier détecté : l'avertissement indique le chemin de StreamDockConfig.ini lu et conseille de créer une scène vide sur le clavier, de quitter le logiciel du deck puis de relancer ; ligne `##WARN no-keyboard`.
+- Message final : si aucune scène n'est installée, il le dit clairement avec la cause (aucun clavier, ou modèles de scènes introuvables) au lieu de « TERMINE … 0 scenes ».
+- Aucune scène installée : Install.ps1 émet `##DONE 0` puis sort avec le code 4 (au lieu de 0) ; l'installeur graphique affiche alors en jaune « Plugin installé, mais aucune scène installée : voir le journal » au lieu de « Installation terminée » en vert.
+- Installeur graphique : liste `FullModels` identique ; un clavier sans modèle connu est annoncé « modèle non reconnu, scènes complètes » ; les lignes `##WARN` s'affichent dans le journal (FR / EN).
+- Claviers VSD Craft reconnus (section VSD_… de StreamDockConfig.ini, et [StreamDockCurrentDevice]).
+
 ## ED-DECKLINK v1.1.0 (2026-12-16)
 - Nomad reconnu grâce à l'événement de journal LaunchVessel (VesselType « lander… ») et distingué d'un vrai SRV : il reçoit les touches du vaisseau (cartes, panneaux, phares, caméra, groupes de tir, répartition d'énergie) au lieu des touches SRV.
 - Nouvelle scène automatique Elite InNomad (choisie avant Elite InSRV) : scène complète pour le Streonor S15 et scène de base pour les autres claviers ; l'installeur annonce 7 scènes Elite.

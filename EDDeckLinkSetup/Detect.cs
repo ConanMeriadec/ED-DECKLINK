@@ -12,14 +12,17 @@ namespace EDDeckLinkSetup
         public string Uuid;
         public string Serial;
         public string Model;
-        public bool Full { get { return Model == Detect.FullModel; } }
+        /// <summary>Modèle vide (non reconnu) : scènes complètes, comme Install.ps1.</summary>
+        public bool Full { get { return string.IsNullOrEmpty(Model) || Detect.FullModels.Contains(Model); } }
     }
 
     /// <summary>Ce que l'installeur sait de la machine : logiciels de deck, plugin, claviers StreamDock.</summary>
     internal static class Detect
     {
         public const string PluginId = "com.conandecklink.elite.sdPlugin";
-        public const string FullModel = "20GBA9901";
+        /// <summary>Modèles qui reçoivent les scènes complètes (identique à $fullModels d'Install.ps1).
+        /// Ajouter ici les modèles identiques au S15 (ex. VSD 293 V3, code à confirmer).</summary>
+        public static readonly string[] FullModels = { "20GBA9901" };
 
         public static string AppData { get { return Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData); } }
         public static string StreamDockDir { get { return Path.Combine(AppData, "HotSpot", "StreamDock"); } }
@@ -111,8 +114,12 @@ namespace EDDeckLinkSetup
                 var ini = Path.Combine(StreamDockDir, "config", "StreamDockConfig.ini");
                 if (File.Exists(ini))
                 {
+                    var lines = File.ReadAllLines(ini);
+
+                    // [<uuid><série>DeviceConfig] + DeviceUUID= ; le nom de section peut contenir des '_'
+                    // (VSD Craft : [VSD_293SV3...DeviceConfig] pour DeviceUUID=VSD293SV3)
                     string section = null;
-                    foreach (var raw in File.ReadAllLines(ini))
+                    foreach (var raw in lines)
                     {
                         var line = raw.Trim();
                         var m = Regex.Match(line, @"^\[(.+)DeviceConfig\]$");
@@ -121,10 +128,21 @@ namespace EDDeckLinkSetup
                         if (section == null || !line.StartsWith("DeviceUUID=")) continue;
 
                         var uuid = line.Substring("DeviceUUID=".Length).Trim();
-                        if (!section.StartsWith(uuid) || section.Length <= uuid.Length) continue;
-                        var serial = section.Substring(uuid.Length);
-                        if (!result.Any(k => k.Uuid == uuid && k.Serial == serial))
-                            result.Add(new Keyboard { Uuid = uuid, Serial = serial, Model = "" });
+                        var secN = section.Replace("_", "");
+                        if (!secN.StartsWith(uuid) || secN.Length <= uuid.Length) continue;
+                        AddKeyboard(result, uuid, secN.Substring(uuid.Length));
+                    }
+
+                    // secours : [StreamDockCurrentDevice], lignes <uuid>\SerialNumber=<série>
+                    var inCurrent = false;
+                    foreach (var raw in lines)
+                    {
+                        var line = raw.Trim();
+                        var s = Regex.Match(line, @"^\[(.+)\]$");
+                        if (s.Success) { inCurrent = s.Groups[1].Value == "StreamDockCurrentDevice"; continue; }
+                        if (!inCurrent) continue;
+                        var m = Regex.Match(line, @"^(.+)\\SerialNumber=(.*)$");
+                        if (m.Success) AddKeyboard(result, m.Groups[1].Value.Trim(), m.Groups[2].Value.Trim());
                     }
                 }
 
@@ -154,6 +172,13 @@ namespace EDDeckLinkSetup
                 // lecture impossible : la liste reste vide, l'installation fera sa propre recherche
             }
             return result;
+        }
+
+        private static void AddKeyboard(List<Keyboard> list, string uuid, string serial)
+        {
+            if (uuid == "" || serial == "") return;
+            if (!list.Any(k => k.Uuid == uuid && k.Serial == serial))
+                list.Add(new Keyboard { Uuid = uuid, Serial = serial, Model = "" });
         }
 
         private static string Field(string json, string name)

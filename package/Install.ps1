@@ -84,7 +84,10 @@ Step 3
 #    Lus dans config\StreamDockConfig.ini (un clavier = DeviceUUID + numero de serie), modele lu dans vos scenes existantes
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $md5 = [Security.Cryptography.MD5]::Create()
-$fullModel = '20GBA9901'   # 15 touches + ecran d'info (Streonor S15) : scenes completes
+# Modeles qui recoivent les scenes completes (15 touches + ecran d'info, Streonor S15)
+# VSD 293 V3 (VSD Craft) : meme code 20GBA9901 que le S15
+$fullModels = @('20GBA9901')
+$defaultModel = $fullModels[0]   # modele suppose pour un clavier non reconnu / assumed model for an unknown keyboard
 $fullOrder = @('MD8P7LDG', 'K7C2QXPD', 'R5FLB3JG', 'RH1N0S7V', 'N0MAD5C1', 'CHFVO0LT', 'BEEPSC01')
 $baseOrder = @('BASEMAIN', 'BASECMBT', 'BASESRV0', 'BASERHNO', 'BASENMAD', 'BASEFOOT', 'BASEBEEP')
 
@@ -108,27 +111,47 @@ foreach ($m in Get-ChildItem $profDir -Directory -Filter '*.sdProfile') {
     $known += $o
 }
 
-$devices = @()
-$ini = Join-Path $sd 'config\StreamDockConfig.ini'
-if (Test-Path $ini) {
+# Claviers lus dans StreamDockConfig.ini / keyboards read from StreamDockConfig.ini
+#  - [<uuid><serie>DeviceConfig] + DeviceUUID= ; le nom de section peut contenir des "_" (VSD Craft : [VSD_293SV3...])
+#  - secours : [StreamDockCurrentDevice], lignes <uuid>\SerialNumber=<serie>
+function Get-IniKeyboards([string]$path) {
+    $list = @()
+    if (-not (Test-Path $path)) { return $list }
+    $lines = Get-Content $path -Encoding UTF8
     $sec = $null
-    foreach ($line in Get-Content $ini -Encoding UTF8) {
+    foreach ($line in $lines) {
         if ($line -match '^\[(.+)DeviceConfig\]\s*$') { $sec = $Matches[1]; continue }
         if ($line -match '^\[') { $sec = $null; continue }
         if ($sec -and $line -match '^DeviceUUID=(.+)$') {
             $u = $Matches[1].Trim()
-            if ($sec.StartsWith($u) -and $sec.Length -gt $u.Length) {
-                $sn = $sec.Substring($u.Length)
-                if (-not ($devices | Where-Object { $_.Uuid -eq $u -and $_.Serial -eq $sn })) {
-                    $devices += [pscustomobject]@{ Uuid = $u; Serial = $sn; Model = '' }
+            $secN = $sec.Replace('_', '')
+            if ($secN.StartsWith($u) -and $secN.Length -gt $u.Length) {
+                $sn = $secN.Substring($u.Length)
+                if (-not ($list | Where-Object { $_.Uuid -eq $u -and $_.Serial -eq $sn })) {
+                    $list += [pscustomobject]@{ Uuid = $u; Serial = $sn; Model = '' }
                 }
             }
         }
     }
+    $inCur = $false
+    foreach ($line in $lines) {
+        if ($line -match '^\[(.+)\]\s*$') { $inCur = ($Matches[1] -eq 'StreamDockCurrentDevice'); continue }
+        if ($inCur -and $line -match '^(.+)\\SerialNumber=(.*)$') {
+            $u = $Matches[1].Trim()
+            $sn = $Matches[2].Trim()
+            if ($u -and $sn -and -not ($list | Where-Object { $_.Uuid -eq $u -and $_.Serial -eq $sn })) {
+                $list += [pscustomobject]@{ Uuid = $u; Serial = $sn; Model = '' }
+            }
+        }
+    }
+    return $list
 }
+
+$ini = Join-Path $sd 'config\StreamDockConfig.ini'
+$devices = @(Get-IniKeyboards $ini)
 if ($devices.Count -eq 0) {
     # Ancienne methode : un Streonor S15 trouve dans vos scenes / fallback: a Streonor S15 found in your scenes
-    $k = $known | Where-Object { $_.Model -eq $fullModel -and $_.Serial -and $_.Serial -ne '@@SERIAL@@' } | Select-Object -First 1
+    $k = $known | Where-Object { ($fullModels -contains $_.Model) -and $_.Serial -and $_.Serial -ne '@@SERIAL@@' } | Select-Object -First 1
     if ($k) { $devices += [pscustomobject]@{ Uuid = $k.Uuid; Serial = $k.Serial; Model = '' } }
 }
 foreach ($d in $devices) {
@@ -140,8 +163,8 @@ foreach ($d in $devices) {
 # Clavier qui garde les identifiants de scene d'origine (mises a jour des anciennes versions)
 $primary = $null
 $installed = $known | Where-Object { $_.Id -like 'MD8P7LDG*' } | Select-Object -First 1
-if ($installed) { $primary = $devices | Where-Object { $_.Model -eq $fullModel -and $_.Serial -eq $installed.Serial } | Select-Object -First 1 }
-if (-not $primary) { $primary = $devices | Where-Object { $_.Model -eq $fullModel } | Select-Object -First 1 }
+if ($installed) { $primary = $devices | Where-Object { ($fullModels -contains $_.Model) -and $_.Serial -eq $installed.Serial } | Select-Object -First 1 }
+if (-not $primary) { $primary = $devices | Where-Object { $fullModels -contains $_.Model } | Select-Object -First 1 }
 
 Step 4
 # 4. Scenes Elite pour chaque clavier / Elite scenes for each keyboard
@@ -149,14 +172,15 @@ $escPlug = ($plugDir + '\').Replace('\', '\\')
 $orderByTable = @{}
 $installedCount = 0
 if ($devices.Count -eq 0) {
-    Say 'ATTENTION : aucun clavier StreamDock detecte. Branchez votre clavier, lancez StreamDock une fois, puis relancez Install.bat.' 'WARNING: no StreamDock keyboard found. Plug it in, start StreamDock once, then run Install.bat again.'
+    $iniState = $(if (Test-Path $ini) { '' } else { ' (introuvable)' })
+    $iniStateEn = $(if (Test-Path $ini) { '' } else { ' (not found)' })
+    Say ('ATTENTION : aucun clavier StreamDock detecte (fichier lu : ' + $ini + $iniState + '). Branchez votre clavier, creez une scene vide sur votre clavier dans le logiciel du deck, quittez-le, puis relancez Install.bat.') ('WARNING: no StreamDock keyboard found (file read: ' + $ini + $iniStateEn + '). Plug in your keyboard, create an empty scene on it in the deck software, quit the software, then run Install.bat again.')
+    if ($NoPrompt) { Write-Host '##WARN no-keyboard' }
 }
 foreach ($d in $devices) {
-    if (-not $d.Model) {
-        Say ('Clavier ' + $d.Uuid + ' (' + $d.Serial + ') : modele inconnu (aucune scene sur ce clavier), ignore.') ('Keyboard ' + $d.Uuid + ': unknown model (no scene on it), skipped.')
-        continue
-    }
-    $isFull = ($d.Model -eq $fullModel)
+    $unknown = (-not $d.Model)
+    $devModel = $(if ($unknown) { $defaultModel } else { $d.Model })
+    $isFull = ($unknown -or ($fullModels -contains $d.Model))
     $set = Join-Path $srcScenes ($(if ($isFull) { 'full' } else { 'base' }))
     $ord = $(if ($isFull) { $fullOrder } else { $baseOrder })
     $keep = ($isFull -and $primary -and $d.Uuid -eq $primary.Uuid -and $d.Serial -eq $primary.Serial)
@@ -190,14 +214,17 @@ foreach ($d in $devices) {
         }
         foreach ($f in Get-ChildItem $dest -Recurse -Filter 'manifest.json') {
             $txt = [IO.File]::ReadAllText($f.FullName)
-            $txt = $txt.Replace('@@PLUGINDIR@@', $escPlug).Replace('@@SERIAL@@', $d.Serial).Replace('@@DEVICEUUID@@', $d.Uuid).Replace('@@DEVICEMODEL@@', $d.Model)
+            $txt = $txt.Replace('@@PLUGINDIR@@', $escPlug).Replace('@@SERIAL@@', $d.Serial).Replace('@@DEVICEUUID@@', $d.Uuid).Replace('@@DEVICEMODEL@@', $devModel)
             foreach ($k in $map.Keys) { if ($map[$k] -ne $k) { $txt = $txt.Replace($k, $map[$k]) } }
             [IO.File]::WriteAllText($f.FullName, $txt, $utf8)
         }
         $orderByTable[$d.Uuid].Add($map[$tplId] + '.sdProfile')
         $installedCount++
     }
-    if ($isFull) {
+    if ($unknown) {
+        Say ('Clavier ' + $d.Uuid + ' (' + $d.Serial + ') : modele non reconnu, scenes completes installees (modele S15 suppose). Si elles n''apparaissent pas, creez une scene vide sur ce clavier puis relancez l''installation.') ('Keyboard ' + $d.Uuid + ': model not recognised, full scenes installed (S15 model assumed). If they do not appear, create an empty scene on this keyboard then run the installation again.')
+        if ($NoPrompt) { Write-Host ('##WARN unknown-model ' + $d.Uuid) }
+    } elseif ($isFull) {
         Say ('Clavier ' + $d.Uuid + ' (' + $d.Serial + ') : 7 scenes Elite completes installees.') ('Keyboard ' + $d.Uuid + ': 7 full Elite scenes installed.')
     } else {
         Say ('Clavier ' + $d.Uuid + ' (' + $d.Serial + ') : 7 scenes Elite de base installees (Auto Scene + BEEPER) : placez-y vos touches.') ('Keyboard ' + $d.Uuid + ': 7 basic Elite scenes installed (Auto Scene + BEEPER): add your own keys.')
@@ -294,8 +321,24 @@ if ((Test-Path $chk) -and -not $NoPrompt) {
 }
 
 Write-Host ''
-Say ('TERMINE. Lancez StreamDock : plugin ED-DECKLINK installe, ' + $installedCount + ' scenes Elite ajoutees ("Elite Main", "Elite Main Combat", "Elite InSRV", "Elite InRhino", "Elite InNomad", "Elite OnFoot", "Elite Beeper").') ('DONE. Start StreamDock: ED-DECKLINK plugin installed, ' + $installedCount + ' Elite scenes added.')
+if ($installedCount -eq 0) {
+    if ($devices.Count -eq 0) {
+        $causeFr = 'aucun clavier detecte dans ' + $ini + ' (creez une scene vide sur votre clavier dans le logiciel du deck, quittez-le, relancez Install.bat)'
+        $causeEn = 'no keyboard found in ' + $ini + ' (create an empty scene on your keyboard in the deck software, quit it, run Install.bat again)'
+    } else {
+        $causeFr = 'modeles de scenes introuvables dans ' + $srcScenes + ' (decompressez tout le zip)'
+        $causeEn = 'scene templates not found in ' + $srcScenes + ' (extract the whole zip)'
+    }
+    Say ('PLUGIN INSTALLE, MAIS AUCUNE SCENE INSTALLEE : ' + $causeFr + '.') ('PLUGIN INSTALLED, BUT NO SCENE INSTALLED: ' + $causeEn + '.')
+} else {
+    Say ('TERMINE. Lancez StreamDock : plugin ED-DECKLINK installe, ' + $installedCount + ' scenes Elite ajoutees ("Elite Main", "Elite Main Combat", "Elite InSRV", "Elite InRhino", "Elite InNomad", "Elite OnFoot", "Elite Beeper").') ('DONE. Start StreamDock: ED-DECKLINK plugin installed, ' + $installedCount + ' Elite scenes added.')
+}
 if (Test-Path $backup) { Say ('Sauvegarde : ' + $backup) ('Backup: ' + $backup) }
 Write-Host ''
 Step 7
+if ($installedCount -eq 0) {
+    # plugin installe mais aucune scene : code 4 / plugin installed but no scene: exit code 4
+    if ($NoPrompt) { Write-Host '##DONE 0' }
+    exit 4
+}
 if ($NoPrompt) { Write-Host ('##DONE ' + $installedCount) }
