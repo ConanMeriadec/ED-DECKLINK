@@ -1,4 +1,4 @@
 # Orca : exécuté à la création de chaque worktree (packages/ n'est pas suivi par git).
 scripts:
   setup: |
-    powershell -NoProfile -ExecutionPolicy Bypass -File scripts\build.ps1 -RestoreOnly
+    powershell -NoProfile -ExecutionPolicy Bypass -File scripts\setup-worktree.ps1

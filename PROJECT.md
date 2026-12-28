@@ -23,4 +23,4 @@ Origine : adaptation de mhwlng/streamdeck-elite (Elgato), devenue un plugin à p
 - Un ami avec HOTAS ; un ami avec VSD M18 / VSD Craft.
 
 ## Développement
-Dépôt git autonome, poursuivi dans Orca (consignes des agents : `CLAUDE.md`). Issu du dépôt ORION le 2026-12-28.
+Dépôt git autonome, poursuivi dans Orca depuis le 2026-12-28.
