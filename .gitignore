@@ -342,3 +342,6 @@ docs/manuels/out/
 
 # Paquet assemble par package/Build-Package.ps1
 dist/
+
+# Réglages Claude Code propres au poste
+.claude/settings.local.json

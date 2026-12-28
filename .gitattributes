@@ -61,3 +61,6 @@
 #*.PDF   diff=astextplain
 #*.rtf   diff=astextplain
 #*.RTF   diff=astextplain
+
+# Scripts Windows : CRLF obligatoire pour cmd.exe
+*.bat text eol=crlf

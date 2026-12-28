@@ -16,11 +16,11 @@ Origine : adaptation de mhwlng/streamdeck-elite (Elgato), devenue un plugin à p
 
 ## État
 - Édition universelle **ED-DECKLINK v1.0** publiée ; tests d'installation en cours chez d'autres utilisateurs.
-- Projet en pause depuis le 2026-12-13.
+- Dernière version : v1.1.1 (2026-12-17), voir `CHANGELOG.md`.
 
 ## Testeurs
 - CMDR McDust (crédité dans le manuel).
 - Un ami avec HOTAS ; un ami avec VSD M18 / VSD Craft.
 
-## Agents ORION concernés
-CODEX (code), PIXEL (icônes), HARDWARE (périphériques), SENTINEL (logs).
+## Développement
+Dépôt git autonome, poursuivi dans Orca (consignes des agents : `CLAUDE.md`). Issu du dépôt ORION le 2026-12-28.

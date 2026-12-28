@@ -133,7 +133,7 @@ Copy-Item -LiteralPath (Join-Path $proj 'licenses') -Destination $outFull -Recur
 Copy-Item -LiteralPath (Join-Path $proj 'THIRD-PARTY-NOTICES.txt') -Destination $outFull
 Copy-Item -LiteralPath (Join-Path $pkg 'LISEZMOI_README.txt') -Destination $outFull
 
-# Sources : fichiers suivis par git de projets\ED-DECKLINK (lecture seule du depot)
+# Sources : fichiers suivis par git (lecture seule du depot)
 $psi = New-Object Diagnostics.ProcessStartInfo 'git'
 $psi.Arguments = '-c core.quotepath=off ls-files -z'
 $psi.WorkingDirectory = $proj
@@ -145,7 +145,7 @@ $tracked = $git.StandardOutput.ReadToEnd()
 $git.WaitForExit()
 if ($git.ExitCode -ne 0 -or -not $tracked) { Write-Host 'ERREUR : git ls-files en echec.' -ForegroundColor Red; exit 1 }
 $source = Join-Path $outFull 'source'
-$internal = @('PROJECT.md', 'DECISIONS.md', 'TODO.md', '.gitignore', '.gitattributes')   # notes internes, hors paquet
+$internal = @('PROJECT.md', 'DECISIONS.md', 'TODO.md', 'CLAUDE.md', 'orca.yaml', '.gitignore', '.gitattributes', '.github/workflows/build.yml')   # notes internes, hors paquet
 $nSrc = 0
 foreach ($rel in ($tracked -split "`0")) {
     if (-not $rel -or $internal -contains $rel) { continue }
